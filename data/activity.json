@@ -1677,7 +1677,7 @@
    "date": "2026.07.03",
    "title": "生成AIが医師を超える時代？ 「DX推進」×「予防中心」で日本が目指す新たな“医療のカタチ”",
    "url": "https://medicaldoc.jp/m/column-m/th-t0380/",
-   "img": null,
+   "img": "/img/media/w-dcad7e4da0.webp",
    "media": "メディカルドック",
    "kind": "WEB"
   },
@@ -1685,7 +1685,7 @@
    "date": "2026.06.04",
    "title": "AIが人を超える時代に医療職は何をすべき？“予防医療の新定義”が変える「医療の新常識」",
    "url": "https://medicaldoc.jp/m/column-m/th-t0390/",
-   "img": null,
+   "img": "/img/media/w-907a795e90.webp",
    "media": "メディカルドック",
    "kind": "WEB"
   },
@@ -1717,7 +1717,7 @@
    "date": "2025.09.10",
    "title": "夜中スマホ・寝酒はNG！ 本当に疲れが取れる“エビデンスのある休み方”を医師が解説",
    "url": "https://medicaldoc.jp/m/column-m/202508t0293/",
-   "img": null,
+   "img": "/img/media/w-a57e06f115.webp",
    "media": "メディカルドック",
    "kind": "WEB"
   },
@@ -1837,7 +1837,7 @@
    "date": "2021.04.08",
    "title": "【保存版】オンライン診療事業者が語る“オンライン診療” ～オンライン診療とは(事前解説)",
    "url": "https://medionlife.jp/article29/",
-   "img": null,
+   "img": "/img/media/w-0cc252e482.webp",
    "media": "MedionLife",
    "kind": "WEB"
   },
@@ -1861,7 +1861,7 @@
    "date": "2020.10.05",
    "title": "医療の未来はどうなる？ 「デジタルヘルス」が秘める可能性",
    "url": "https://medicaldoc.jp/m/column-m/202009p1240/",
-   "img": null,
+   "img": "/img/media/w-4b9eb1f97c.webp",
    "media": "メディカルドック",
    "kind": "WEB"
   },
@@ -1869,7 +1869,7 @@
    "date": "2020.10.02",
    "title": "医療現場に広まりつつある「オンライン診療」 その実態と未来とは？",
    "url": "https://medicaldoc.jp/m/column-m/202009p1244/",
-   "img": null,
+   "img": "/img/media/w-ea33eaf6e6.webp",
    "media": "メディカルドック",
    "kind": "WEB"
   },
@@ -1877,7 +1877,7 @@
    "date": "2020.07.02",
    "title": "歯科のオンライン診療にできることとは？ 歯科医療の未来についてオンライン診療の有識者たちが解説",
    "url": "https://medicaldoc.jp/column/202005t0032/",
-   "img": null,
+   "img": "/img/media/w-5c946d9914.webp",
    "media": "メディカルドック",
    "kind": "WEB"
   },
@@ -2010,14 +2010,6 @@
    "kind": "WEB"
   },
   {
-   "date": "2018.10.27",
-   "title": "m3.com「医療維新」のインタビューに登場しました。",
-   "url": "https://www.m3.com/news/iryoishin/637867",
-   "img": "/img/media/bdd3bfe7f3f5.webp",
-   "media": null,
-   "kind": "WEB"
-  },
-  {
    "date": "2018.08.31",
    "title": "2050年 栄える診療科､衰退する診療科はここだ！ 医師本音座談会",
    "url": "https://toyokeizai.net/articles/-/566465",
@@ -2045,7 +2037,7 @@
    "date": "2017.07.21",
    "title": "テクノロジーが実現する「医療イノベーション」～豊田剛一郎×馬場稔正×原聖吾×加藤浩晃",
    "url": "https://globis.jp/article/5576/",
-   "img": null,
+   "img": "/img/media/w-b6cf360c4f.webp",
    "media": "GLOBIS学び放題×知見録",
    "kind": "WEB"
   },
@@ -2086,66 +2078,6 @@
     "url": null
    },
    "img": "/img/mags/jmj202610.webp"
-  },
-  {
-   "media": "Medical Tribune「デジタルヘルス最前線」",
-   "count": 9,
-   "from": "2024.03.01",
-   "to": "2026.11.24",
-   "latest": {
-    "date": "2026.11.24",
-    "title": "「スマートリングに無呼吸の通知が出た」と患者が受診してきたら？",
-    "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=621597"
-   },
-   "img": "/img/media/23dd7481b82f.webp",
-   "items": [
-    {
-     "date": "2026.11.24",
-     "title": "「スマートリングに無呼吸の通知が出た」と患者が受診してきたら？",
-     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=621597"
-    },
-    {
-     "date": "2026.10.19",
-     "title": "患者の「AIに聞いてきた」にどう対応すべき？",
-     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=617774"
-    },
-    {
-     "date": "2026.09.19",
-     "title": "生成AIの「健康助言」は安全か（2026年の連載再開回）",
-     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=613637"
-    },
-    {
-     "date": "2025.04.10",
-     "title": "いまが変革期！デジタルヘルスは「3.0」へ（3月のデジタルヘルスニュース②）",
-     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566996"
-    },
-    {
-     "date": "2025.04.09",
-     "title": "医療DXは「技術ありき」から「ニーズ主導」の時代に（3月のデジタルヘルスニュース①）",
-     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566994"
-    },
-    {
-     "date": "2025.03.11",
-     "title": "電子処方箋と医療DXの現在地（2月のデジタルヘルスニュース）",
-     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566656"
-    },
-    {
-     "date": "2024.06.28",
-     "title": "生成AIの衝撃――2030年の「医療革命」とは",
-     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=563448"
-    },
-    {
-     "date": "2024.04.17",
-     "title": "2024年度診療報酬改定が最終決定！",
-     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=562116"
-    },
-    {
-     "date": "2024.03.01",
-     "title": "新設多数でデジタルヘルス領域に新展開！",
-     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=561509"
-    }
-   ],
-   "countLabel": "9回・連載中"
   },
   {
    "media": "読売新聞 yomiDr.（ヨミドクター）「Dr.加藤浩晃のメンズヘルス外来」",
@@ -2221,6 +2153,66 @@
     }
    ],
    "countLabel": "12回・連載中"
+  },
+  {
+   "media": "Medical Tribune「デジタルヘルス最前線」",
+   "count": 9,
+   "from": "2024.03.01",
+   "to": "2026.11.24",
+   "latest": {
+    "date": "2026.11.24",
+    "title": "「スマートリングに無呼吸の通知が出た」と患者が受診してきたら？",
+    "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=621597"
+   },
+   "img": "/img/media/23dd7481b82f.webp",
+   "items": [
+    {
+     "date": "2026.11.24",
+     "title": "「スマートリングに無呼吸の通知が出た」と患者が受診してきたら？",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=621597"
+    },
+    {
+     "date": "2026.10.19",
+     "title": "患者の「AIに聞いてきた」にどう対応すべき？",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=617774"
+    },
+    {
+     "date": "2026.09.19",
+     "title": "生成AIの「健康助言」は安全か（2026年の連載再開回）",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=613637"
+    },
+    {
+     "date": "2025.04.10",
+     "title": "いまが変革期！デジタルヘルスは「3.0」へ（3月のデジタルヘルスニュース②）",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566996"
+    },
+    {
+     "date": "2025.04.09",
+     "title": "医療DXは「技術ありき」から「ニーズ主導」の時代に（3月のデジタルヘルスニュース①）",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566994"
+    },
+    {
+     "date": "2025.03.11",
+     "title": "電子処方箋と医療DXの現在地（2月のデジタルヘルスニュース）",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566656"
+    },
+    {
+     "date": "2024.06.28",
+     "title": "生成AIの衝撃――2030年の「医療革命」とは",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=563448"
+    },
+    {
+     "date": "2024.04.17",
+     "title": "2024年度診療報酬改定が最終決定！",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=562116"
+    },
+    {
+     "date": "2024.03.01",
+     "title": "新設多数でデジタルヘルス領域に新展開！",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=561509"
+    }
+   ],
+   "countLabel": "9回・連載中"
   },
   {
    "media": "日本経済新聞「元気の処方箋」",
@@ -2421,6 +2413,18 @@
     "url": null
    },
    "img": "/img/mags/jcosmo201904.webp"
+  },
+  {
+   "media": "m3.com「医療維新」インタビュー「眼科医、医系技官、そして医療AIベンチャーへ」",
+   "countLabel": "全4回",
+   "from": "2018.10",
+   "to": "2018.11",
+   "latest": {
+    "date": "2018.10.27",
+    "title": "Vol.1 眼科医、医系技官、そして医療AIベンチャーへ",
+    "url": "https://www.m3.com/news/iryoishin/637867"
+   },
+   "img": "/img/media/m3-iryoishin.webp"
   },
   {
    "media": "レジデントノート（羊土社）「眼科エマージェンシー こんなときどうする？」",
@@ -3741,7 +3745,7 @@
    ]
   },
   {
-   "series": "m3.com 医療維新 インタビュー（全4回、Vol.1は既存）",
+   "series": "m3.com 医療維新 インタビュー（全4回）",
    "items": [
     {
      "date": "2018.11.11",
@@ -3752,6 +3756,11 @@
      "date": "2018.11.04",
      "title": "医系技官「1日3万円で厚労省で勉強」-加藤浩晃・デジタルハリウッド大学大学院/眼科医◆Vol.2",
      "url": "https://www.m3.com/open/iryoIshin/article/638082/"
+    },
+    {
+     "date": "2018.10.27",
+     "title": "眼科医、医系技官、そして医療AIベンチャーへ-加藤浩晃・デジタルハリウッド大学大学院/眼科医◆Vol.1",
+     "url": "https://www.m3.com/news/iryoishin/637867"
     }
    ]
   },

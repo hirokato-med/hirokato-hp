@@ -376,7 +376,7 @@ export default function Home() {
                         </span>
                       </em>
                       <b>{r.media}</b>
-                      {r.latest.url && <small>最新回：{r.latest.title}</small>}
+                      {r.latest.url && r.latest.title && <small>{r.latest.title.startsWith("Vol") ? "" : "最新回："}{r.latest.title}</small>}
                     </span>
                   </>
                 );
