@@ -1,6 +1,8 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import Link from 'next/link';
 import { Chapter, Footer, Header, Mark } from '@/components/Chrome';
-import { BOOKS, PROFILE_600, PROFILE_TITLE } from '@/content/profile';
+import { PROFILE_600, PROFILE_TITLE } from '@/content/profile';
 import { base, byDate, feed, img, LINKS, site, type Item } from '@/lib';
 
 /** 数字で見る加藤浩晃（確定版プロフィールにある数字だけを使う） */
@@ -75,6 +77,15 @@ function More({ items, n }: { items: Item[]; n: number }) {
     </>
   );
 }
+
+type Book = { title: string; role: string; publisher: string; year?: string; isbn?: string | null; amazon?: string | null; img?: string | null; url?: string | null };
+const books: { main: Book[]; part: Book[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'books.json'), 'utf8'));
+/** 中心の4冊（CLAUDE.md）を先頭に、残りは新しい順 */
+const CORE = ['0次予防から始まる健康国家戦略', '医療と算盤', '医療4.0 実践編', '医療4.0'];
+const mainBooks = [
+  ...CORE.map((c) => books.main.find((b) => b.title.split('：')[0] === c)).filter((b): b is Book => !!b),
+  ...books.main.filter((b) => !CORE.includes(b.title.split('：')[0])),
+];
 
 export default function Home() {
   const s = site();
@@ -221,24 +232,47 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 著書 */}
+        {/* 著書（data/books.json。押すと Amazon へ） */}
         <section className="sec c-teal" id="books">
           <div className="wrap">
-            <Chapter en="BOOKS" title="著書" lead="『医療4.0』から『0次予防から始まる健康国家戦略』まで。監修を含め40冊以上。" more={{ href: `${LINKS.iryo4}library/`, label: '医療4.0 ライブラリで読む' }} />
+            <Chapter en="BOOKS" title="著書" lead="『医療4.0』から『0次予防から始まる健康国家戦略』まで。監修・分担執筆を含め40冊以上。表紙を押すと Amazon のページへ。" />
             <ul className="books">
-              {BOOKS.map((b) => {
+              {mainBooks.map((b) => {
+                const cover = b.img ? img(b.img) : null;
+                const title = b.title.split('：')[0];
                 const inner = (
                   <>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`${base}/img/books/${b.image}.jpg`} alt={`『${b.title}』`} loading="lazy" />
-                    <span className="by">{b.year}</span>
-                    <b>{b.title}</b>
-                    <small>{b.publisher}</small>
+                    {cover ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={cover} alt={`『${title}』`} loading="lazy" />
+                    ) : (
+                      <span className="bk-text" aria-hidden>
+                        {title}
+                      </span>
+                    )}
+                    <b>{title}</b>
+                    <small>
+                      {b.year?.slice(0, 4)}　{b.publisher}
+                      {b.role !== '著' ? `（${b.role.replace(/（.*）/, '')}）` : ''}
+                    </small>
                   </>
                 );
-                return <li key={b.title}>{b.url ? <a href={b.url}>{inner}</a> : <div>{inner}</div>}</li>;
+                const href = b.amazon ?? b.url;
+                return <li key={b.title}>{href ? <a href={href}>{inner}</a> : <div>{inner}</div>}</li>;
               })}
             </ul>
+            <details className="more">
+              <summary>分担執筆 {books.part.length} 冊を見る</summary>
+              <ul className="part-books">
+                {books.part.map((b) => (
+                  <li key={b.title}>
+                    <time>{b.year?.slice(0, 4)}</time>
+                    {b.amazon ? <a href={b.amazon}>{b.title.split('：')[0]}</a> : <span>{b.title.split('：')[0]}</span>}
+                    <small>{b.publisher}</small>
+                  </li>
+                ))}
+              </ul>
+            </details>
           </div>
         </section>
 
