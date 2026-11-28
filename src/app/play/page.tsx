@@ -1,12 +1,23 @@
 import type { Metadata } from 'next';
 import { Mark, ModeSwitch } from '@/components/Chrome';
-import { Entrance } from '@/components/Entrance';
 import { Island } from '@/components/Island';
+import { base } from '@/lib';
 
 export const metadata: Metadata = { title: 'CREATIVE' };
 
 /** CREATIVE の4つのステージ。言葉は下書き（本人に確認する） */
 const SHELVES = [
+  {
+    id: 'dotart',
+    en: 'DOT ART & GOODS',
+    jp: 'ドット絵とグッズ',
+    c: '#ffbe00',
+    sb: '#fff6dc',
+    prog: 4,
+    text: 'ドット絵を描いて、Tシャツやスマホケースに。YouTube番組『スナック加藤』のグッズもつくりました。',
+    status: 'つくったよ',
+    art: 'phone',
+  },
   {
     id: 'music',
     en: 'MUSIC',
@@ -28,17 +39,6 @@ const SHELVES = [
     text: 'つくったゲームを、ここで遊べるように。',
     status: 'つくり中',
     art: 'pixel',
-  },
-  {
-    id: 'dotart',
-    en: 'DOT ART & GOODS',
-    jp: 'ドット絵とグッズ',
-    c: '#ffbe00',
-    sb: '#fff6dc',
-    prog: 4,
-    text: 'ドット絵を描いて、Tシャツやスマホケースに。YouTube番組『スナック加藤』のグッズもつくりました。',
-    status: 'つくったよ',
-    art: 'phone',
   },
   {
     id: 'apparel',
@@ -128,16 +128,28 @@ function Cloud({ x, y, s }: { x: string; y: number; s: number }) {
   );
 }
 
+/** 見出しのブロック。色はスナック加藤のドット絵（本人作）と同じ5色 */
 const TITLE = [
-  ['つ', '#35b4f4'],
-  ['く', '#5ccc78'],
-  ['る', '#ffbe00'],
+  ['ク', '#f06ba8'],
+  ['リ', '#ffc400'],
+  ['エ', '#00a8e8'],
+  ['イ', '#9bd94a'],
+  ['テ', '#f5a000'],
+  ['ィ', '#f06ba8'],
+  ['ブ', '#00a8e8'],
+];
+
+/** ドット絵の作品（本人提供の写真）。年や説明は下書き */
+const WORKS = [
+  { src: '/img/creative/phonecase-iphone.webp', w: 844, h: 1125, t: 'スマホケース', d: '「SNACK KATO」の文字とグラスを、金色のドットで。', big: true },
+  { src: '/img/creative/phonecase-hand.webp', w: 900, h: 1318, t: 'スマホケース（できあがり）', d: '透明なケースに、ドットだけが浮かぶように。' },
+  { src: '/img/creative/coaster.webp', w: 535, h: 520, t: 'コースター', d: 'お店のグラスのマークと、2段のロゴ。' },
+  { src: '/img/creative/tshirt.webp', w: 1200, h: 495, t: 'Tシャツ', d: '5色のドットで「SNACKKATO」。', wide: true },
 ];
 
 export default function PlayPage() {
   return (
     <div className="play">
-      <Entrance />
       <div className="clouds" aria-hidden>
         <Cloud x="6%" y={130} s={9} />
         <Cloud x="78%" y={110} s={7} />
@@ -166,14 +178,37 @@ export default function PlayPage() {
       <main id="top">
         <section className="p-hero wrap">
           <p className="p-kicker">HIRO KATO ─ CREATIVE</p>
-          <h1 className="tiles" aria-label="つくる">
+          <h1 className="tiles" aria-label="クリエイティブ">
             {TITLE.map(([ch, c], i) => (
               <span key={ch} style={{ '--tc': c, '--d': `${i * 0.15}s` } as React.CSSProperties} aria-hidden>
                 {ch}
               </span>
             ))}
           </h1>
-          <p className="p-lead">医師・医療戦略家の加藤浩晃は、つくるのが好きです。曲をつくり、ゲームをつくり、ドット絵を描いてTシャツやスマホケースにしてきました。これから、ハンカチや服も。仕事のページでは見えない、もうひとつの顔です。</p>
+          <p className="p-lead">医師・医療戦略家の加藤浩晃は、つくるのが好きです。いちばん好きなのはドット絵。目標は、ドット絵アーティストになること。ほかにも曲やゲームをつくり、これからハンカチや服もつくります。仕事のページでは見えない、もうひとつの顔です。</p>
+        </section>
+
+        <section className="wrap gallery" id="dotart-works" aria-label="ドット絵の作品">
+          <div className="g-head">
+            <span className="g-kick">DOT ART</span>
+            <h2>ドット絵</h2>
+            <p>YouTube番組『スナック加藤』のロゴを、ドット絵で描きました。それをスマホケースやTシャツ、コースターに。目標は、ドット絵アーティスト。</p>
+          </div>
+          <div className="g-grid">
+            {WORKS.map((w) => (
+              <figure key={w.src} className={`g-item${w.big ? ' big' : ''}${w.wide ? ' wide' : ''}`}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={`${base}${w.src}`} alt={`ドット絵の${w.t}`} width={w.w} height={w.h} loading="lazy" />
+                <figcaption>
+                  <b>{w.t}</b>
+                  <span>{w.d}</span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+
+        <section className="p-hero wrap island-sec">
           <div className="island-wrap">
             <Island />
           </div>
