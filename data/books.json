@@ -289,6 +289,42 @@
     "img": "/img/books2/shidoui-igakukyoiku.webp"
    },
    {
+    "title": "クエスチョン・バンク 医師国家試験問題解説 2021 vol.5（眼科ほか）",
+    "role": "共著",
+    "publisher": "メディックメディア",
+    "year": "2020",
+    "isbn": "9784896327885",
+    "amazon": "https://www.amazon.co.jp/dp/4896327888",
+    "img": "/img/books2/qb-ganka2021.webp"
+   },
+   {
+    "title": "クエスチョン・バンク Select必修 2021 看護師国家試験問題集",
+    "role": "共著",
+    "publisher": "メディックメディア",
+    "year": "2020",
+    "isbn": "9784896327779",
+    "amazon": "https://www.amazon.co.jp/dp/4896327772",
+    "img": "/img/books2/qb-select2021.webp"
+   },
+   {
+    "title": "クエスチョン・バンク Select必修 2020 看護師国家試験問題集",
+    "role": "共著",
+    "publisher": "メディックメディア",
+    "year": "2019",
+    "isbn": "9784896327403",
+    "amazon": "https://www.amazon.co.jp/dp/4896327403",
+    "img": "/img/books2/qb-select2020.webp"
+   },
+   {
+    "title": "医師国家試験のためのレビューブック マイナー 2017-2018",
+    "role": "共著",
+    "publisher": "メディックメディア",
+    "year": "2016",
+    "isbn": "9784896326390",
+    "amazon": "https://www.amazon.co.jp/dp/4896326393",
+    "img": "/img/books2/rb-minor1718.webp"
+   },
+   {
     "title": "レジデントノート増刊 90疾患の臨床推論！ 診断の決め手を各科専門医が教えます（大西弘高・福士元春・木村琢磨 編）",
     "role": "共著",
     "publisher": "羊土社",
@@ -307,6 +343,15 @@
     "amazon": "https://www.amazon.co.jp/dp/4260020374",
     "img": "/img/books2/expert-refractive.webp",
     "part": "「角膜内リング」を担当"
+   },
+   {
+    "title": "医師国家試験のためのレビューブック マイナー（第6版）",
+    "role": "共著",
+    "publisher": "メディックメディア",
+    "year": "2014",
+    "isbn": "9784896325485",
+    "amazon": "https://www.amazon.co.jp/dp/4896325486",
+    "img": "/img/books2/rb-minor5.webp"
    },
    {
     "title": "専門医のための眼科診療クオリファイ ドライアイスペシャリストへの道（横井則彦 編）",
