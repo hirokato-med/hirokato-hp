@@ -141,7 +141,7 @@ const TITLE = [
 
 /** ドット絵の作品。カラフルなもの（コースター・Tシャツ）を真ん中に。説明は下書き */
 const WORKS = [
-  { src: '/img/creative/kato-wave-future.webp', w: 1536, h: 1024, t: '大波の向こうの未来（新作）', d: '北斎の大波の向こうに、富士山と桜、未来の街。加藤浩晃が描いたドット絵。', cls: 'feature hero4' },
+  { src: '/img/creative/kato-wave-future.webp', w: 1536, h: 1024, t: '大波の向こうの未来', d: '北斎の大波の向こうに、青空と富士山、桜の咲く未来の街。加藤浩晃が描いたドット絵。', cls: 'feature hero4' },
   { src: '/img/creative/coaster.webp', w: 535, h: 520, t: 'コースター', d: 'グラスのマークと「SNACK KATO」を5色のドットで。', cls: 'contain big2' },
   { src: '/img/creative/tshirt.webp', w: 1200, h: 495, t: 'Tシャツ', d: '5色のドットで「SNACKKATO」。', cls: 'contain big2' },
   { src: '/img/creative/phonecase-iphone.webp', w: 844, h: 1125, t: 'スマホケース', d: '「SNACK KATO」とグラスを、金色のドットで。', cls: 'half' },
@@ -193,7 +193,7 @@ export default function PlayPage() {
           <div className="g-head">
             <span className="g-kick">DOT ART</span>
             <h2>ドット絵</h2>
-            <p>小さな四角を、すき間をあけて並べる。ピンク・黄・水色・黄緑・オレンジの5色で描くのが、加藤浩晃のドット絵です。『スナック加藤』のロゴから始まり、新作は北斎の大波の向こうに未来の街を描いた一枚。目標は、ドット絵アーティスト。</p>
+            <p>小さな四角を、すき間をあけて並べる。ピンク・黄・水色・黄緑・オレンジの5色で描くのが、加藤浩晃のドット絵です。『スナック加藤』のロゴから始まり、新作は北斎の大波の向こうに未来の街を描いた一枚。絵には、かならず桜を描きこみます。目標は、ドット絵アーティスト。</p>
           </div>
           <div className="g-grid">
             {WORKS.map((w) => (
