@@ -52,16 +52,6 @@
     "url": "http://www.horei.com/book_978-486838-049-8.html"
    },
    {
-    "title": "休養ベスト100：科学的根拠に基づく戦略的に休むスキル",
-    "role": "著",
-    "publisher": "日経BP",
-    "year": "2025.06",
-    "isbn": "9784296208074",
-    "amazon": "https://www.amazon.co.jp/dp/4296208071",
-    "img": "/img/books2/kyuyo.webp",
-    "url": "https://www.amazon.co.jp/dp/4296208071"
-   },
-   {
     "title": "眼科点眼薬Note 2026-2027年 改訂7版：ジェネリックがわかる！市販薬もわかる！",
     "role": "著",
     "publisher": "メディカ出版",
@@ -72,34 +62,24 @@
     "url": "https://store.medica.co.jp/item/302100156"
    },
    {
-    "title": "眼科疾患Note：病気がわかる！カルテもわかる！",
-    "role": "著",
+    "title": "眼科検査Note：眼科検査手帳（新版）",
+    "role": "編著",
     "publisher": "メディカ出版",
-    "year": "2013.02",
-    "isbn": "9784840440929",
-    "amazon": "https://www.amazon.co.jp/dp/4840440921",
-    "img": "/img/books2/9784840440929.webp",
-    "url": "https://www.amazon.co.jp/dp/4840440921"
+    "year": "2026.04",
+    "isbn": "9784840481892",
+    "amazon": "https://www.amazon.co.jp/dp/484048189X",
+    "img": "/img/books2/9784840481892.webp",
+    "url": "https://www.amazon.co.jp/dp/484048189X"
    },
    {
-    "title": "プライマリ・ケア医&救急医のための眼科診療ガイド：これだけで眼科がわかる！",
+    "title": "休養ベスト100：科学的根拠に基づく戦略的に休むスキル",
     "role": "著",
-    "publisher": "メディカ出版",
-    "year": "2015.03",
-    "isbn": "9784840553523",
-    "amazon": "https://www.amazon.co.jp/dp/4840553521",
-    "img": "/img/books2/9784840553523.webp",
-    "url": "https://www.amazon.co.jp/dp/4840553521"
-   },
-   {
-    "title": "Dr.加藤のこれだけ眼科（DVD）",
-    "role": "著（出演）",
-    "publisher": "ケアネット",
-    "year": "2016.01",
-    "isbn": "9784907232719",
-    "amazon": "https://www.amazon.co.jp/dp/4907232713",
-    "img": "/img/books2/dvd-koredake.webp",
-    "url": "https://www.amazon.co.jp/dp/4907232713"
+    "publisher": "日経BP",
+    "year": "2025.06",
+    "isbn": "9784296208074",
+    "amazon": "https://www.amazon.co.jp/dp/4296208071",
+    "img": "/img/books2/kyuyo.webp",
+    "url": "https://www.amazon.co.jp/dp/4296208071"
    },
    {
     "title": "医療×起業：医師・医療者のためのスタートアップ起業ガイド",
@@ -142,14 +122,34 @@
     "url": "https://www.amazon.co.jp/dp/4840475229"
    },
    {
-    "title": "眼科検査Note：眼科検査手帳（新版）",
-    "role": "編著",
+    "title": "Dr.加藤のこれだけ眼科（DVD）",
+    "role": "著（出演）",
+    "publisher": "ケアネット",
+    "year": "2016.01",
+    "isbn": "9784907232719",
+    "amazon": "https://www.amazon.co.jp/dp/4907232713",
+    "img": "/img/books2/dvd-koredake.webp",
+    "url": "https://www.amazon.co.jp/dp/4907232713"
+   },
+   {
+    "title": "プライマリ・ケア医&救急医のための眼科診療ガイド：これだけで眼科がわかる！",
+    "role": "著",
     "publisher": "メディカ出版",
-    "year": "2026.04",
-    "isbn": "9784840481892",
-    "amazon": "https://www.amazon.co.jp/dp/484048189X",
-    "img": "/img/books2/9784840481892.webp",
-    "url": "https://www.amazon.co.jp/dp/484048189X"
+    "year": "2015.03",
+    "isbn": "9784840553523",
+    "amazon": "https://www.amazon.co.jp/dp/4840553521",
+    "img": "/img/books2/9784840553523.webp",
+    "url": "https://www.amazon.co.jp/dp/4840553521"
+   },
+   {
+    "title": "眼科疾患Note：病気がわかる！カルテもわかる！",
+    "role": "著",
+    "publisher": "メディカ出版",
+    "year": "2013.02",
+    "isbn": "9784840440929",
+    "amazon": "https://www.amazon.co.jp/dp/4840440921",
+    "img": "/img/books2/9784840440929.webp",
+    "url": "https://www.amazon.co.jp/dp/4840440921"
    },
    {
     "title": "加藤浩晃のセンターはこれだけ！数学I・A（新課程）",
@@ -203,15 +203,6 @@
   ],
   "共著": [
    {
-    "title": "指導医のための医学教育学：実践と科学の往復",
-    "role": "共著",
-    "publisher": "京都大学学術出版会",
-    "year": "2020",
-    "isbn": "9784814002900",
-    "amazon": "https://www.amazon.co.jp/dp/4814002904",
-    "img": "/img/books2/shidoui-igakukyoiku.webp"
-   },
-   {
     "title": "医良戦略2040 PART II：熱意を理性でドライブせよ",
     "role": "共著",
     "publisher": "ロギカ書房",
@@ -233,16 +224,6 @@
     "part": "「TECHNIQUE 8 医師×ChatGPT」を担当"
    },
    {
-    "title": "歯科オンライン診療の現在：ニューノーマル時代の診療スタイル",
-    "role": "共著",
-    "publisher": "インターアクション",
-    "year": "2021.03",
-    "isbn": "9784909066381",
-    "amazon": "https://www.amazon.co.jp/dp/4909066381",
-    "img": "/img/books2/9784909066381.webp",
-    "url": "https://www.amazon.co.jp/dp/4909066381"
-   },
-   {
     "title": "DXスタートアップ革命",
     "role": "共著",
     "publisher": "日経BP 日本経済新聞出版本部",
@@ -253,14 +234,52 @@
     "img": "/img/books2/dx-startup.webp"
    },
    {
-    "title": "新人スタッフのためのこれだけ点眼薬100（奥村直毅・木下茂 編）",
+    "title": "歯科オンライン診療の現在：ニューノーマル時代の診療スタイル",
     "role": "共著",
-    "publisher": "メディカ出版",
-    "year": "2010",
-    "isbn": "9784840431934",
-    "amazon": "https://www.amazon.co.jp/dp/4840431930",
-    "img": "/img/books2/tengan100.webp",
-    "part": "「角膜感染症によく使用される点眼薬」を担当"
+    "publisher": "インターアクション",
+    "year": "2021.03",
+    "isbn": "9784909066381",
+    "amazon": "https://www.amazon.co.jp/dp/4909066381",
+    "img": "/img/books2/9784909066381.webp",
+    "url": "https://www.amazon.co.jp/dp/4909066381"
+   },
+   {
+    "title": "指導医のための医学教育学：実践と科学の往復",
+    "role": "共著",
+    "publisher": "京都大学学術出版会",
+    "year": "2020",
+    "isbn": "9784814002900",
+    "amazon": "https://www.amazon.co.jp/dp/4814002904",
+    "img": "/img/books2/shidoui-igakukyoiku.webp"
+   },
+   {
+    "title": "レジデントノート増刊 90疾患の臨床推論！ 診断の決め手を各科専門医が教えます（大西弘高・福士元春・木村琢磨 編）",
+    "role": "共著",
+    "publisher": "羊土社",
+    "year": "2014.11",
+    "isbn": "9784758115438",
+    "amazon": "https://www.amazon.co.jp/dp/4758115436",
+    "img": "/img/books2/residentnote-90shikkan.webp",
+    "part": "「緑内障発作」を担当"
+   },
+   {
+    "title": "眼科臨床エキスパート 知っておきたい屈折矯正手術",
+    "role": "共著",
+    "publisher": "医学書院",
+    "year": "2014",
+    "isbn": "9784260020374",
+    "amazon": "https://www.amazon.co.jp/dp/4260020374",
+    "img": "/img/books2/expert-refractive.webp",
+    "part": "「角膜内リング」を担当"
+   },
+   {
+    "title": "専門医のための眼科診療クオリファイ ドライアイスペシャリストへの道（横井則彦 編）",
+    "role": "共著",
+    "publisher": "中山書店",
+    "year": "2013",
+    "isbn": "9784521734774",
+    "amazon": "https://www.amazon.co.jp/dp/4521734774",
+    "img": "/img/books2/qualify-dryeye.webp"
    },
    {
     "title": "ES NOW 12 眼科手術のトラブルシューティング",
@@ -273,23 +292,14 @@
     "part": "「翼状片手術」を担当（横井則彦と）"
    },
    {
-    "title": "専門医のための眼科診療クオリファイ ドライアイスペシャリストへの道（横井則彦 編）",
+    "title": "新人スタッフのためのこれだけ点眼薬100（奥村直毅・木下茂 編）",
     "role": "共著",
-    "publisher": "中山書店",
-    "year": "2013",
-    "isbn": "9784521734774",
-    "amazon": "https://www.amazon.co.jp/dp/4521734774",
-    "img": "/img/books2/qualify-dryeye.webp"
-   },
-   {
-    "title": "眼科臨床エキスパート 知っておきたい屈折矯正手術",
-    "role": "共著",
-    "publisher": "医学書院",
-    "year": "2014",
-    "isbn": "9784260020374",
-    "amazon": "https://www.amazon.co.jp/dp/4260020374",
-    "img": "/img/books2/expert-refractive.webp",
-    "part": "「角膜内リング」を担当"
+    "publisher": "メディカ出版",
+    "year": "2010",
+    "isbn": "9784840431934",
+    "amazon": "https://www.amazon.co.jp/dp/4840431930",
+    "img": "/img/books2/tengan100.webp",
+    "part": "「角膜感染症によく使用される点眼薬」を担当"
    }
   ]
  },
@@ -662,6 +672,13 @@
    "year": "2014",
    "title": "眼科臨床エキスパート 知っておきたい屈折矯正手術",
    "publisher": "医学書院",
+   "role": "共著",
+   "group": "共著"
+  },
+  {
+   "year": "2014",
+   "title": "レジデントノート増刊 90疾患の臨床推論！（大西弘高ほか 編）",
+   "publisher": "羊土社",
    "role": "共著",
    "group": "共著"
   },
