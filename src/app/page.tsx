@@ -174,7 +174,7 @@ export default function Home() {
                 <em>つくるのか。</em>
               </h1>
               <p className="hero-lead">
-                眼科医として現場に立ち、厚生労働省で制度をつくり、起業して日本初のAI医療機器を世に出した。医療現場・制度・ビジネスをつなぎ、「どんな未来をつくるのか」から逆算して、いまの行動に落とす。
+                「失明をなくしたい」と眼科医になり、厚生労働省で制度づくりに携わり、アイリスを共同創業して日本初のAI医療機器を世に出した。いまの軸は「未来の医療をつくる人を支援する」こと。人と企業をつなぎ、次の世代が生きる社会から逆算して動く。
               </p>
               <Link className="omoi" href="/profile/">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -428,20 +428,34 @@ export default function Home() {
         <section className="sec c-orange" id="channels">
           <div className="wrap">
             <Chapter en="CHANNELS" title="発信" lead="毎朝のメルマガ、毎日のnote、YouTube。医療とヘルスケアビジネスの「いま」を届けています。" />
-            <ul className="channels">
-              {CHANNELS.map((c) => (
+            <div className="channels">
+              <a href={LINKS.newsletter} className="ch ch-mail">
+                <b>メルマガ</b>
+                <span>加藤浩晃のヘルスケアイノベーション通信。毎朝、海外と国内の医療DXをひとつ読み解く。</span>
+              </a>
+              <a href={LINKS.note} className="ch ch-note">
+                <b>note</b>
+                <span>医療とヘルスケアビジネスのしくみを、毎日ひとつ解説。</span>
+              </a>
+              <a href={LINKS.youtube} className="ch ch-yt">
+                <b>YouTube</b>
+                <span>医療ビジネスチャンネル。#月刊ヘルステック、対談、日々の考え。</span>
+              </a>
+              <a href={LINKS.x} className="ch ch-x">
+                <b>X</b>
+                <span>最新のお知らせと活動。</span>
+              </a>
+            </div>
+            <ul className="ch-more">
+              {CHANNELS.filter((c) => ['voicy', 'hatena', 'facebook'].includes(c.k)).map((c) => (
                 <li key={c.k}>
                   <a href={LINKS[c.k]}>
-                    <span className="ch-logo">
-                      {c.logo ? (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img src={img(c.logo)!} alt={c.name} loading="lazy" />
-                      ) : (
-                        <i>{c.name}</i>
-                      )}
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={img(c.logo!)!} alt="" loading="lazy" />
+                    <span>
+                      {c.name}
+                      <small>{c.sub}</small>
                     </span>
-                    <b>{c.sub}</b>
-                    <small>{c.d}</small>
                   </a>
                 </li>
               ))}
