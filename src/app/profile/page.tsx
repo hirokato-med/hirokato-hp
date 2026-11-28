@@ -12,7 +12,7 @@ export default function ProfilePage() {
       <main className="wrap page">
         <div className="prof-head">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${base}/img/site/1717662391.jpg`} alt="加藤浩晃" />
+          <img src={`${base}/img/kato-2026.webp`} alt="加藤浩晃" />
           <div>
             <span className="chap-en">PROFILE</span>
             <h1>

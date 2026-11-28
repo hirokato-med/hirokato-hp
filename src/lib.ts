@@ -19,6 +19,7 @@ export type Site = {
   tv: Item[];
   web: Item[];
   magazine: Item[];
+  profile: { pdf: string };
 };
 export function site(): Site {
   return read('site.json');

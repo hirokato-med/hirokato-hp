@@ -43,6 +43,20 @@ function Cards({ items, n }: { items: Item[]; n: number }) {
   );
 }
 
+/** 最初の n 件を見せ、残りは「もっと見る」で開く（今のサイトの掲載分はすべて載せる） */
+function More({ items, n }: { items: Item[]; n: number }) {
+  if (items.length <= n) return <Cards items={items} n={n} />;
+  return (
+    <>
+      <Cards items={items} n={n} />
+      <details className="more">
+        <summary>ほか {items.length - n} 件を見る</summary>
+        <Cards items={items.slice(n)} n={items.length} />
+      </details>
+    </>
+  );
+}
+
 export default function Home() {
   const s = site();
   const f = feed();
@@ -50,9 +64,11 @@ export default function Home() {
     <>
       <Header />
       <main>
-        {/* ヒーロー */}
-        <section className="hero">
-          <div className="wrap hero-grid">
+        {/* ヒーロー：医療4.0 と同じ構成（右に大きなモチーフの絵、左に言葉、顔は小さな「想い」カードだけ） */}
+        <section className="wrap hero-wrap">
+          <div className="hero">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="hero-motif" src={`${base}/img/motif/hero-placeholder.svg`} alt="" />
             <div className="hero-copy">
               <p className="kicker">{PROFILE_TITLE}　加藤浩晃 オフィシャルサイト</p>
               <h1>
@@ -63,26 +79,15 @@ export default function Home() {
               <p className="hero-lead">
                 眼科医として現場に立ち、厚生労働省で制度をつくり、起業して日本初のAI医療機器を世に出した。医療現場・制度・ビジネスをつなぎ、「どの未来をつくるのか」から逆算して、いまの行動に落とす。
               </p>
-              <div className="hero-roles">
-                {ROLES.map((r) => (
-                  <span key={r.k} style={{ '--rc': r.c } as React.CSSProperties}>
-                    <b>{r.k}</b>
-                    {r.t}
-                  </span>
-                ))}
-              </div>
-            </div>
-            <div className="hero-photo">
-              <span className="ring" aria-hidden />
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`${base}/img/site/1717662391.jpg`} alt="加藤浩晃" />
-              <a className="badge b1" href={LINKS.iryo4}>
-                <Mark size={26} />
+              <Link className="omoi" href="/profile/">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={`${base}/img/kato-2026.webp`} alt="" />
                 <span>
-                  「医療4.0」提唱者
-                  <small>2017年から・2027年に10周年</small>
+                  <b>加藤浩晃のプロフィール</b>
+                  <small>医療現場・制度・ビジネスをつなぐ ── {PROFILE_TITLE}</small>
                 </span>
-              </a>
+                <i>読む →</i>
+              </Link>
             </div>
           </div>
         </section>
@@ -97,6 +102,16 @@ export default function Home() {
               </b>
               <span>{x.t}</span>
             </div>
+          ))}
+        </section>
+
+        {/* 4つの顔 */}
+        <section className="wrap hero-roles" aria-label="4つの顔">
+          {ROLES.map((r) => (
+            <span key={r.k} style={{ '--rc': r.c } as React.CSSProperties}>
+              <b>{r.k}</b>
+              {r.t}
+            </span>
           ))}
         </section>
 
@@ -166,6 +181,15 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+            <h3 className="sub-h">そのほかの実績</h3>
+            <ul className="more-list">
+              {s.result_more.map((r) => (
+                <li key={r.text}>{r.url ? <a href={r.url}>{r.text}</a> : r.text}</li>
+              ))}
+            </ul>
+            <a className="pdf-link" href={s.profile.pdf}>
+              執筆・講演 実績一覧（PDF）→
+            </a>
           </div>
         </section>
 
@@ -195,11 +219,25 @@ export default function Home() {
           <div className="wrap">
             <Chapter en="LECTURE & MEDIA" title="講演・メディア" lead="講演、テレビ、Web・雑誌での発信。" />
             <h3 className="sub-h">講演</h3>
-            <Cards items={s.lecture} n={6} />
+            <More items={s.lecture} n={6} />
             <h3 className="sub-h">テレビ・動画</h3>
-            <Cards items={s.tv} n={3} />
-            <h3 className="sub-h">Web・雑誌</h3>
-            <Cards items={[...s.web, ...s.magazine]} n={6} />
+            <More items={s.tv} n={3} />
+            <h3 className="sub-h">Web</h3>
+            <More items={s.web} n={3} />
+            <h3 className="sub-h">雑誌</h3>
+            <More items={s.magazine} n={3} />
+            <h3 className="sub-h">連載・メディア</h3>
+            <ul className="sns">
+              {s.snsmedia.map((m) => (
+                <li key={m.caption}>
+                  <a href={m.url}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={img(m.img)!} alt="" loading="lazy" />
+                    <b>{m.caption}</b>
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
@@ -248,6 +286,15 @@ export default function Home() {
         <section className="sec c-red" id="public">
           <div className="wrap">
             <Chapter en="PUBLIC SERVICE" title="公職・委員" lead="国の研究班や学会、業界団体で、制度づくりと政策提案に関わっています。" />
+            <div className="gy-cards">
+              {s.gyosei.map((g) => (
+                <div key={g.text}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={img(g.img)!} alt="" loading="lazy" />
+                  <p>{g.text}</p>
+                </div>
+              ))}
+            </div>
             <ul className="gyosei">
               {s.gyosei_list.map((g) => (
                 <li key={g}>{g}</li>
@@ -260,7 +307,7 @@ export default function Home() {
         <section className="sec" id="profile">
           <div className="wrap prof">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`${base}/img/kato-avatar.jpg`} alt="" className="prof-img" />
+            <img src={`${base}/img/kato-2026.webp`} alt="" className="prof-img" />
             <div>
               <span className="chap-en">PROFILE</span>
               <h2>

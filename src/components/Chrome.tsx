@@ -47,6 +47,7 @@ export function Header() {
             </Link>
           ))}
         </nav>
+        <ModeSwitch side="official" />
         <a className="mail-btn" href={LINKS.newsletter}>
           メルマガ
         </a>
@@ -101,6 +102,26 @@ export function Footer() {
       </div>
       <p className="wrap fb">© 2026 Hiroaki Kato（試作版）</p>
     </footer>
+  );
+}
+
+/**
+ * 表（オフィシャル）と裏（趣味：PLAY）を切り替えるスイッチ。
+ * いまいる側が左右どちらに点いているかで、表か裏かがわかる。押すと反対側へ。
+ */
+export function ModeSwitch({ side }: { side: 'official' | 'play' }) {
+  const toPlay = side === 'official';
+  return (
+    <Link
+      href={toPlay ? '/play/' : '/'}
+      className={`mode-switch is-${side}`}
+      aria-label={toPlay ? '裏の顔（趣味のページ PLAY）に切り替える' : '表の顔（オフィシャル）に戻る'}
+      title={toPlay ? '裏面へ：PLAY' : '表面へ：OFFICIAL'}
+    >
+      <span className="ms-o">表</span>
+      <span className="ms-p">裏</span>
+      <i aria-hidden />
+    </Link>
   );
 }
 
