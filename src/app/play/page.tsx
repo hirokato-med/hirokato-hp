@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { Mark, ModeSwitch } from '@/components/Chrome';
 import { Island } from '@/components/Island';
 import { base } from '@/lib';
@@ -140,7 +142,7 @@ const TITLE = [
 ];
 
 /** ドット絵の作品。カラフルなもの（コースター・Tシャツ）を真ん中に。説明は下書き */
-/** 本人の作品の説明（本人の文。手を入れない）。画像が届いたら WORKS の先頭に入れる */
+/** 本人の作品《桜の下の晩餐》（説明は本人の文。手を入れない）。WORKS の一番前。画像 public/img/creative/sakura-supper.webp があるときだけ出す */
 const SAKURA_SUPPER = {
   src: '/img/creative/sakura-supper.webp',
   t: '≪桜の下の晩餐≫',
@@ -149,8 +151,10 @@ const SAKURA_SUPPER = {
     '別れを予感させる場面と、再び咲く桜。その二つを同じ風景に置くことで、不確かさの中でも、人々が共に過ごす明日を想像する。',
     'ドットは、時代や場所を越えたイメージを組み替えるための共通の単位となっている。',
   ],
+  w: 1672,
+  h: 941,
+  cls: 'feature hero4',
 };
-void SAKURA_SUPPER;
 
 const WORKS: { src: string; w: number; h: number; t: string; d: string | string[]; cls: string }[] = [
   { src: '/img/creative/kato-wave-future.webp', w: 1536, h: 1024, t: '大波の向こうの未来', d: '北斎の大波の向こうに、青空と富士山、桜の咲く未来の街。加藤浩晃が描いたドット絵。', cls: 'feature hero4' },
@@ -159,6 +163,9 @@ const WORKS: { src: string; w: number; h: number; t: string; d: string | string[
   { src: '/img/creative/phonecase-iphone.webp', w: 844, h: 1125, t: 'スマホケース', d: '「SNACK KATO」とグラスを、金色のドットで。', cls: 'half' },
   { src: '/img/creative/phonecase-hand.webp', w: 900, h: 1318, t: 'スマホケース（できあがり）', d: '透明なケースに、ドットだけが浮かぶように。', cls: 'half' },
 ];
+
+const HAS_SUPPER = existsSync(join(process.cwd(), 'public', SAKURA_SUPPER.src));
+const ALL_WORKS = HAS_SUPPER ? [SAKURA_SUPPER, ...WORKS] : WORKS;
 
 export default function PlayPage() {
   return (
@@ -206,7 +213,7 @@ export default function PlayPage() {
             <h2>WORKS</h2>
           </div>
           <div className="g-grid">
-            {WORKS.map((w) => (
+            {ALL_WORKS.map((w) => (
               <figure key={w.src} className={`g-item ${w.cls}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={`${base}${w.src}`} alt={`ドット絵の${w.t}`} width={w.w} height={w.h} loading="lazy" />
