@@ -377,27 +377,25 @@ img { max-width: 100%; display: block; }
 .g-kick { font-family: var(--num); font-size: 13px; font-weight: 700; letter-spacing: 0.3em; color: #f06ba8; }
 .g-head h2 { margin: 4px 0 8px; font-family: var(--pix); font-weight: 400; font-size: 36px; }
 .g-head p { margin: 0 auto; max-width: 34em; font-weight: 700; font-size: 15px; line-height: 1.9; }
-.g-grid { display: grid; grid-template-columns: 1.1fr 1fr 1fr; grid-auto-rows: 250px; gap: 18px; }
+.g-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 270px; gap: 18px; }
 .g-item { margin: 0; position: relative; background: #fff; border: 4px solid var(--pk); border-radius: 18px; box-shadow: 0 8px 0 var(--pk); overflow: hidden; display: flex; flex-direction: column; }
 .g-item img { flex: 1; min-height: 0; width: 100%; height: 100%; object-fit: cover; background: #f3f5f8; }
-.g-item img[src*='coaster'] { object-fit: contain; background: #fff; padding: 8px; }
-.g-item.big { grid-row: span 2; }
-.g-item.wide { grid-column: span 2; }
-.g-item.wide img { object-fit: contain; background: #fff; }
+.g-item.contain img, .g-item.feature img { object-fit: contain; background: #fff; padding: 8px; }
+.g-item.feature { grid-column: span 2; grid-row: span 2; }
+.g-item.feature b::after { content: 'NEW'; margin-left: 10px; font-family: var(--num); font-size: 11px; letter-spacing: 0.15em; color: #fff; background: #f06ba8; border-radius: 6px; padding: 2px 8px; vertical-align: 3px; }
 .g-item figcaption { display: flex; flex-direction: column; padding: 10px 14px 12px; border-top: 3px solid var(--pk); line-height: 1.5; }
 .g-item b { font-family: var(--pix); font-weight: 400; font-size: 17px; }
 .g-item figcaption span { font-size: 12.5px; font-weight: 700; color: #4a5568; }
 .island-sec { padding-top: 20px; }
 @media (max-width: 860px) {
   .g-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 220px; }
-  .g-item.wide { grid-column: span 2; }
   .tiles span { width: 64px; height: 64px; font-size: 36px; }
 }
 @media (max-width: 560px) {
   .tiles { gap: 6px; }
   .tiles span { width: 42px; height: 42px; font-size: 24px; border-width: 3px; border-radius: 9px; box-shadow: inset -4px -4px 0 rgba(0,0,0,.16), inset 4px 4px 0 rgba(255,255,255,.35), 0 4px 0 var(--pk); }
   .g-grid { grid-template-columns: 1fr; grid-auto-rows: auto; }
-  .g-item.big, .g-item.wide { grid-row: auto; grid-column: auto; }
+  .g-item.feature { grid-row: auto; grid-column: auto; }
   .g-item img { aspect-ratio: 4 / 3; flex: none; height: auto; }
   .g-head h2 { font-size: 28px; }
 }

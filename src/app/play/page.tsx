@@ -139,12 +139,14 @@ const TITLE = [
   ['ブ', '#00a8e8'],
 ];
 
-/** ドット絵の作品（本人提供の写真）。年や説明は下書き */
+/** ドット絵の作品。カラフルなもの（北斎・コースター・Tシャツ）を真ん中に。説明は下書き */
 const WORKS = [
-  { src: '/img/creative/phonecase-iphone.webp', w: 844, h: 1125, t: 'スマホケース', d: '「SNACK KATO」の文字とグラスを、金色のドットで。', big: true },
-  { src: '/img/creative/phonecase-hand.webp', w: 900, h: 1318, t: 'スマホケース（できあがり）', d: '透明なケースに、ドットだけが浮かぶように。' },
-  { src: '/img/creative/coaster.webp', w: 535, h: 520, t: 'コースター', d: 'お店のグラスのマークと、2段のロゴ。' },
-  { src: '/img/creative/tshirt.webp', w: 1200, h: 495, t: 'Tシャツ', d: '5色のドットで「SNACKKATO」。', wide: true },
+  { src: '/img/creative/hokusai-wave.webp', w: 1386, h: 948, t: '神奈川沖浪裏（新作・試作）', d: '葛飾北斎の大波を、5色のドットで描き直しました。', cls: 'feature' },
+  { src: '/img/creative/coaster.webp', w: 535, h: 520, t: 'コースター', d: 'グラスのマークと「SNACK KATO」を5色のドットで。', cls: 'contain' },
+  { src: '/img/creative/tshirt.webp', w: 1200, h: 495, t: 'Tシャツ', d: '5色のドットで「SNACKKATO」。', cls: 'contain' },
+  { src: '/img/creative/hokusai-wave-confetti.webp', w: 1386, h: 948, t: '神奈川沖浪裏（5色ばらばら版）', d: 'コースターと同じく、色をばらばらに散らした版。', cls: 'contain' },
+  { src: '/img/creative/phonecase-iphone.webp', w: 844, h: 1125, t: 'スマホケース', d: '「SNACK KATO」とグラスを、金色のドットで。', cls: '' },
+  { src: '/img/creative/phonecase-hand.webp', w: 900, h: 1318, t: 'スマホケース（できあがり）', d: '透明なケースに、ドットだけが浮かぶように。', cls: '' },
 ];
 
 export default function PlayPage() {
@@ -192,11 +194,11 @@ export default function PlayPage() {
           <div className="g-head">
             <span className="g-kick">DOT ART</span>
             <h2>ドット絵</h2>
-            <p>YouTube番組『スナック加藤』のロゴを、ドット絵で描きました。それをスマホケースやTシャツ、コースターに。目標は、ドット絵アーティスト。</p>
+            <p>小さな四角を、すき間をあけて並べる。ピンク・黄・水色・黄緑・オレンジの5色で描くのが、加藤浩晃のドット絵です。『スナック加藤』のロゴから始まり、新作は葛飾北斎の大波。目標は、ドット絵アーティスト。</p>
           </div>
           <div className="g-grid">
             {WORKS.map((w) => (
-              <figure key={w.src} className={`g-item${w.big ? ' big' : ''}${w.wide ? ' wide' : ''}`}>
+              <figure key={w.src} className={`g-item ${w.cls}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={`${base}${w.src}`} alt={`ドット絵の${w.t}`} width={w.w} height={w.h} loading="lazy" />
                 <figcaption>
