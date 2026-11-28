@@ -68,7 +68,7 @@ export default function Home() {
         <section className="wrap hero-wrap">
           <div className="hero">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="hero-motif" src={`${base}/img/motif/hero-placeholder.svg`} alt="" />
+            <img className="hero-motif" src={`${base}/img/motif/hero.webp`} alt="" />
             <div className="hero-copy">
               <p className="kicker">{PROFILE_TITLE}　加藤浩晃 オフィシャルサイト</p>
               <h1>
