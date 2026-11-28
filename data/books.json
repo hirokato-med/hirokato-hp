@@ -100,9 +100,7 @@
     "amazon": "https://www.amazon.co.jp/dp/4907232713",
     "img": null,
     "url": "https://www.amazon.co.jp/dp/4907232713"
-   }
-  ],
-  "編著": [
+   },
    {
     "title": "医療×起業：医師・医療者のためのスタートアップ起業ガイド",
     "role": "編著",
@@ -152,6 +150,36 @@
     "amazon": "https://www.amazon.co.jp/dp/484048189X",
     "img": "/img/books2/9784840481892.webp",
     "url": "https://www.amazon.co.jp/dp/484048189X"
+   },
+   {
+    "title": "加藤浩晃のセンターはこれだけ！数学I・A（新課程）",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": "2005.09",
+    "isbn": "4578012573",
+    "amazon": "https://www.amazon.co.jp/dp/4578012573",
+    "img": "/img/books2/math-center-1a-shin.webp"
+   },
+   {
+    "title": "加藤浩晃のセンターはこれだけ！数学II・B（新課程）",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": "2005",
+    "img": "/img/books2/math-center-2b-shin.webp"
+   },
+   {
+    "title": "加藤浩晃のセンターはこれだけ！数学I・A",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": "2004",
+    "img": "/img/books2/math-center-1a.webp"
+   },
+   {
+    "title": "加藤浩晃のセンターはこれだけ！数学II・B",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": "2004",
+    "img": "/img/books2/math-center-2b.webp"
    }
   ],
   "共著": [
@@ -194,38 +222,6 @@
     "amazon": "https://www.amazon.co.jp/dp/4532183324",
     "url": "https://www.amazon.co.jp/dp/4532183324",
     "img": "/img/books2/dx-startup.webp"
-   }
-  ],
-  "受験参考書": [
-   {
-    "title": "加藤浩晃のセンターはこれだけ！数学I・A（新課程）",
-    "role": "著",
-    "publisher": "文英堂",
-    "year": "2005.09",
-    "isbn": "4578012573",
-    "amazon": "https://www.amazon.co.jp/dp/4578012573",
-    "img": "/img/books2/math-center-1a-shin.webp"
-   },
-   {
-    "title": "加藤浩晃のセンターはこれだけ！数学II・B（新課程）",
-    "role": "著",
-    "publisher": "文英堂",
-    "year": "2005",
-    "img": "/img/books2/math-center-2b-shin.webp"
-   },
-   {
-    "title": "加藤浩晃のセンターはこれだけ！数学I・A",
-    "role": "著",
-    "publisher": "文英堂",
-    "year": "2004",
-    "img": "/img/books2/math-center-1a.webp"
-   },
-   {
-    "title": "加藤浩晃のセンターはこれだけ！数学II・B",
-    "role": "著",
-    "publisher": "文英堂",
-    "year": "2004",
-    "img": "/img/books2/math-center-2b.webp"
    },
    {
     "title": "ウィナー2 数学I・A・II・B 大学入試180（三訂版）",
@@ -249,7 +245,7 @@
    "title": "眼科検査Note（新版）",
    "publisher": "メディカ出版",
    "role": "編著",
-   "group": "編著"
+   "group": "単著"
   },
   {
    "year": "2026",
@@ -305,14 +301,14 @@
    "title": "医療×起業",
    "publisher": "メディカ出版",
    "role": "編著",
-   "group": "編著"
+   "group": "単著"
   },
   {
    "year": "2023",
    "title": "デジタルヘルストレンド2023",
    "publisher": "メディカ出版",
    "role": "編著",
-   "group": "編著"
+   "group": "単著"
   },
   {
    "year": "2023",
@@ -326,7 +322,7 @@
    "title": "デジタルヘルストレンド2022",
    "publisher": "メディカ出版",
    "role": "編著",
-   "group": "編著"
+   "group": "単著"
   },
   {
    "year": "2022",
@@ -347,7 +343,7 @@
    "title": "デジタルヘルストレンド2021",
    "publisher": "メディカ出版",
    "role": "編著",
-   "group": "編著"
+   "group": "単著"
   },
   {
    "year": "2021",
@@ -704,42 +700,42 @@
    "title": "加藤浩晃のセンターはこれだけ！数学I・A（新課程）",
    "publisher": "文英堂",
    "role": "著",
-   "group": "受験参考書"
+   "group": "単著"
   },
   {
    "year": "2005",
    "title": "加藤浩晃のセンターはこれだけ！数学II・B（新課程）",
    "publisher": "文英堂",
    "role": "著",
-   "group": "受験参考書"
+   "group": "単著"
   },
   {
    "year": "2004",
    "title": "加藤浩晃のセンターはこれだけ！数学I・A",
    "publisher": "文英堂",
    "role": "著",
-   "group": "受験参考書"
+   "group": "単著"
   },
   {
    "year": "2004",
    "title": "加藤浩晃のセンターはこれだけ！数学II・B",
    "publisher": "文英堂",
    "role": "著",
-   "group": "受験参考書"
+   "group": "単著"
   },
   {
    "year": "2003〜",
    "title": "ウィナー2 数学I・A・II・B 大学入試180（三訂版）",
    "publisher": "文英堂",
    "role": "執筆（文英堂編集部 編）",
-   "group": "受験参考書"
+   "group": "共著"
   },
   {
    "year": "2003〜",
    "title": "ウィナー2 大学入試 実力養成 数学I・A・II・B",
    "publisher": "文英堂",
    "role": "執筆（文英堂編集部 編）",
-   "group": "受験参考書"
+   "group": "共著"
   }
  ]
 }

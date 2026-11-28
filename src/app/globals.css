@@ -124,11 +124,14 @@ img { max-width: 100%; display: block; }
 .i4-r a:hover b { color: var(--blue); }
 
 /* 実績 */
-.hl { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.hl li { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border-radius: 14px; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--hc); }
-.hl span { font-family: var(--num); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; color: var(--hc); }
-.hl b { font-size: 15px; font-weight: 900; line-height: 1.5; }
-.hl small { font-size: 12.5px; color: var(--sub); }
+/* 主な実績：年表（箱は使わない） */
+.hl { list-style: none; margin: 8px 0 36px; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); position: relative; }
+.hl::before { content: ''; position: absolute; left: 0; right: 0; top: 44px; height: 1px; background: var(--ink); opacity: 0.25; }
+.hl li { position: relative; padding: 0 18px 0 0; display: flex; flex-direction: column; gap: 4px; }
+.hl li::before { content: ''; position: absolute; left: 0; top: 40px; width: 9px; height: 9px; border-radius: 50%; background: var(--ink); }
+.hl span { font-family: var(--num); font-size: 30px; font-weight: 700; line-height: 1; letter-spacing: 0.02em; color: var(--ink); margin-bottom: 30px; }
+.hl b { font-size: 14px; font-weight: 800; line-height: 1.55; }
+.hl small { font-size: 12px; color: var(--sub); line-height: 1.5; }
 .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .pick { display: flex; flex-direction: column; gap: 8px; border: 1px solid var(--line); border-radius: 20px; padding: 20px; background: #fff; }
 .pick img { width: 100%; aspect-ratio: 16 / 6; object-fit: contain; background: var(--paper); border-radius: 12px; }
@@ -288,7 +291,10 @@ img { max-width: 100%; display: block; }
   .books { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 @media (max-width: 860px) {
-  .hl { grid-template-columns: 1fr 1fr; }
+  .hl { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 28px; }
+  .hl::before { display: none; }
+  .hl li::before { display: none; }
+  .hl span { margin-bottom: 8px; font-size: 26px; }
   .iryo4, .picks, .results, .ct, .prof { grid-template-columns: 1fr; }
   .hero { flex-direction: column; align-items: stretch; min-height: 0; }
   .hero-motif { position: static; height: 220px; order: -1; object-position: 80% center; }
@@ -322,7 +328,10 @@ img { max-width: 100%; display: block; }
   .omoi small { display: none; }
   .hero h1 { font-size: 34px; }
   .hero-roles { grid-template-columns: 1fr; }
-  .hl { grid-template-columns: 1fr; }
+  .hl { grid-template-columns: 1fr; row-gap: 0; border-left: 1px solid rgba(35,50,74,.25); margin-left: 4px; }
+  .hl li { padding: 0 0 18px 18px; }
+  .hl li::before { display: block; left: -5px; top: 6px; }
+  .hl span { font-size: 20px; margin-bottom: 2px; }
   .logo .mark { width: 30px; height: 30px; }
   .mcards { grid-template-columns: 1fr; gap: 0; }
   .mcards li { border-bottom: 1px solid var(--line); padding: 12px 0; }

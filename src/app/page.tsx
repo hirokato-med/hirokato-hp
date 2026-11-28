@@ -14,13 +14,14 @@ const NUMBERS = [
 ];
 
 /** 主な実績（確定版プロフィールにある事実だけ。受賞は「共同創業したアイリス株式会社が受賞」の形） */
+/** 主な実績（年の順） */
 const HIGHLIGHTS = [
-  { y: '2022', t: '日本初のAI新医療機器「nodoca」', s: 'アイリスで薬事承認・保険適用を実現', c: '#1f9ad9' },
-  { y: '2023', t: 'Startup World Cup 2023 世界大会 優勝', s: '共同創業したアイリス株式会社', c: '#00a89c' },
-  { y: '受賞', t: '第7回 日本医療研究開発大賞 スタートアップ奨励賞', s: '共同創業したアイリス株式会社', c: '#2fa85a' },
-  { y: '2026', t: '日本スタートアップ大賞2026 審査委員会特別賞', s: '共同創業したアイリス株式会社', c: '#f29100' },
-  { y: '2025', t: '日本ヘルスケアイノベーション学会を設立', s: '理事長に就任', c: '#e8413c' },
-  { y: '2016', t: '厚生労働省 医系技官', s: '医療ベンチャー政策・法律制定に従事', c: '#5d6573' },
+  { y: '2016', t: '厚生労働省 医系技官', s: '医療ベンチャー政策・法律制定に従事' },
+  { y: '2022', t: '日本初のAI新医療機器「nodoca」', s: 'アイリスで薬事承認・保険適用を実現' },
+  { y: '2023', t: 'Startup World Cup 2023 世界大会 優勝', s: 'アイリス株式会社' },
+  { y: '2025', t: '第7回 日本医療研究開発大賞 スタートアップ奨励賞', s: 'アイリス株式会社' },
+  { y: '2025', t: '日本ヘルスケアイノベーション学会を設立', s: '理事長に就任' },
+  { y: '2026', t: '日本スタートアップ大賞2026 審査委員会特別賞', s: 'アイリス株式会社' },
 ];
 
 /** 医療・起業・政策・大学の4つの顔 */
@@ -108,12 +109,10 @@ type Book = { title: string; role: string; publisher: string; year?: string | nu
 const books: { featured: Record<string, Book[]>; all: Book[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'books.json'), 'utf8'));
 /** 著書の分け方（本人の指示：単著と共著を分ける） */
 const BOOK_GROUPS: { key: string; label: string; note?: string }[] = [
-  { key: '単著', label: '単著' },
-  { key: '編著', label: '編著' },
+  { key: '単著', label: '単著', note: '編著をふくみます。数学の本は、医学部時代に予備校で教えていたころのものです。' },
   { key: '共著', label: '共著' },
-  { key: '受験参考書', label: '受験参考書', note: '医学部時代、予備校で数学を教えていたころの本。' },
 ];
-const LIST_GROUPS = ['単著', '編著', '共著', '分担執筆', '受験参考書'];
+const LIST_GROUPS = ['単著', '共著', '分担執筆'];
 
 function BookShelf({ items }: { items: Book[] }) {
   return (
@@ -135,7 +134,7 @@ function BookShelf({ items }: { items: Book[] }) {
             <small>
               {b.year ? `${b.year.slice(0, 4)}　` : ''}
               {b.publisher}
-              {!['著', '共著', '編著'].includes(b.role) ? `（${b.role.replace(/（出演）/, '')}）` : ''}
+              {!['著', '共著'].includes(b.role) ? `（${b.role.replace(/（出演）/, '')}）` : ''}
             </small>
           </>
         );
@@ -250,15 +249,15 @@ export default function Home() {
         <section className="sec c-blue" id="works">
           <div className="wrap">
             <Chapter en="WORKS" title="実績・活動" lead="医療現場・制度・ビジネスの3つの視点から、日本初となる事業を形にしてきました。" />
-            <ul className="hl">
+            <ol className="hl">
               {HIGHLIGHTS.map((h) => (
-                <li key={h.t} style={{ '--hc': h.c } as React.CSSProperties}>
+                <li key={h.t}>
                   <span>{h.y}</span>
                   <b>{h.t}</b>
                   <small>{h.s}</small>
                 </li>
               ))}
-            </ul>
+            </ol>
             <div className="picks">
               {s.pick.map((p) => (
                 <a key={p.title} className="pick" href={p.url ?? '#'}>
@@ -299,7 +298,7 @@ export default function Home() {
         {/* 著書（data/books.json。押すと Amazon へ） */}
         <section className="sec c-teal" id="books">
           <div className="wrap">
-            <Chapter en="BOOKS" title="著書" lead={`『医療4.0』から『0次予防から始まる健康国家戦略』まで。単著・編著・共著・分担執筆をあわせて ${books.all.length} 冊（版ちがいを含む）。表紙を押すと Amazon のページへ。`} />
+            <Chapter en="BOOKS" title="著書" lead={`『医療4.0』から『0次予防から始まる健康国家戦略』まで。単著・共著・分担執筆をあわせて ${books.all.length} 冊（版ちがいを含む）。表紙を押すと Amazon のページへ。`} />
             {BOOK_GROUPS.map((g) => (
               <div key={g.key} className="bk-group">
                 <h3 className="sub-h">
@@ -326,7 +325,7 @@ export default function Home() {
                           <span>{b.title}</span>
                           <small>
                             {b.publisher}
-                            {!['著', '共著', '編著', '分担執筆'].includes(b.role) ? `（${b.role}）` : ''}
+                            {!['著', '共著', '分担執筆'].includes(b.role) ? `（${b.role}）` : ''}
                           </small>
                         </li>
                       ))}
