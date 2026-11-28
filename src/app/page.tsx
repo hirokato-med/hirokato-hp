@@ -72,12 +72,12 @@ export default function Home() {
             <div className="hero-copy">
               <p className="kicker">{PROFILE_TITLE}　加藤浩晃 オフィシャルサイト</p>
               <h1>
-                どの未来を、
+                どんな未来を、
                 <br />
                 <em>つくるのか。</em>
               </h1>
               <p className="hero-lead">
-                眼科医として現場に立ち、厚生労働省で制度をつくり、起業して日本初のAI医療機器を世に出した。医療現場・制度・ビジネスをつなぎ、「どの未来をつくるのか」から逆算して、いまの行動に落とす。
+                眼科医として現場に立ち、厚生労働省で制度をつくり、起業して日本初のAI医療機器を世に出した。医療現場・制度・ビジネスをつなぎ、「どんな未来をつくるのか」から逆算して、いまの行動に落とす。
               </p>
               <Link className="omoi" href="/profile/">
                 {/* eslint-disable-next-line @next/next/no-img-element */}

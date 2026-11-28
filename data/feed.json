@@ -1,6 +1,14 @@
 {
- "updatedAt": "2026-11-28T08:22:16.775Z",
+ "updatedAt": "2026-11-28T12:43:54.230Z",
  "dx": [
+  {
+   "slug": "1128vol187function-health",
+   "vol": 187,
+   "date": "2026-11-27",
+   "title": "Function Health、検査結果から「次にやること」を会員ごとに出す機能を開始、専門医の予約とサプリの提案までつなげる",
+   "region": "海外",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/01d469c4-9467-4870-affa-21fc978c2b62_1083x487.png"
+  },
   {
    "slug": "1127vol186chatgptwebmd-igniteopenai",
    "vol": 186,
@@ -24,14 +32,6 @@
    "title": "Rock Healthレビュー、ウェアラブルの会社は診療を、診療の会社はウェアラブルを持ち始めた、Noomは腕のバンドを無料で配る",
    "region": "海外",
    "image": "https://substack-post-media.s3.amazonaws.com/public/images/a6af7760-eada-40c2-ad17-eff7bb31c10b_829x529.png"
-  },
-  {
-   "slug": "1124vol183cmsaiai",
-   "vol": 183,
-   "date": "2026-11-23",
-   "title": "米CMS、診療で使うAIを国としてどう広げるかの「ロードマップ」を公表、お金は「成果を出したAI」に払う",
-   "region": "海外",
-   "image": "https://substack-post-media.s3.amazonaws.com/public/images/9ed617a3-9fbe-418b-b484-c7fb71b32b4b_1318x635.png"
   }
  ],
  "note": [
