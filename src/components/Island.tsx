@@ -1,6 +1,6 @@
 /**
  * CREATIVE の島：ブロック（ボクセル）を斜め上から見た絵。ビルドのときに SVG を組み立てる。
- * 4つの建物が4つのステージ（音楽・ゲーム・ドット絵とグッズ・ハンカチと服）。押すとそのステージへ。
+ * 4つの建物が4つの欄（ドット絵・音楽・グッズ・つくり中）。押すとそのステージへ。
  */
 type V = { x: number; y: number; z: number; c: string };
 
@@ -22,10 +22,10 @@ const PATH = '#efe3c6';
 const WATER = '#6cc8f5';
 
 export const BUILDINGS = [
-  { id: 'music', label: '♪ 音楽', c: '#35b4f4', x: 1, y: 1, h: 5 },
-  { id: 'games', label: '▶ ゲーム', c: '#5ccc78', x: 12, y: 1, h: 4 },
-  { id: 'dotart', label: '◆ ドット絵', c: '#ffbe00', x: 1, y: 12, h: 3 },
-  { id: 'apparel', label: '★ ハンカチと服', c: '#ff1a1a', x: 12, y: 12, h: 4 },
+  { id: 'dotart', label: '◆ ドット絵', c: '#f06ba8', x: 1, y: 1, h: 5 },
+  { id: 'music', label: '♪ 音楽', c: '#35b4f4', x: 12, y: 1, h: 4 },
+  { id: 'goods', label: '★ グッズ', c: '#ffbe00', x: 1, y: 12, h: 3 },
+  { id: 'next', label: '▶ つくり中', c: '#5ccc78', x: 12, y: 12, h: 4 },
 ];
 
 function build(): V[] {
@@ -108,7 +108,7 @@ export function Island() {
   const minY = -12 * S;
   const h = 2 * N * CY + 2 * S + 12 * S;
   return (
-    <svg className="island" viewBox={`${minX} ${minY} ${w} ${h}`} role="img" aria-label="CREATIVE の島：音楽・ゲーム・ドット絵とグッズ・ハンカチと服の4つの建物">
+    <svg className="island" viewBox={`${minX} ${minY} ${w} ${h}`} role="img" aria-label="CREATIVE の地図：ドット絵・音楽・グッズ・つくり中の4つの建物">
       <g stroke="rgba(35,50,74,0.18)" strokeWidth="0.6" strokeLinejoin="round">
         {vox.map((v, i) => (
           <Cube key={i} {...v} />
