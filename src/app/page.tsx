@@ -66,6 +66,31 @@ function Cards({ items, n }: { items: Item[]; n: number }) {
 }
 
 /** 最初の n 件を見せ、残りは「もっと見る」で開く（今のサイトの掲載分はすべて載せる） */
+/** 件数が多い欄（講演）：画像のある新しい n 件をカードで見せ、残りはすべて一覧で開く */
+function MoreList({ items, n }: { items: Item[]; n: number }) {
+  const top = items.filter((x) => x.img || x.kind === '予定').slice(0, n);
+  const rest = items.filter((x) => !top.includes(x));
+  return (
+    <>
+      <Cards items={top} n={n} />
+      <details className="more">
+        <summary>ほか {rest.length} 件を見る（新しい順）</summary>
+        <ol className="press-list">
+          {rest.map((x) => (
+            <li key={(x.date ?? '') + x.title}>
+              <time>{x.date}</time>
+              <span>
+                {x.url ? <a href={x.url}>{x.title}</a> : x.title}
+                {x.media && <small>{x.media}</small>}
+              </span>
+            </li>
+          ))}
+        </ol>
+      </details>
+    </>
+  );
+}
+
 function More({ items, n }: { items: Item[]; n: number }) {
   if (items.length <= n) return <Cards items={items} n={n} />;
   return (
@@ -316,7 +341,7 @@ export default function Home() {
         <section className="sec c-green" id="media">
           <div className="wrap">
             <Chapter en="LECTURE" title="講演・登壇" lead={`学会・大学・官公庁・企業での講演、モデレーター。${act.lectures.length}件（新しい順）。`} more={{ href: s.profile.pdf, label: '執筆・講演 実績一覧（PDF）' }} />
-            <More items={act.lectures} n={9} />
+            <MoreList items={act.lectures} n={9} />
           </div>
         </section>
 
