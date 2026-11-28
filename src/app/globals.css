@@ -482,9 +482,10 @@ img { max-width: 100%; display: block; }
 .lb-nav { position: absolute; top: 8px; left: 8px; display: flex; gap: 6px; }
 .lb-nav button { width: 38px; height: 38px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, 0.92); cursor: pointer; }
 /* 音楽 */
-.songs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
-.songs a { display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center; background: #fff; border: 3px solid var(--pk); border-radius: 14px; box-shadow: 0 5px 0 var(--pk); padding: 10px; }
-.songs img { width: 120px; height: 120px; border-radius: 8px; object-fit: cover; }
+.songs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.songs a { display: flex; flex-direction: column; gap: 6px; background: #fff; border: 3px solid var(--pk); border-radius: 14px; box-shadow: 0 5px 0 var(--pk); padding: 10px; }
+.songs img { width: 100%; height: auto; aspect-ratio: 3 / 2; border-radius: 8px; object-fit: cover; background: #2a2a2a; }
+.songs span { padding: 4px 4px 2px; }
 .songs span { display: flex; flex-direction: column; gap: 4px; }
 .songs b { font-family: var(--pix); font-weight: 400; font-size: 19px; }
 .songs small { font-size: 12px; color: #5d6573; }
@@ -581,3 +582,8 @@ img { max-width: 100%; display: block; }
 @media (max-width: 560px) { .cf-confirm div { grid-template-columns: 1fr; gap: 2px; } .cp-h { font-size: 28px; } }
 
 .bk-part { font-style: normal; font-size: 11px; font-weight: 700; color: var(--cc); line-height: 1.4; }
+
+/* タイトルのドット文字は字形が下寄りなので、少し持ち上げて四角の真ん中に見せる */
+.tiles span { line-height: 1; padding-bottom: 0.16em; box-sizing: border-box; }
+@media (max-width: 860px) { .songs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .songs { grid-template-columns: 1fr; } }
