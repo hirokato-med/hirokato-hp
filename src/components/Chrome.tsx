@@ -3,23 +3,21 @@ import { LINKS, NAV } from '@/lib';
 import { PROFILE_TITLE } from '@/content/profile';
 
 /** 医療4.0 と同じ、講演スライドの6色の輪 */
-const PETALS: [string, number][] = [
-  ['#ff1a1a', -105],
-  ['#35b4f4', -45],
-  ['#00d6c9', 15],
-  ['#5ccc78', 75],
-  ['#f7ee00', 135],
-  ['#ffbe00', 195],
+/** 6色の輪：講演スライドのロゴと同じ形（医療4.0・iEducation と共通）。描く順＝重なり順（空色がいちばん上） */
+const RINGS: [string, number, number, number][] = [
+  ['#FF0000', 18.552, 14.199, 331.814],
+  ['#5BD078', 26.342, 29.269, 331.814],
+  ['#05E0DB', 31.212, 21.739, 266.5851],
+  ['#FFC000', 14.192, 21.989, 266.5851],
+  ['#FFFF00', 18.482, 29.809, 210.4079],
+  ['#31B6FD', 26.672, 14.679, 210.4079],
 ];
 export function Mark({ size = 44 }: { size?: number }) {
   return (
-    <svg className="mark" width={size} height={size} viewBox="0 0 40 40" aria-hidden>
-      {PETALS.map(([c, a]) => {
-        const r = (a * Math.PI) / 180;
-        const cx = 20 + 7.6 * Math.cos(r);
-        const cy = 20 + 7.6 * Math.sin(r);
-        return <ellipse key={c} cx={cx.toFixed(2)} cy={cy.toFixed(2)} rx="9.6" ry="5.4" fill="none" stroke={c} strokeWidth="2.2" transform={`rotate(${a} ${cx.toFixed(2)} ${cy.toFixed(2)})`} />;
-      })}
+    <svg className="mark" width={size} height={size} viewBox="0 0 45.4 44" aria-hidden>
+      {RINGS.map(([c, cx, cy, r]) => (
+        <ellipse key={c} cx={cx} cy={cy} rx="8.14" ry="12.195" fill="none" stroke={c} strokeWidth="2.5" transform={`rotate(${r} ${cx} ${cy})`} />
+      ))}
     </svg>
   );
 }
