@@ -1,751 +1,745 @@
 {
- "main": [
-  {
-   "title": "眼科点眼薬Note 2026-2027年 改訂7版：ジェネリックがわかる！市販薬もわかる！",
-   "role": "著",
-   "publisher": "メディカ出版",
-   "year": "2026.07",
-   "isbn": "9784840491327",
-   "amazon": "https://www.amazon.co.jp/dp/4840491321",
-   "img": "/img/books2/tenganote.webp",
-   "url": "https://store.medica.co.jp/item/302100156"
-  },
-  {
-   "title": "0次予防から始まる健康国家戦略：2040年における医療の未来予想図",
-   "role": "著",
-   "publisher": "メディカルレビュー社",
-   "year": "2026.07",
-   "isbn": "9784779229695",
-   "amazon": "https://www.amazon.co.jp/dp/4779229693",
-   "img": "/img/books2/zero.webp",
-   "url": "https://med.m-review.co.jp/merebo/products/detail/978-4-7792-2969-5"
-  },
-  {
-   "title": "疲労回復学BEST100：世界最先端の研究が教える新事実",
-   "role": "著",
-   "publisher": "総合法令出版",
-   "year": "2026.07",
-   "isbn": "9784868380498",
-   "amazon": "https://www.amazon.co.jp/dp/4868380494",
-   "img": "/img/books2/hirou.webp",
-   "url": "http://www.horei.com/book_978-486838-049-8.html"
-  },
-  {
-   "title": "眼科検査Note：眼科検査手帳（新版）",
-   "role": "編著",
-   "publisher": "メディカ出版",
-   "year": "2026.04",
-   "isbn": "9784840481892",
-   "amazon": "https://www.amazon.co.jp/dp/484048189X",
-   "img": "/img/books2/9784840481892.webp",
-   "url": "https://www.amazon.co.jp/dp/484048189X"
-  },
-  {
-   "title": "休養ベスト100：科学的根拠に基づく戦略的に休むスキル",
-   "role": "著",
-   "publisher": "日経BP",
-   "year": "2025.06",
-   "isbn": "9784296208074",
-   "amazon": "https://www.amazon.co.jp/dp/4296208071",
-   "img": "/img/books2/kyuyo.webp",
-   "url": "https://www.amazon.co.jp/dp/4296208071"
-  },
-  {
-   "title": "医療と算盤：2035年の医療崩壊を避け2040年の医療を創る思考法",
-   "role": "著",
-   "publisher": "メディカ出版",
-   "year": "2025.04",
-   "isbn": "9784840487634",
-   "amazon": "https://www.amazon.co.jp/dp/4840487634",
-   "img": "/img/books2/soroban.webp",
-   "url": "https://www.amazon.co.jp/dp/4840487634"
-  },
-  {
-   "title": "医療×起業：医師・医療者のためのスタートアップ起業ガイド",
-   "role": "編著",
-   "publisher": "メディカ出版",
-   "year": "2024.10",
-   "isbn": "9784840485296",
-   "amazon": "https://www.amazon.co.jp/dp/4840485291",
-   "img": "/img/books2/kigyo.webp",
-   "url": "https://www.amazon.co.jp/dp/4840485291"
-  },
-  {
-   "title": "デジタルヘルストレンド2023：最先端を走る135社が描く「医療4.0」の現在形",
-   "role": "編著",
-   "publisher": "メディカ出版",
-   "year": "2023.03",
-   "isbn": "9784840481700",
-   "amazon": "https://www.amazon.co.jp/dp/4840481709",
-   "img": "/img/books2/dht2023.webp",
-   "url": "https://www.amazon.co.jp/dp/4840481709"
-  },
-  {
-   "title": "医療4.0 実践編：これからのヘルステック戦略",
-   "role": "著",
-   "publisher": "日経BP",
-   "year": "2022.06",
-   "isbn": "9784296104420",
-   "amazon": "https://www.amazon.co.jp/dp/429610442X",
-   "img": "/img/books2/iryo40jissen.webp",
-   "url": "https://www.amazon.co.jp/dp/429610442X"
-  },
-  {
-   "title": "デジタルヘルストレンド2022：「医療4.0」時代に向けた111社の取り組み",
-   "role": "編著",
-   "publisher": "メディカ出版",
-   "year": "2022.03",
-   "isbn": "9784840478519",
-   "amazon": "https://www.amazon.co.jp/dp/4840478511",
-   "img": "/img/books2/dht2022.webp",
-   "url": "https://www.amazon.co.jp/dp/4840478511"
-  },
-  {
-   "title": "歯科オンライン診療の現在：ニューノーマル時代の診療スタイル",
-   "role": "監修",
-   "publisher": "インターアクション",
-   "year": "2021.03",
-   "isbn": "9784909066381",
-   "amazon": "https://www.amazon.co.jp/dp/4909066381",
-   "img": "/img/books2/9784909066381.webp",
-   "url": "https://www.amazon.co.jp/dp/4909066381"
-  },
-  {
-   "title": "デジタルヘルストレンド2021：「医療4.0」時代に向けた100社の取り組み",
-   "role": "編著",
-   "publisher": "メディカ出版",
-   "year": "2021.03",
-   "isbn": "9784840475228",
-   "amazon": "https://www.amazon.co.jp/dp/4840475229",
-   "img": "/img/books2/dht2021.webp",
-   "url": "https://www.amazon.co.jp/dp/4840475229"
-  },
-  {
-   "title": "医療4.0：第4次産業革命時代の医療",
-   "role": "著",
-   "publisher": "日経BP社",
-   "year": "2018.06",
-   "isbn": "9784822256104",
-   "amazon": "https://www.amazon.co.jp/dp/4822256103",
-   "img": "/img/books2/iryo40.webp",
-   "url": "https://www.amazon.co.jp/dp/4822256103"
-  },
-  {
-   "title": "Dr.加藤のこれだけ眼科（DVD）",
-   "role": "著（出演）",
-   "publisher": "ケアネット",
-   "year": "2016.01",
-   "isbn": "9784907232719",
-   "amazon": "https://www.amazon.co.jp/dp/4907232713",
-   "img": null,
-   "url": "https://www.amazon.co.jp/dp/4907232713"
-  },
-  {
-   "title": "プライマリ・ケア医&救急医のための眼科診療ガイド：これだけで眼科がわかる！",
-   "role": "著",
-   "publisher": "メディカ出版",
-   "year": "2015.03",
-   "isbn": "9784840553523",
-   "amazon": "https://www.amazon.co.jp/dp/4840553521",
-   "img": "/img/books2/9784840553523.webp",
-   "url": "https://www.amazon.co.jp/dp/4840553521"
-  },
-  {
-   "title": "眼科疾患Note：病気がわかる！カルテもわかる！",
-   "role": "著",
-   "publisher": "メディカ出版",
-   "year": "2013.02",
-   "isbn": "9784840440929",
-   "amazon": "https://www.amazon.co.jp/dp/4840440921",
-   "img": "/img/books2/9784840440929.webp",
-   "url": "https://www.amazon.co.jp/dp/4840440921"
-  },
-  {
-   "title": "加藤浩晃のセンターはこれだけ！数学I・A",
-   "role": "著",
-   "publisher": "文英堂",
-   "year": "2005.09",
-   "isbn": "4578012573",
-   "amazon": "https://www.amazon.co.jp/dp/4578012573",
-   "img": null,
-   "url": null
-  }
- ],
- "part": [
-  {
-   "title": "医良戦略2040：熱意を理性でドライブせよ",
-   "role": "分担執筆",
-   "publisher": "ロギカ書房",
-   "year": "2025.02",
-   "isbn": "9784911064177",
-   "amazon": "https://www.amazon.co.jp/dp/491106417X",
-   "url": "https://www.amazon.co.jp/dp/491106417X"
-  },
-  {
-   "title": "堀江貴文のChatGPT大全（TECHNIQUE 8 加藤浩晃（医師）×ChatGPT）",
-   "role": "分担執筆",
-   "publisher": "幻冬舎",
-   "year": "2023.08",
-   "isbn": "9784344041592",
-   "amazon": "https://www.amazon.co.jp/dp/4344041593",
-   "url": "https://www.amazon.co.jp/dp/4344041593"
-  },
-  {
-   "title": "DXスタートアップ革命",
-   "role": "分担執筆",
-   "publisher": "日経BP 日本経済新聞出版本部",
-   "year": "2021.07",
-   "isbn": "9784532183325",
-   "amazon": "https://www.amazon.co.jp/dp/4532183324",
-   "url": "https://www.amazon.co.jp/dp/4532183324"
-  },
-  {
-   "title": "第114回 医師国家試験問題解説",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2020.04",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "クエスチョン・バンク Select必修2021 看護師国家試験問題集",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2020.04",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "「医療4.0」を支える医療産業イノベーションの最前線：東京大学・医療産業イノベーション機構共催連続講座講演録",
-   "role": "分担執筆",
-   "publisher": "日経BP",
-   "year": "2019.07",
-   "isbn": "9784296103058",
-   "amazon": "https://www.amazon.co.jp/dp/4296103059",
-   "url": "https://www.amazon.co.jp/dp/4296103059"
-  },
-  {
-   "title": "第113回 医師国家試験問題解説",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2019.04",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "クエスチョン・バンク Select必修 看護師国家試験問題集2020",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2019.04",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "第110回 医師国家試験問題解説",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2016",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "医師国家試験のためのレビューブック マイナー 2017-2018",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2016",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "クエスチョン・バンク 医師国家試験問題解説2017 R 眼科",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2016",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "第109回 医師国家試験問題解説",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2015",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "クエスチョン・バンク2015 R 眼科",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2015",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "クエスチョン・バンク CBT 2016（vol.3 臨床後編／vol.4 連問編／vol.5）",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2015",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "眼科臨床エキスパート 知っておきたい屈折矯正手術（「角膜内リング」を分担執筆）",
-   "role": "分担執筆",
-   "publisher": "医学書院",
-   "year": "2014.11",
-   "isbn": "9784260020374",
-   "amazon": "https://www.amazon.co.jp/dp/4260020374",
-   "url": "https://www.amazon.co.jp/dp/4260020374"
-  },
-  {
-   "title": "第108回 医師国家試験問題解説",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2014",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "クエスチョン・バンク2014 R 眼科",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2014",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "医師国家試験のためのレビューブック マイナー 第5版",
-   "role": "分担執筆",
-   "publisher": "メディックメディア",
-   "year": "2014",
-   "isbn": null,
-   "amazon": null,
-   "url": null
-  },
-  {
-   "title": "専門医のための眼科診療クオリファイ ドライアイスペシャリストへの道",
-   "role": "分担執筆",
-   "publisher": "中山書店",
-   "year": "2013.11",
-   "isbn": "9784521734774",
-   "amazon": "https://www.amazon.co.jp/dp/4521734774",
-   "url": "https://www.amazon.co.jp/dp/4521734774"
-  }
- ],
+ "featured": {
+  "単著": [
+   {
+    "title": "0次予防から始まる健康国家戦略：2040年における医療の未来予想図",
+    "role": "著",
+    "publisher": "メディカルレビュー社",
+    "year": "2026.07",
+    "isbn": "9784779229695",
+    "amazon": "https://www.amazon.co.jp/dp/4779229693",
+    "img": "/img/books2/zero.webp",
+    "url": "https://med.m-review.co.jp/merebo/products/detail/978-4-7792-2969-5"
+   },
+   {
+    "title": "医療と算盤：2035年の医療崩壊を避け2040年の医療を創る思考法",
+    "role": "著",
+    "publisher": "メディカ出版",
+    "year": "2025.04",
+    "isbn": "9784840487634",
+    "amazon": "https://www.amazon.co.jp/dp/4840487634",
+    "img": "/img/books2/soroban.webp",
+    "url": "https://www.amazon.co.jp/dp/4840487634"
+   },
+   {
+    "title": "医療4.0 実践編：これからのヘルステック戦略",
+    "role": "著",
+    "publisher": "日経BP",
+    "year": "2022.06",
+    "isbn": "9784296104420",
+    "amazon": "https://www.amazon.co.jp/dp/429610442X",
+    "img": "/img/books2/iryo40jissen.webp",
+    "url": "https://www.amazon.co.jp/dp/429610442X"
+   },
+   {
+    "title": "医療4.0：第4次産業革命時代の医療",
+    "role": "著",
+    "publisher": "日経BP社",
+    "year": "2018.06",
+    "isbn": "9784822256104",
+    "amazon": "https://www.amazon.co.jp/dp/4822256103",
+    "img": "/img/books2/iryo40.webp",
+    "url": "https://www.amazon.co.jp/dp/4822256103"
+   },
+   {
+    "title": "疲労回復学BEST100：世界最先端の研究が教える新事実",
+    "role": "著",
+    "publisher": "総合法令出版",
+    "year": "2026.07",
+    "isbn": "9784868380498",
+    "amazon": "https://www.amazon.co.jp/dp/4868380494",
+    "img": "/img/books2/hirou.webp",
+    "url": "http://www.horei.com/book_978-486838-049-8.html"
+   },
+   {
+    "title": "休養ベスト100：科学的根拠に基づく戦略的に休むスキル",
+    "role": "著",
+    "publisher": "日経BP",
+    "year": "2025.06",
+    "isbn": "9784296208074",
+    "amazon": "https://www.amazon.co.jp/dp/4296208071",
+    "img": "/img/books2/kyuyo.webp",
+    "url": "https://www.amazon.co.jp/dp/4296208071"
+   },
+   {
+    "title": "眼科点眼薬Note 2026-2027年 改訂7版：ジェネリックがわかる！市販薬もわかる！",
+    "role": "著",
+    "publisher": "メディカ出版",
+    "year": "2026.07",
+    "isbn": "9784840491327",
+    "amazon": "https://www.amazon.co.jp/dp/4840491321",
+    "img": "/img/books2/tenganote.webp",
+    "url": "https://store.medica.co.jp/item/302100156"
+   },
+   {
+    "title": "眼科疾患Note：病気がわかる！カルテもわかる！",
+    "role": "著",
+    "publisher": "メディカ出版",
+    "year": "2013.02",
+    "isbn": "9784840440929",
+    "amazon": "https://www.amazon.co.jp/dp/4840440921",
+    "img": "/img/books2/9784840440929.webp",
+    "url": "https://www.amazon.co.jp/dp/4840440921"
+   },
+   {
+    "title": "プライマリ・ケア医&救急医のための眼科診療ガイド：これだけで眼科がわかる！",
+    "role": "著",
+    "publisher": "メディカ出版",
+    "year": "2015.03",
+    "isbn": "9784840553523",
+    "amazon": "https://www.amazon.co.jp/dp/4840553521",
+    "img": "/img/books2/9784840553523.webp",
+    "url": "https://www.amazon.co.jp/dp/4840553521"
+   },
+   {
+    "title": "Dr.加藤のこれだけ眼科（DVD）",
+    "role": "著（出演）",
+    "publisher": "ケアネット",
+    "year": "2016.01",
+    "isbn": "9784907232719",
+    "amazon": "https://www.amazon.co.jp/dp/4907232713",
+    "img": null,
+    "url": "https://www.amazon.co.jp/dp/4907232713"
+   }
+  ],
+  "編著": [
+   {
+    "title": "医療×起業：医師・医療者のためのスタートアップ起業ガイド",
+    "role": "編著",
+    "publisher": "メディカ出版",
+    "year": "2024.10",
+    "isbn": "9784840485296",
+    "amazon": "https://www.amazon.co.jp/dp/4840485291",
+    "img": "/img/books2/kigyo.webp",
+    "url": "https://www.amazon.co.jp/dp/4840485291"
+   },
+   {
+    "title": "デジタルヘルストレンド2023：最先端を走る135社が描く「医療4.0」の現在形",
+    "role": "編著",
+    "publisher": "メディカ出版",
+    "year": "2023.03",
+    "isbn": "9784840481700",
+    "amazon": "https://www.amazon.co.jp/dp/4840481709",
+    "img": "/img/books2/dht2023.webp",
+    "url": "https://www.amazon.co.jp/dp/4840481709"
+   },
+   {
+    "title": "デジタルヘルストレンド2022：「医療4.0」時代に向けた111社の取り組み",
+    "role": "編著",
+    "publisher": "メディカ出版",
+    "year": "2022.03",
+    "isbn": "9784840478519",
+    "amazon": "https://www.amazon.co.jp/dp/4840478511",
+    "img": "/img/books2/dht2022.webp",
+    "url": "https://www.amazon.co.jp/dp/4840478511"
+   },
+   {
+    "title": "デジタルヘルストレンド2021：「医療4.0」時代に向けた100社の取り組み",
+    "role": "編著",
+    "publisher": "メディカ出版",
+    "year": "2021.03",
+    "isbn": "9784840475228",
+    "amazon": "https://www.amazon.co.jp/dp/4840475229",
+    "img": "/img/books2/dht2021.webp",
+    "url": "https://www.amazon.co.jp/dp/4840475229"
+   },
+   {
+    "title": "眼科検査Note：眼科検査手帳（新版）",
+    "role": "編著",
+    "publisher": "メディカ出版",
+    "year": "2026.04",
+    "isbn": "9784840481892",
+    "amazon": "https://www.amazon.co.jp/dp/484048189X",
+    "img": "/img/books2/9784840481892.webp",
+    "url": "https://www.amazon.co.jp/dp/484048189X"
+   }
+  ],
+  "共著": [
+   {
+    "title": "医良戦略2040 PART II：熱意を理性でドライブせよ",
+    "role": "共著",
+    "publisher": "ロギカ書房",
+    "year": "2025.02",
+    "isbn": "9784911064177",
+    "amazon": "https://www.amazon.co.jp/dp/491106417X",
+    "url": "https://www.amazon.co.jp/dp/491106417X",
+    "img": "/img/books2/iryo-senryaku2040.webp"
+   },
+   {
+    "title": "堀江貴文のChatGPT大全",
+    "role": "共著",
+    "publisher": "幻冬舎",
+    "year": "2023.08",
+    "isbn": "9784344041592",
+    "amazon": "https://www.amazon.co.jp/dp/4344041593",
+    "url": "https://www.amazon.co.jp/dp/4344041593",
+    "img": "/img/books2/chatgpt-taizen.webp"
+   },
+   {
+    "title": "歯科オンライン診療の現在：ニューノーマル時代の診療スタイル",
+    "role": "共著",
+    "publisher": "インターアクション",
+    "year": "2021.03",
+    "isbn": "9784909066381",
+    "amazon": "https://www.amazon.co.jp/dp/4909066381",
+    "img": "/img/books2/9784909066381.webp",
+    "url": "https://www.amazon.co.jp/dp/4909066381"
+   },
+   {
+    "title": "DXスタートアップ革命",
+    "role": "共著",
+    "publisher": "日経BP 日本経済新聞出版本部",
+    "year": "2021.07",
+    "isbn": "9784532183325",
+    "amazon": "https://www.amazon.co.jp/dp/4532183324",
+    "url": "https://www.amazon.co.jp/dp/4532183324",
+    "img": "/img/books2/dx-startup.webp"
+   }
+  ],
+  "受験参考書": [
+   {
+    "title": "加藤浩晃のセンターはこれだけ！数学I・A（新課程）",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": "2005.09",
+    "isbn": "4578012573",
+    "amazon": "https://www.amazon.co.jp/dp/4578012573",
+    "img": "/img/books2/math-center-1a-shin.webp"
+   },
+   {
+    "title": "加藤浩晃のセンターはこれだけ！数学II・B（新課程）",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": "2005",
+    "img": "/img/books2/math-center-2b-shin.webp"
+   },
+   {
+    "title": "加藤浩晃のセンターはこれだけ！数学I・A",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": "2004",
+    "img": "/img/books2/math-center-1a.webp"
+   },
+   {
+    "title": "加藤浩晃のセンターはこれだけ！数学II・B",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": "2004",
+    "img": "/img/books2/math-center-2b.webp"
+   },
+   {
+    "title": "ウィナー2 数学I・A・II・B 大学入試180（三訂版）",
+    "role": "執筆（文英堂編集部 編）",
+    "publisher": "文英堂",
+    "year": null,
+    "img": "/img/books2/math-winner2-180.webp"
+   },
+   {
+    "title": "ウィナー2 大学入試 実力養成 数学I・A・II・B",
+    "role": "執筆（文英堂編集部 編）",
+    "publisher": "文英堂",
+    "year": null,
+    "img": "/img/books2/math-winner2-jitsuryoku.webp"
+   }
+  ]
+ },
  "all": [
   {
    "year": "2026",
    "title": "眼科検査Note（新版）",
    "publisher": "メディカ出版",
-   "role": "編著"
+   "role": "編著",
+   "group": "編著"
   },
   {
    "year": "2026",
    "title": "眼科点眼薬Note 2026-2027年 改訂7版",
    "publisher": "メディカ出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2026",
    "title": "0次予防から始まる健康国家戦略",
    "publisher": "メディカルレビュー社",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2026",
    "title": "疲労回復学BEST100",
    "publisher": "総合法令出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2025",
-   "title": "医良戦略2040",
+   "title": "医良戦略2040 PART II",
    "publisher": "ロギカ書房",
-   "role": "分担執筆"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2025",
    "title": "医療と算盤",
    "publisher": "メディカ出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2025",
    "title": "休養ベスト100",
    "publisher": "日経BP",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2024",
    "title": "眼科点眼薬Note 2024-2025年 改訂6版",
    "publisher": "メディカ出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2024",
    "title": "医療×起業",
    "publisher": "メディカ出版",
-   "role": "編著"
+   "role": "編著",
+   "group": "編著"
   },
   {
    "year": "2023",
    "title": "デジタルヘルストレンド2023",
    "publisher": "メディカ出版",
-   "role": "編著"
+   "role": "編著",
+   "group": "編著"
   },
   {
    "year": "2023",
    "title": "堀江貴文のChatGPT大全",
    "publisher": "幻冬舎",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2022",
    "title": "デジタルヘルストレンド2022",
    "publisher": "メディカ出版",
-   "role": "編著"
+   "role": "編著",
+   "group": "編著"
   },
   {
    "year": "2022",
    "title": "医療4.0 実践編：これからのヘルステック戦略",
    "publisher": "日経BP",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2022",
    "title": "眼科点眼薬Note 2022-2023年 改訂5版",
    "publisher": "メディカ出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2021",
    "title": "デジタルヘルストレンド2021",
    "publisher": "メディカ出版",
-   "role": "編著"
+   "role": "編著",
+   "group": "編著"
   },
   {
    "year": "2021",
    "title": "歯科オンライン診療の現在",
    "publisher": "インターアクション",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2021",
    "title": "DXスタートアップ革命",
    "publisher": "日経BP 日本経済新聞出版",
-   "role": "分担執筆"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2020",
    "title": "クエスチョン・バンク 医師国家試験問題解説 2021 R 眼科",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2020",
    "title": "第114回 医師国家試験問題解説",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2020",
    "title": "クエスチョン・バンク Select必修 2021 看護師国家試験問題集",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2020",
    "title": "眼科点眼薬Note 2020-2021年 改訂4版",
    "publisher": "メディカ出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2019",
    "title": "クエスチョン・バンク 医師国家試験問題解説 2020 R 眼科",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2019",
    "title": "クエスチョン・バンク CBT 2020 vol.4 プール問題 連問編",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2019",
    "title": "第113回 医師国家試験問題解説",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2019",
    "title": "クエスチョン・バンク Select必修 看護師国家試験問題集 2020",
    "publisher": "メディックメディア",
-   "role": "共著"
-  },
-  {
-   "year": "2019",
-   "title": "「医療4.0」を支える医療産業イノベーションの最前線",
-   "publisher": "日経BP",
-   "role": "分担執筆"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2018",
    "title": "クエスチョン・バンク 医師国家試験問題解説 2019 R 眼科",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2018",
    "title": "クエスチョン・バンク CBT 2019 vol.4 プール問題 連問編",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2018",
    "title": "第112回 医師国家試験問題解説",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2018",
    "title": "眼科点眼薬Note 2018-2019年 改訂3版",
    "publisher": "メディカ出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2018",
    "title": "クエスチョン・バンク Select必修 看護師国家試験問題集 2019",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2018",
    "title": "医療4.0：第4次産業革命時代の医療",
    "publisher": "日経BP",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2017",
    "title": "クエスチョン・バンク 医師国家試験問題解説 2018 R 眼科",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2017",
    "title": "クエスチョン・バンク CBT 2018 vol.4 プール問題 連問編",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2017",
    "title": "第111回 医師国家試験問題解説",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2017",
    "title": "クエスチョン・バンク CBT 2018 vol.5 最新復元問題",
    "publisher": "メディックメディア",
-   "role": "共著"
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2016",
    "title": "第110回 医師国家試験問題解説",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2016",
    "title": "クエスチョン・バンク 2017 R 眼科",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2016",
    "title": "QB クエスチョン・バンク CBT 2017 3 臨床後編・4 連問編",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2016",
    "title": "Dr.加藤のこれだけ眼科（DVD）",
    "publisher": "ケアネット",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2016",
    "title": "レビューブック マイナー 2017-2018",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2015",
    "title": "第109回 医師国家試験問題解説",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2015",
    "title": "クエスチョン・バンク 2016 R 眼科",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2015",
    "title": "プライマリ・ケア医&救急医のための眼科診療ガイド",
    "publisher": "メディカ出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2015",
    "title": "QB クエスチョン・バンク CBT 2016 3 臨床後編・4 連問編",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2015",
    "title": "クエスチョン・バンク CBT 2016 vol.5",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2015",
    "title": "眼科点眼薬Note 第2版",
    "publisher": "メディカ出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2014",
    "title": "第108回 医師国家試験問題解説",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2014",
    "title": "クエスチョン・バンク 2015 R 眼科",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2014",
    "title": "クエスチョン・バンク CBT 2015 vol.5",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2014",
    "title": "眼科診療クオリファイ ドライアイスペシャリストへの道（横井則彦 編）",
    "publisher": "中山書店",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2014",
    "title": "レビューブック マイナー 第5版",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2014",
    "title": "眼科臨床エキスパート 知っておきたい屈折矯正手術",
    "publisher": "医学書院",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2013",
    "title": "眼科疾患Note",
    "publisher": "メディカ出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2013",
    "title": "第107回 医師国家試験問題解説",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2013",
    "title": "クエスチョン・バンク CBT 2014 vol.5",
    "publisher": "メディックメディア",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2013",
    "title": "必修対策ハンドブック 改訂第3版",
    "publisher": "MEC出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2012",
    "title": "眼科点眼薬Note",
    "publisher": "メディカ出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2012",
    "title": "ES NOW 12 眼科手術のトラブルシューティング「翼状片手術」（横井則彦と共著）",
    "publisher": "メジカルビュー社",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2010",
    "title": "眼科検査Note（監修：木下茂）",
    "publisher": "メディカ出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2010",
    "title": "ポリクリポケットブック 第2版",
    "publisher": "MEC出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2010",
    "title": "新人スタッフのためのこれだけ点眼薬100「角膜感染症によく使用される点眼薬」（奥村直毅・木下茂 編）",
    "publisher": "メディカ出版",
-   "role": "分担執筆"
+   "role": "分担執筆",
+   "group": "分担執筆"
   },
   {
    "year": "2009",
    "title": "ポリクリポケットブック",
    "publisher": "MEC出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2009",
    "title": "必修対策ハンドブック 第2版",
    "publisher": "MEC出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2008",
    "title": "必修対策ハンドブック",
    "publisher": "MEC出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2007",
    "title": "国試ナビ 必修・禁忌",
    "publisher": "MEC出版",
-   "role": "著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2005",
+   "title": "加藤浩晃のセンターはこれだけ！数学I・A（新課程）",
+   "publisher": "文英堂",
+   "role": "著",
+   "group": "受験参考書"
+  },
+  {
+   "year": "2005",
+   "title": "加藤浩晃のセンターはこれだけ！数学II・B（新課程）",
+   "publisher": "文英堂",
+   "role": "著",
+   "group": "受験参考書"
+  },
+  {
+   "year": "2004",
    "title": "加藤浩晃のセンターはこれだけ！数学I・A",
    "publisher": "文英堂",
-   "role": "著"
+   "role": "著",
+   "group": "受験参考書"
+  },
+  {
+   "year": "2004",
+   "title": "加藤浩晃のセンターはこれだけ！数学II・B",
+   "publisher": "文英堂",
+   "role": "著",
+   "group": "受験参考書"
+  },
+  {
+   "year": "2003〜",
+   "title": "ウィナー2 数学I・A・II・B 大学入試180（三訂版）",
+   "publisher": "文英堂",
+   "role": "執筆（文英堂編集部 編）",
+   "group": "受験参考書"
+  },
+  {
+   "year": "2003〜",
+   "title": "ウィナー2 大学入試 実力養成 数学I・A・II・B",
+   "publisher": "文英堂",
+   "role": "執筆（文英堂編集部 編）",
+   "group": "受験参考書"
   }
  ]
 }

@@ -200,7 +200,7 @@
   },
   {
    "date": "2025.06.12",
-   "title": "ビザスクで「未来構想から逆算する 〜2040年の医療・ヘルスケア市場の展望と戦略的アプローチ〜」というテーマで講演しました。",
+   "title": "ビザスクで「未来構想から逆算する 〜2040年の医療・ヘルスケア市場の展望と戦略的アプローチ〜」というテーマで講演し、1,300名以上に参加いただきました。",
    "url": "https://visasq.co.jp/seminar/healthcare0612",
    "img": "/img/site/02dd8dfe0b1800e50515584cffcc506a.jpg",
    "media": "株式会社ビザスク",
@@ -316,6 +316,15 @@
    "plan": false
   },
   {
+   "date": "2023.09.13",
+   "title": "日経SDGsフェス ヘルスケアDX会議で、「医療4.0 デジタル大変革がカギとなる 日本の医療・ヘルスケアの近未来」というテーマで基調講演を行いました。",
+   "url": "https://project.nikkeibp.co.jp/event/sdgs2022/09/health_care/",
+   "img": "/img/site/1718157633.png",
+   "media": "日本経済新聞社・日経BP（日経SDGsフェス）",
+   "kind": "KEYNOTE",
+   "plan": false
+  },
+  {
    "date": "2023.06.22",
    "title": "日経主催 SX/DX/GX Summit のシンポジウム「データが切り拓く持続可能性、両利きの医療と両利きの経営」に登壇しました。",
    "url": null,
@@ -349,15 +358,6 @@
    "img": "/img/media/a25545e85a07.webp",
    "media": "LINK-J",
    "kind": "PANEL",
-   "plan": false
-  },
-  {
-   "date": "2022.09.14",
-   "title": "日経SDGsフェス ヘルスケアDX会議で、「医療4.0 デジタル大変革がカギとなる 日本の医療・ヘルスケアの近未来」というテーマで基調講演を行いました。",
-   "url": "https://project.nikkeibp.co.jp/event/sdgs2022/09/health_care/",
-   "img": "/img/site/1718157633.png",
-   "media": "日本経済新聞社・日経BP（日経SDGsフェス）",
-   "kind": "KEYNOTE",
    "plan": false
   },
   {
@@ -499,27 +499,27 @@
    "kind": "TV・VIDEO"
   },
   {
-   "date": null,
-   "title": "フジテレビ「ミラクルビト〜未来を創る人〜」で特集され、2週にわたり放送されました。",
+   "date": "2022.01.17",
+   "title": "フジテレビ「ミラクルビト〜未来を創る人〜」で特集され、2週にわたり放送されました（2022年1月17日・24日）。",
    "url": "https://www.fujitv.co.jp/miraclebito/",
    "img": "/img/site/1718594920.jpg",
-   "media": null,
+   "media": "フジテレビ",
    "kind": "TV・VIDEO"
   },
   {
-   "date": null,
+   "date": "2019.03.23",
    "title": "TOKYO MX「田村淳の訊きたい放題！」に出演しました。",
    "url": "https://s.mxtv.jp/variety/kikitai/",
    "img": "/img/site/1718595381.jpg",
-   "media": null,
+   "media": "TOKYO MX",
    "kind": "TV・VIDEO"
   },
   {
-   "date": null,
-   "title": "NHK BS「ワールドニュース」に出演しました。（2017年9月）",
+   "date": "2017.09",
+   "title": "NHK BS「ワールドニュース」に出演しました。",
    "url": null,
    "img": "/img/site/1718604911.jpg",
-   "media": null,
+   "media": "NHK BS",
    "kind": "TV・VIDEO"
   }
  ],
@@ -538,14 +538,6 @@
    "url": "https://president.jp/articles/-/116574",
    "img": "/img/media/286c4bccf60f.webp",
    "media": "プレジデントオンライン",
-   "kind": "WEB"
-  },
-  {
-   "date": "2026.07.17",
-   "title": "平日は休んで、週末に動く。エビデンスに基づく新しい「疲労回復」習慣（『疲労回復学BEST100』書評）",
-   "url": "https://www.lifehacker.jp/article/2607-book_to_read-1994/",
-   "img": "/img/media/a6d846a4c7b3.webp",
-   "media": "ライフハッカー・ジャパン【毎日書評】",
    "kind": "WEB"
   },
   {
@@ -573,27 +565,11 @@
    "kind": "WEB"
   },
   {
-   "date": "2025.09.01",
-   "title": "『休養ベスト100』の要約が掲載",
-   "url": "https://www.flierinc.com/summary/4299",
-   "img": "/img/media/1d0aa383009d.webp",
-   "media": "flier（フライヤー）",
-   "kind": "WEB"
-  },
-  {
    "date": "2025.08.06",
    "title": "忙しい人こそ必読、「休養スキル」を高める15の習慣",
    "url": "https://business.nikkei.com/atcl/gen/19/00636/080100048/",
    "img": "/img/media/a416d2582597.webp",
    "media": "日経ビジネス電子版",
-   "kind": "WEB"
-  },
-  {
-   "date": "2025.08.05",
-   "title": "『休養ベスト100』読者プレゼントで紹介",
-   "url": "https://www.nikkan-gendai.com/articles/view/present/375756",
-   "img": "/img/media/40614d0c4433.webp",
-   "media": "日刊ゲンダイDIGITAL",
    "kind": "WEB"
   },
   {
@@ -862,7 +838,7 @@
   {
    "media": "日本経済新聞「元気の処方箋」",
    "count": 18,
-   "from": "2023.02.27",
+   "from": "2021.07.31",
    "to": "2026.11.10",
    "latest": {
     "date": "2026.11.10",
@@ -961,7 +937,8 @@
      "title": "アンチエイジングの目的、美容よりも健康増進",
      "url": "https://www.nikkei.com/article/DGXZQOUD094LP0Z00C23A2000000/"
     }
-   ]
+   ],
+   "countLabel": "30回以上"
   },
   {
    "media": "ダイヤモンド・オンライン「ビジネスマンが知っておきたい『男性更年期』の話」",
@@ -1020,6 +997,78 @@
      "url": "https://business.nikkei.com/atcl/gen/19/00752/"
     }
    ]
+  },
+  {
+   "media": "クリニックばんぶう（日本医療企画）「デジタルヘルスの今と可能性」",
+   "countLabel": "約70回",
+   "from": "2017.12",
+   "to": "",
+   "latest": {
+    "date": "2023.04",
+    "title": "第57回 次世代の医療ニーズに応えられる診療所モデルの構築を模索する",
+    "url": null
+   },
+   "img": null
+  },
+  {
+   "media": "レジデントノート（羊土社）眼科の連載",
+   "count": 33,
+   "from": "2015.12",
+   "to": "2018.08",
+   "latest": {
+    "date": "2018.08",
+    "title": "研修医のための眼科の症例",
+    "url": null
+   },
+   "img": null
+  },
+  {
+   "media": "総合診療（医学書院）「眼科Q&A相談室」",
+   "count": 12,
+   "from": "2015.10",
+   "to": "2016.09",
+   "latest": {
+    "date": "2016.09",
+    "title": "眼科Q&A相談室",
+    "url": null
+   },
+   "img": null
+  },
+  {
+   "media": "事業構想 PROJECT DESIGN ONLINE「ヘルスケアビジネスの新戦略」",
+   "count": 15,
+   "from": "2020.09",
+   "to": "2021.09",
+   "latest": {
+    "date": "2021.09",
+    "title": "ヘルスケアビジネスの新戦略",
+    "url": null
+   },
+   "img": null
+  },
+  {
+   "media": "東京商工会議所新聞「デジタルヘルス」",
+   "count": 6,
+   "from": "2018.04",
+   "to": "2018.06",
+   "latest": {
+    "date": "2018.06",
+    "title": "デジタルヘルス",
+    "url": null
+   },
+   "img": null
+  },
+  {
+   "media": "眼科ケア（メディカ出版）「現場が気になる！最新眼科検査機器」",
+   "count": 5,
+   "from": "2011.05",
+   "to": "2012.02",
+   "latest": {
+    "date": "2012.02",
+    "title": "最新眼科検査機器",
+    "url": null
+   },
+   "img": null
   }
  ],
  "magazine": [

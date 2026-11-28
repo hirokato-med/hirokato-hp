@@ -79,16 +79,51 @@ function More({ items, n }: { items: Item[]; n: number }) {
   );
 }
 
-type Book = { title: string; role: string; publisher: string; year?: string; isbn?: string | null; amazon?: string | null; img?: string | null; url?: string | null };
-const books: { main: Book[]; part: Book[]; all: Book[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'books.json'), 'utf8'));
-/** 中心の4冊（CLAUDE.md）を先頭に、残りは新しい順 */
-const CORE = ['0次予防から始まる健康国家戦略', '医療と算盤', '医療4.0 実践編', '医療4.0'];
-const mainBooks = [
-  ...CORE.map((c) => books.main.find((b) => b.title.split('：')[0] === c)).filter((b): b is Book => !!b),
-  ...books.main.filter((b) => !CORE.includes(b.title.split('：')[0])),
+type Book = { title: string; role: string; publisher: string; year?: string | null; isbn?: string | null; amazon?: string | null; img?: string | null; url?: string | null; group?: string };
+const books: { featured: Record<string, Book[]>; all: Book[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'books.json'), 'utf8'));
+/** 著書の分け方（本人の指示：単著と共著を分ける） */
+const BOOK_GROUPS: { key: string; label: string; note?: string }[] = [
+  { key: '単著', label: '単著' },
+  { key: '編著', label: '編著' },
+  { key: '共著', label: '共著' },
+  { key: '受験参考書', label: '受験参考書', note: '医学部時代、予備校で数学を教えていたころの本。' },
 ];
+const LIST_GROUPS = ['単著', '編著', '共著', '分担執筆', '受験参考書'];
 
-type Series = { media: string; count: number; from: string; to: string; latest: { date: string; title: string; url: string }; img?: string | null };
+function BookShelf({ items }: { items: Book[] }) {
+  return (
+    <ul className="books">
+      {items.map((b) => {
+        const cover = b.img ? img(b.img) : null;
+        const title = b.title.split('：')[0];
+        const inner = (
+          <>
+            {cover ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={cover} alt={`『${title}』`} loading="lazy" />
+            ) : (
+              <span className="bk-text" aria-hidden>
+                {title}
+              </span>
+            )}
+            <b>{title}</b>
+            <small>
+              {b.year ? `${b.year.slice(0, 4)}　` : ''}
+              {b.publisher}
+              {!['著', '共著', '編著'].includes(b.role) ? `（${b.role.replace(/（出演）/, '')}）` : ''}
+            </small>
+          </>
+        );
+        const href = b.amazon ?? b.url;
+        return <li key={b.title}>{href ? <a href={href}>{inner}</a> : <div>{inner}</div>}</li>;
+      })}
+    </ul>
+  );
+}
+
+type Series = { media: string; count?: number; countLabel?: string; from: string; to: string; latest: { date: string; title: string; url: string | null }; img?: string | null };
+type Press = { no: number; authors: string; title: string; source: string; vol: string; year: string; url: string };
+const press: Press[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'press.json'), 'utf8'));
 const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
 
 export default function Home() {
@@ -239,46 +274,40 @@ export default function Home() {
         {/* 著書（data/books.json。押すと Amazon へ） */}
         <section className="sec c-teal" id="books">
           <div className="wrap">
-            <Chapter en="BOOKS" title="著書" lead="『医療4.0』から『0次予防から始まる健康国家戦略』まで。監修・分担執筆を含め40冊以上。表紙を押すと Amazon のページへ。" />
-            <ul className="books">
-              {mainBooks.map((b) => {
-                const cover = b.img ? img(b.img) : null;
-                const title = b.title.split('：')[0];
-                const inner = (
-                  <>
-                    {cover ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img src={cover} alt={`『${title}』`} loading="lazy" />
-                    ) : (
-                      <span className="bk-text" aria-hidden>
-                        {title}
-                      </span>
-                    )}
-                    <b>{title}</b>
-                    <small>
-                      {b.year?.slice(0, 4)}　{b.publisher}
-                      {b.role !== '著' ? `（${b.role.replace(/（.*）/, '')}）` : ''}
-                    </small>
-                  </>
-                );
-                const href = b.amazon ?? b.url;
-                return <li key={b.title}>{href ? <a href={href}>{inner}</a> : <div>{inner}</div>}</li>;
-              })}
-            </ul>
+            <Chapter en="BOOKS" title="著書" lead={`『医療4.0』から『0次予防から始まる健康国家戦略』まで。単著・編著・共著・分担執筆をあわせて ${books.all.length} 冊（版ちがいを含む）。表紙を押すと Amazon のページへ。`} />
+            {BOOK_GROUPS.map((g) => (
+              <div key={g.key} className="bk-group">
+                <h3 className="sub-h">
+                  {g.label}
+                  <small>{books.all.filter((b) => b.group === g.key).length} 冊</small>
+                </h3>
+                {g.note && <p className="bk-note">{g.note}</p>}
+                <BookShelf items={books.featured[g.key]} />
+              </div>
+            ))}
             <details className="more">
-              <summary>すべての著書・執筆（{books.all.length} 冊）を見る</summary>
-              <ul className="part-books">
-                {books.all.map((b) => (
-                  <li key={b.year + b.title}>
-                    <time>{b.year}</time>
-                    <span>{b.title}</span>
-                    <small>
-                      {b.publisher}
-                      {b.role !== '著' ? `（${b.role}）` : ''}
-                    </small>
-                  </li>
-                ))}
-              </ul>
+              <summary>すべての著書・執筆（版ちがいを含む {books.all.length} 冊）を見る</summary>
+              {LIST_GROUPS.map((g) => (
+                <div key={g} className="bk-list">
+                  <h4>
+                    {g}（{books.all.filter((b) => b.group === g).length}）
+                  </h4>
+                  <ul className="part-books">
+                    {books.all
+                      .filter((b) => b.group === g)
+                      .map((b) => (
+                        <li key={b.year + b.title}>
+                          <time>{b.year}</time>
+                          <span>{b.title}</span>
+                          <small>
+                            {b.publisher}
+                            {!['著', '共著', '編著', '分担執筆'].includes(b.role) ? `（${b.role}）` : ''}
+                          </small>
+                        </li>
+                      ))}
+                  </ul>
+                </div>
+              ))}
             </details>
           </div>
         </section>
@@ -297,23 +326,28 @@ export default function Home() {
             <Chapter en="MEDIA" title="メディア" lead="新聞・Webの連載、テレビ・動画・ラジオ、Web・雑誌の記事。" />
             <h3 className="sub-h">連載</h3>
             <ul className="series">
-              {act.series.map((r) => (
-                <li key={r.media}>
-                  <a href={r.latest.url}>
-                    {r.img && (
+              {act.series.map((r) => {
+                const inner = (
+                  <>
+                    {r.img ? (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img src={img(r.img)!} alt="" loading="lazy" />
+                    ) : (
+                      <span className="se-mag" aria-hidden>
+                        連載
+                      </span>
                     )}
                     <span>
                       <em>
-                        {r.count > 1 ? `全${r.count}回` : '連載'}　{r.from.slice(0, 7)}〜{r.to.slice(0, 7)}
+                        {r.countLabel ?? (r.count && r.count > 1 ? `全${r.count}回` : '連載')}　{r.from.slice(0, 7)}〜{r.to.slice(0, 7)}
                       </em>
                       <b>{r.media}</b>
-                      <small>最新回：{r.latest.title}</small>
+                      {r.latest.url && <small>最新回：{r.latest.title}</small>}
                     </span>
-                  </a>
-                </li>
-              ))}
+                  </>
+                );
+                return <li key={r.media}>{r.latest.url ? <a href={r.latest.url}>{inner}</a> : <div>{inner}</div>}</li>;
+              })}
             </ul>
             <h3 className="sub-h">テレビ・動画・ラジオ</h3>
             <More items={act.video} n={6} />
@@ -332,6 +366,23 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+            <details className="more">
+              <summary>学術誌・雑誌・Web への執筆と掲載（{press.length} 件・2010〜2024年）を見る</summary>
+              <ol className="press-list">
+                {[...press].reverse().map((x) => (
+                  <li key={x.no}>
+                    <time>{x.year}</time>
+                    <span>
+                      {x.url ? <a href={x.url}>{x.title}</a> : x.title}
+                      <small>
+                        {[x.source, x.vol].filter(Boolean).join('　')}
+                        {x.authors && x.authors !== '加藤浩晃' ? `（${x.authors}）` : ''}
+                      </small>
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            </details>
             <h3 className="sub-h">連載・番組の一覧</h3>
             <ul className="sns">
               {s.snsmedia.map((m) => (

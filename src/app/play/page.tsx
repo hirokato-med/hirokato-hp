@@ -79,11 +79,34 @@ const GOODS: Work[] = [
   { src: '/img/creative/phonecase-hand.webp', w: 900, h: 1318, t: 'スマホケース（できあがり）', d: '透明なケースに、ドットだけが浮かぶように。' },
 ];
 
+/** ゲーム（YouTube『医療ビジネスチャンネル』で紹介） */
+const GAMES: Work[] = [
+  {
+    src: '/img/creative/clinic-game-play.webp',
+    w: 1280,
+    h: 720,
+    t: 'クリニックをつくろう',
+    meta: 'クリニック経営シミュレーション',
+    d: '開業の資金を借り、場所と専門を選び、患者さんがなかなか来ない時期を乗り越えながら、クリニックの経営を続けていくゲーム。',
+    href: 'https://www.youtube.com/watch?v=Gd2lPEl2BVU',
+    hrefLabel: 'YouTube でプレイ動画を見る',
+  },
+  {
+    src: '/img/creative/clinic-game-guide.webp',
+    w: 1280,
+    h: 720,
+    t: 'クリニックをつくろう（遊び方）',
+    meta: '遊び方ガイド',
+    href: 'https://www.youtube.com/watch?v=mlvyMO4q-8s',
+    hrefLabel: 'YouTube で遊び方を見る',
+  },
+];
+
 const NAV = [
   { id: 'dotart', jp: 'ドット絵' },
   { id: 'music', jp: '音楽' },
   { id: 'goods', jp: 'グッズ' },
-  { id: 'next', jp: 'つくり中' },
+  { id: 'game', jp: 'ゲーム' },
   { id: 'statement', jp: 'STATEMENT' },
 ];
 
@@ -132,23 +155,24 @@ export default function PlayPage() {
       </header>
 
       <main id="top">
-        <section className="p-hero wrap">
-          <h1 className="tiles" aria-label="クリエイティブ">
-            {TITLE.map(([ch, c], i) => (
-              <span key={i} style={{ '--tc': c, '--d': `${i * 0.12}s` } as React.CSSProperties} aria-hidden>
-                {ch}
-              </span>
-            ))}
-          </h1>
-          <p className="p-lead">医師・医療戦略家の加藤浩晃は、つくるのが好きです。ドット絵を描き、曲をつくり、グッズにしてきました。仕事のページでは見えない、もうひとつの顔です。</p>
-        </section>
-
-        {/* 地図：ここから各欄へ */}
-        <section className="wrap map" aria-label="地図">
-          <div className="island-wrap">
-            <Island />
+        {/* 最初の画面：左にタイトル、右に地図（スクロールしなくても地図が見える） */}
+        <section className="wrap p-top">
+          <div className="p-hero">
+            <h1 className="tiles" aria-label="クリエイティブ">
+              {TITLE.map(([ch, c], i) => (
+                <span key={i} style={{ '--tc': c, '--d': `${i * 0.12}s` } as React.CSSProperties} aria-hidden>
+                  {ch}
+                </span>
+              ))}
+            </h1>
+            <p className="p-lead">医師・医療戦略家の加藤浩晃は、つくるのが好きです。ドット絵を描き、曲をつくり、グッズやゲームもつくってきました。仕事のページでは見えない、もうひとつの顔です。</p>
+            <p className="map-hint">建物をおすと、その欄へ。</p>
           </div>
-          <p className="map-hint">建物をおすと、その欄へ。</p>
+          <div className="map" aria-label="地図">
+            <div className="island-wrap">
+              <Island />
+            </div>
+          </div>
         </section>
 
         <section className="wrap c-sec" id="dotart">
@@ -179,18 +203,16 @@ export default function PlayPage() {
           <SecHead en="GOODS" jp="グッズ" c="#ffbe00" />
           <p className="c-note">YouTube番組『スナック加藤』のロゴを、ドット絵で描いてグッズにしました。</p>
           <Gallery works={GOODS} base={base} cols={4} />
+          <p className="c-note">ハンカチや服も、これからつくります。</p>
         </section>
 
-        <section className="wrap c-sec" id="next">
-          <SecHead en="IN PROGRESS" jp="つくり中" c="#5ccc78" />
+        <section className="wrap c-sec" id="game">
+          <SecHead en="GAME" jp="ゲーム" c="#5ccc78" />
+          <Gallery works={GAMES} base={base} cols={3} />
           <ul className="nexts">
             <li>
-              <b>ゲーム</b>
-              <span>ゲームをつくっています。</span>
-            </li>
-            <li>
-              <b>ハンカチ・服</b>
-              <span>これからつくります。</span>
+              <b>戦国知略</b>
+              <span>ヘルスケアビジネス研究会の講演にあわせて、つくっています。</span>
             </li>
           </ul>
         </section>

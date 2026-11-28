@@ -196,7 +196,7 @@ img { max-width: 100%; display: block; }
 
 /* メディア：連載と雑誌 */
 .series { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.series a { display: grid; grid-template-columns: 150px 1fr; gap: 14px; align-items: center; padding: 12px; border-radius: 16px; background: var(--paper); height: 100%; }
+.series a, .series li > div { display: grid; grid-template-columns: 150px 1fr; gap: 14px; align-items: center; padding: 12px; border-radius: 16px; background: var(--paper); height: 100%; }
 .series img { width: 150px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; }
 .series span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .series em { font-style: normal; font-family: var(--num); font-size: 12px; font-weight: 700; color: var(--cc); }
@@ -473,3 +473,40 @@ img { max-width: 100%; display: block; }
   .p-logo-t { font-size: 15px; }
   .p-logo-t small { display: none; }
 }
+.sub-h small { font-size: 12px; font-weight: 700; color: var(--sub); font-family: var(--num); }
+.bk-group + .bk-group { margin-top: 8px; }
+.bk-note { margin: -4px 0 12px; font-size: 13px; color: var(--sub); }
+.bk-list h4 { margin: 18px 0 8px; font-size: 14px; font-weight: 900; color: var(--cc); }
+
+.se-mag { width: 150px; aspect-ratio: 16 / 9; border-radius: 10px; display: grid !important; place-items: center; background: linear-gradient(135deg, #fff3e0, #fde7f0); color: var(--cc); font-weight: 900; font-size: 13px; letter-spacing: 0.2em; }
+.press-list { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 36px; }
+.press-list li { break-inside: avoid; display: grid; grid-template-columns: 74px 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 13px; line-height: 1.6; }
+.press-list time { font-family: var(--num); font-size: 12px; color: var(--sub); font-weight: 700; }
+.press-list span { display: flex; flex-direction: column; font-weight: 700; }
+.press-list small { font-weight: 500; color: var(--sub); font-size: 11.5px; }
+.press-list a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+@media (max-width: 860px) { .press-list { columns: 1; } }
+
+/* CREATIVE 最初の画面：PC では左右に並べ、地図全体を1画面に収める */
+.p-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 24px; align-items: center; padding-top: 8px; padding-bottom: 12px; }
+.p-top .p-hero { padding: 0; text-align: left; }
+.p-top .tiles { justify-content: flex-start; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+.p-top .tiles span { width: 62px; height: 62px; font-size: 36px; border-width: 3px; border-radius: 11px; box-shadow: inset -5px -5px 0 rgba(0,0,0,.16), inset 5px 5px 0 rgba(255,255,255,.35), 0 5px 0 var(--pk); }
+.p-top .p-lead { margin: 0; max-width: 26em; }
+.p-top .map-hint { text-align: left; margin-top: 14px; }
+.p-top .map { padding: 0; }
+.p-top .island-wrap { max-width: none; margin: 0; height: min(600px, calc(100svh - 110px)); display: grid; place-items: center; }
+.p-top .island { width: auto; height: 100%; max-width: 100%; }
+@media (max-width: 860px) {
+  .p-top { grid-template-columns: 1fr; min-height: 0; gap: 8px; }
+  .p-top .p-hero { text-align: center; }
+  .p-top .tiles { justify-content: center; }
+  .p-top .p-lead { margin: 0 auto; }
+  .p-top .map-hint { text-align: center; order: 3; }
+  .p-top .island-wrap { height: auto; }
+  .p-top .island { width: 100%; height: auto; }
+}
+@media (max-width: 560px) {
+  .p-top .tiles span { width: 42px; height: 42px; font-size: 24px; border-radius: 9px; }
+}
+#game .nexts { margin-top: 16px; }
