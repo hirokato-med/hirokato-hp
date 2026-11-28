@@ -1,6 +1,6 @@
 /**
- * 問い合わせフォームの送り先（Web3Forms のアクセスキー）。
- * https://web3forms.com で本人のメールアドレスを入れると届くキーを、ここに書く。
- * このキーは公開してよい種類のもの（メールアドレスそのものはサイトに出ない）。
+ * 問い合わせフォームの送り先（FormSubmit https://formsubmit.co ）。
+ * 本人のメールで「Activate Form」を押したあとに届く英数字の別名（メールアドレスの代わり）をここに書く。
+ * 空のあいだは、フォームに「送信の準備中」と出る。
  */
-export const WEB3FORMS_KEY = '';
+export const FORMSUBMIT_ID = '';

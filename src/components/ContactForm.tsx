@@ -1,13 +1,13 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { WEB3FORMS_KEY } from '@/content/contact';
+import { FORMSUBMIT_ID } from '@/content/contact';
 
 /**
- * 問い合わせフォーム。送信は Web3Forms（https://web3forms.com）経由で、本人のメールに届く。
- * アクセスキーは公開してよい種類のキー（送り先のメールアドレスはサイトに出ない）。
+ * 問い合わせフォーム。送信は FormSubmit（https://formsubmit.co）経由で、本人のメールに届く。
+ * サイトに書くのは英数字の別名だけで、メールアドレスは出ない。
  */
-const KEY = WEB3FORMS_KEY || process.env.NEXT_PUBLIC_WEB3FORMS_KEY || '';
+const KEY = FORMSUBMIT_ID;
 export const KINDS = ['講演', '取材', '執筆', '顧問', 'その他'] as const;
 
 type State = 'input' | 'confirm' | 'sending' | 'done' | 'error';
@@ -28,14 +28,14 @@ export function ContactForm() {
   const send = async () => {
     setState('sending');
     try {
-      const r = await fetch('https://api.web3forms.com/submit', {
+      const r = await fetch(`https://formsubmit.co/ajax/${KEY}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
-          access_key: KEY,
-          subject: `【加藤浩晃サイト】${kind}のお問い合わせ（${v.name}様）`,
-          from_name: '加藤浩晃 オフィシャルサイト',
-          replyto: v.email,
+          _subject: `【加藤浩晃サイト】${kind}のお問い合わせ（${v.name}様）`,
+          _template: 'table',
+          _captcha: 'false',
+          _replyto: v.email,
           種類: kind,
           会社名_団体名: v.org,
           お名前: v.name,
@@ -45,7 +45,7 @@ export function ContactForm() {
         }),
       });
       const j = await r.json();
-      setState(j.success ? 'done' : 'error');
+      setState(j.success === true || j.success === 'true' ? 'done' : 'error');
     } catch {
       setState('error');
     }
