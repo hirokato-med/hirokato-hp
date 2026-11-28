@@ -3811,7 +3811,8 @@
    "date": "2026.12",
    "media": "QOL VIEW 2026年12月号",
    "title": "Changer「臨床から行政、事業へと活動を広げ 未来の医療をつくる人を全力支援」（インタビュー）",
-   "img": null
+   "img": null,
+   "coverAfterRelease": "/img/mags/qolview202612.webp"
   },
   {
    "date": "2026.11",
@@ -3867,7 +3868,7 @@
    "date": "2025.09",
    "media": "QOL VIEW 2025年9月号",
    "title": "表紙・インタビュー",
-   "img": null
+   "img": "/img/mags/qolview202509.webp"
   },
   {
    "date": "2025.09",

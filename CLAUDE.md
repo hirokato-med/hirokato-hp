@@ -39,6 +39,8 @@
 
 - 著書の冊数は「共著を含め50冊以上」（本人、2026年11月。改訂版は1冊と数える控えめな言い方）。プロフィール3か所とトップの数字をこれにそろえる。
 
+- 本人の顔が大きく出る雑誌の表紙（QOL VIEW など）は、その号が発売されてから載せてよい（本人、2026年11月）。QOL VIEW 2026年12月号の表紙は data/activity.json の coverAfterRelease に入れてあり、発売後に img へ移す。
+
 ## データ
 - data/site.json：今の hiroakikato.jp から写した実績・講演・メディア・公職（講演・メディアは2025年7月まで）
 - data/books.json：著書（featured＝表紙で見せる本、all＝版ちがいを含む一覧）。data/activity.json：講演・動画・Web・連載・雑誌。data/press.json：執筆講演実績一覧PDF（2024-06-18）の「B. 学術誌・メディア」165件の書き起こし
