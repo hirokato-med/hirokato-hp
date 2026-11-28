@@ -357,7 +357,12 @@ img { max-width: 100%; display: block; }
   .mc-meta .sp-only { display: inline; }
   .mcards a:has(.mc-text), .mcards div:has(.mc-text) { grid-template-columns: minmax(0, 1fr); }
   .mcards b { font-size: 13.5px; -webkit-line-clamp: 3; }
-  .books { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 12px; }
+  .books { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 10px; }
+  .books b { font-size: 11px !important; }
+  .books small { font-size: 10px !important; }
+  .series a, .series li > div { grid-template-columns: 92px 1fr; gap: 12px; padding: 10px; }
+  .series img, .se-mag { width: 92px !important; }
+  .se-n { font-size: 16px; }
   .numbers b { font-size: 32px; }
   .numbers div { padding: 14px 12px 8px; }
   .numbers div:nth-child(odd) { padding-left: 0; }
