@@ -8,7 +8,8 @@
 
 ## 公開前の確認
 - 新しいページ・デザインの変更は、手元でビルドしてスクリーンショットを見せ、「公開してよい」と言われてから公開する。
-- 公開のしくみ（GitHub Pages）はまだ無い。作るときも本人の了承を得てから。検索エンジンには載せない設定（noindex）のまま。
+- 公開のしくみは GitHub Pages（2026年11月、本人の了承を得て作成）。main に push すると .github/workflows/deploy.yml が公開する。URL は https://hirokato-med.github.io/hirokato-hp/ 。検索エンジンには載せない設定（noindex）のまま。
+- 作業は claude/ の枝で進め、本人の「公開してよい」の後に main へまとめる。
 - 今の hiroakikato.jp を切り替えるのは、本人の指示があってから。
 
 ## 決まっていること

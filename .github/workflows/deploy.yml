@@ -1,0 +1,49 @@
+name: Deploy to GitHub Pages
+
+# main への push、毎日1回（医療4.0 の「医療DXの最前線」と note の新着を取り込み直す）、手動実行で公開する。
+# ビルドの前に scripts/sync.mjs が新着を取り込む。検索エンジンには載せない設定（noindex）のまま。
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '43 22 * * *'  # 7:43 JST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: ビルド（新着の取り込みを含む）
+        run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
