@@ -408,7 +408,7 @@ export default function Home() {
             <h3 className="sub-h">Web・新聞</h3>
             <More items={act.web} n={8} sm />
             <h3 className="sub-h">
-              雑誌（寄稿・インタビュー・座談会）<small>{act.articles.length} 件</small>
+              雑誌（執筆・インタビュー）<small>{act.articles.length} 件</small>
             </h3>
             <ul className="mags">
               {act.articles.map((m) => (
