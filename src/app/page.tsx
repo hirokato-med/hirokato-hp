@@ -125,8 +125,10 @@ function BookShelf({ items }: { items: Book[] }) {
         const inner = (
           <>
             {cover ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={cover} alt={`『${title}』`} loading="lazy" />
+              <span className="bk-cov">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={cover} alt={`『${title}』`} loading="lazy" />
+              </span>
             ) : (
               <span className="bk-text" aria-hidden>
                 {title}

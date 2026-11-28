@@ -183,6 +183,22 @@
     "year": "2004",
     "img": "/img/books2/math-center-2b.webp",
     "url": "https://www.amazon.co.jp/s?k=%E5%8A%A0%E8%97%A4%E6%B5%A9%E6%99%83%E3%81%AE%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%AF%E3%81%93%E3%82%8C%E3%81%A0%E3%81%91%EF%BC%81%E6%95%B0%E5%AD%A6II%E3%83%BBB"
+   },
+   {
+    "title": "ウィナー2 数学I・A・II・B 大学入試180（三訂版）",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": null,
+    "img": "/img/books2/math-winner2-180.webp",
+    "url": "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A3%E3%83%8A%E3%83%BC2%20%E6%95%B0%E5%AD%A6I%E3%83%BBA%E3%83%BBII%E3%83%BBB%20%E5%A4%A7%E5%AD%A6%E5%85%A5%E8%A9%A6180"
+   },
+   {
+    "title": "ウィナー2 大学入試 実力養成 数学I・A・II・B",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": null,
+    "img": "/img/books2/math-winner2-jitsuryoku.webp",
+    "url": "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A3%E3%83%8A%E3%83%BC2%20%E5%A4%A7%E5%AD%A6%E5%85%A5%E8%A9%A6%20%E5%AE%9F%E5%8A%9B%E9%A4%8A%E6%88%90%20%E6%95%B0%E5%AD%A6I%E3%83%BBA%E3%83%BBII%E3%83%BBB"
    }
   ],
   "共著": [
@@ -225,22 +241,6 @@
     "amazon": "https://www.amazon.co.jp/dp/4532183324",
     "url": "https://www.amazon.co.jp/dp/4532183324",
     "img": "/img/books2/dx-startup.webp"
-   },
-   {
-    "title": "ウィナー2 数学I・A・II・B 大学入試180（三訂版）",
-    "role": "執筆（文英堂編集部 編）",
-    "publisher": "文英堂",
-    "year": null,
-    "img": "/img/books2/math-winner2-180.webp",
-    "url": "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A3%E3%83%8A%E3%83%BC2%20%E6%95%B0%E5%AD%A6I%E3%83%BBA%E3%83%BBII%E3%83%BBB%20%E5%A4%A7%E5%AD%A6%E5%85%A5%E8%A9%A6180"
-   },
-   {
-    "title": "ウィナー2 大学入試 実力養成 数学I・A・II・B",
-    "role": "執筆（文英堂編集部 編）",
-    "publisher": "文英堂",
-    "year": null,
-    "img": "/img/books2/math-winner2-jitsuryoku.webp",
-    "url": "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A3%E3%83%8A%E3%83%BC2%20%E5%A4%A7%E5%AD%A6%E5%85%A5%E8%A9%A6%20%E5%AE%9F%E5%8A%9B%E9%A4%8A%E6%88%90%20%E6%95%B0%E5%AD%A6I%E3%83%BBA%E3%83%BBII%E3%83%BBB"
    }
   ]
  },
@@ -732,15 +732,15 @@
    "year": "2003〜",
    "title": "ウィナー2 数学I・A・II・B 大学入試180（三訂版）",
    "publisher": "文英堂",
-   "role": "執筆（文英堂編集部 編）",
-   "group": "共著"
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2003〜",
    "title": "ウィナー2 大学入試 実力養成 数学I・A・II・B",
    "publisher": "文英堂",
-   "role": "執筆（文英堂編集部 編）",
-   "group": "共著"
+   "role": "著",
+   "group": "単著"
   }
  ]
 }
