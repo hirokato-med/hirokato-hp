@@ -48,7 +48,10 @@ export const LINKS = {
   news: 'https://hirokato-med.github.io/healthbiz-news/',
   newsletter: 'https://hiroakikato.substack.com/',
   note: 'https://note.com/hiroakikato',
-  youtube: 'https://www.youtube.com/results?search_query=%E5%8C%BB%E7%99%82%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB',
+  youtube: 'https://www.youtube.com/@digitalhealthch',
+  voicy: 'https://voicy.jp/channel/1603',
+  hatena: 'https://hiroakikato.hatenablog.jp/',
+  facebook: 'https://www.facebook.com/hiroaki.kato.161009',
   x: 'https://twitter.com/HiroakiKato',
 };
 
@@ -60,5 +63,5 @@ export const NAV = [
   { href: '/#media', label: '講演' },
   { href: '/#press', label: 'メディア' },
   { href: '/profile/', label: 'プロフィール' },
-  { href: '/#contact', label: 'お問い合わせ' },
+  { href: '/contact/', label: 'お問い合わせ' },
 ];

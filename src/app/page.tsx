@@ -7,10 +7,10 @@ import { base, byDate, feed, img, LINKS, site, type Item } from '@/lib';
 
 /** 数字で見る加藤浩晃（確定版プロフィールにある数字だけを使う） */
 const NUMBERS = [
-  { n: '1,500', u: '件以上', t: '眼科手術の執刀', c: '#1f9ad9' },
-  { n: '日本初', u: '', t: 'AI新医療機器「nodoca」の承認・保険適用', c: '#00a89c' },
-  { n: '200', u: '社超', t: '事業戦略・新規事業の支援（相談含む）', c: '#2fa85a' },
-  { n: '40', u: '冊以上', t: '著書（監修含む）', c: '#f29100' },
+  { n: '1,500', u: '件以上', t: '眼科手術の執刀' },
+  { n: '日本初', u: '', t: 'AI新医療機器「nodoca」の承認・保険適用' },
+  { n: '200', u: '社超', t: '事業戦略・新規事業の支援（相談含む）' },
+  { n: '40', u: '冊以上', t: '著書（監修含む）' },
 ];
 
 /** 主な実績（確定版プロフィールにある事実だけ。受賞は「共同創業したアイリス株式会社が受賞」の形） */
@@ -24,17 +24,19 @@ const HIGHLIGHTS = [
   { y: '2026', t: '日本スタートアップ大賞2026 審査委員会特別賞', s: 'アイリス株式会社' },
 ];
 
+const CHANNELS = [{"k": "newsletter", "name": "メルマガ", "sub": "加藤浩晃のヘルスケアイノベーション通信", "d": "毎朝、海外と国内の医療DXをひとつ読み解く。", "logo": null}, {"k": "note", "name": "note", "sub": "医療とヘルスケアビジネス", "d": "しくみを毎日ひとつ解説。", "logo": "/img/ch/note.png"}, {"k": "youtube", "name": "YouTube", "sub": "医療ビジネスチャンネル", "d": "#月刊ヘルステック、対談、日々の考え。", "logo": "/img/ch/yt.png"}, {"k": "voicy", "name": "Voicy", "sub": "ヘルスケアスタートアップトーク", "d": "音声配信", "logo": "/img/ch/voicy.png"}, {"k": "x", "name": "X", "sub": "@HiroakiKato", "d": "最新のお知らせと活動。", "logo": "/img/ch/x.png"}, {"k": "hatena", "name": "はてなブログ", "sub": "ヘルスケアビジネスの新戦略", "d": "ブログ", "logo": "/img/ch/hatena.png"}, {"k": "facebook", "name": "Facebook", "sub": "加藤浩晃", "d": "活動のお知らせ", "logo": "/img/ch/fb.png"}] as const;
+
 /** 医療・起業・政策・大学の4つの顔 */
 const ROLES = [
-  { k: '医療', t: '眼科専門医。抗加齢医学・メンズヘルス・健康経営の専門医', c: '#1f9ad9' },
-  { k: '起業', t: 'アイリス株式会社 共同創業者・取締役副社長CSO', c: '#00a89c' },
-  { k: '政策', t: '元厚生労働省 医系技官。経産省・厚労省のアドバイザー', c: '#2fa85a' },
-  { k: '研究・教育', t: '東京科学大学医学部 臨床教授／デジタルハリウッド大学大学院 特任教授', c: '#f29100' },
+  { k: '医療', t: '眼科専門医。抗加齢医学・メンズヘルス・健康経営の専門医' },
+  { k: '起業', t: 'アイリス株式会社 共同創業者・取締役副社長CSO' },
+  { k: '政策', t: '元厚生労働省 医系技官。経産省・厚労省のアドバイザー' },
+  { k: '研究・教育', t: '東京科学大学医学部 臨床教授／デジタルハリウッド大学大学院 特任教授' },
 ];
 
-function Cards({ items, n }: { items: Item[]; n: number }) {
+function Cards({ items, n, sm }: { items: Item[]; n: number; sm?: boolean }) {
   return (
-    <ul className="mcards">
+    <ul className={sm ? 'mcards sm' : 'mcards'}>
       {items.slice(0, n).map((x) => {
         const src = img(x.img);
         const year = x.date?.slice(0, 4);
@@ -73,7 +75,7 @@ function MoreList({ items, n }: { items: Item[]; n: number }) {
   const rest = items.filter((x) => !top.includes(x));
   return (
     <>
-      <Cards items={top} n={n} />
+      <Cards items={top} n={n} sm />
       <details className="more">
         <summary>ほか {rest.length} 件を見る（新しい順）</summary>
         <ol className="press-list">
@@ -92,14 +94,14 @@ function MoreList({ items, n }: { items: Item[]; n: number }) {
   );
 }
 
-function More({ items, n }: { items: Item[]; n: number }) {
-  if (items.length <= n) return <Cards items={items} n={n} />;
+function More({ items, n, sm }: { items: Item[]; n: number; sm?: boolean }) {
+  if (items.length <= n) return <Cards items={items} n={n} sm={sm} />;
   return (
     <>
-      <Cards items={items} n={n} />
+      <Cards items={items} n={n} sm={sm} />
       <details className="more">
         <summary>ほか {items.length - n} 件を見る</summary>
-        <Cards items={items.slice(n)} n={items.length} />
+        <Cards items={items.slice(n)} n={items.length} sm={sm} />
       </details>
     </>
   );
@@ -188,7 +190,7 @@ export default function Home() {
         {/* 数字で見る */}
         <section className="wrap numbers" aria-label="数字で見る加藤浩晃">
           {NUMBERS.map((x) => (
-            <div key={x.t} style={{ '--nc': x.c } as React.CSSProperties}>
+            <div key={x.t}>
               <b>
                 {x.n}
                 <small>{x.u}</small>
@@ -199,14 +201,14 @@ export default function Home() {
         </section>
 
         {/* 4つの顔 */}
-        <section className="wrap hero-roles" aria-label="4つの顔">
+        <dl className="wrap hero-roles" aria-label="4つの顔">
           {ROLES.map((r) => (
-            <span key={r.k} style={{ '--rc': r.c } as React.CSSProperties}>
-              <b>{r.k}</b>
-              {r.t}
-            </span>
+            <div key={r.k}>
+              <dt>{r.k}</dt>
+              <dd>{r.t}</dd>
+            </div>
           ))}
-        </section>
+        </dl>
 
         {/* 主宰メディア 医療4.0 */}
         <section className="sec" id="iryo4">
@@ -340,7 +342,7 @@ export default function Home() {
         <section className="sec c-green" id="media">
           <div className="wrap">
             <Chapter en="LECTURE" title="講演・登壇" lead={`学会・大学・官公庁・企業での講演、モデレーター。${act.lectures.length}件（新しい順）。`} more={{ href: s.profile.pdf, label: '執筆・講演 実績一覧（PDF）' }} />
-            <MoreList items={act.lectures} n={9} />
+            <MoreList items={act.lectures} n={8} />
           </div>
         </section>
 
@@ -363,7 +365,10 @@ export default function Home() {
                     )}
                     <span>
                       <em>
-                        {r.countLabel ?? (r.count && r.count > 1 ? `全${r.count}回` : '連載')}　{r.from.slice(0, 7)}〜{r.to.slice(0, 7)}
+                        <strong className="se-n">{r.countLabel ?? (r.count && r.count > 1 ? `全${r.count}回` : '連載')}</strong>
+                        <span className="se-p">
+                          {r.from.slice(0, 7)}〜{r.to && !(r.countLabel ?? '').includes('連載中') ? r.to.slice(0, 7) : ''}
+                        </span>
                       </em>
                       <b>{r.media}</b>
                       {r.latest.url && <small>最新回：{r.latest.title}</small>}
@@ -374,9 +379,9 @@ export default function Home() {
               })}
             </ul>
             <h3 className="sub-h">テレビ・動画・ラジオ</h3>
-            <More items={act.video} n={6} />
+            <More items={act.video} n={8} sm />
             <h3 className="sub-h">Web・新聞</h3>
-            <More items={act.web} n={6} />
+            <More items={act.web} n={8} sm />
             <h3 className="sub-h">雑誌</h3>
             <ul className="mags">
               {act.magazine.map((m) => (
@@ -419,18 +424,6 @@ export default function Home() {
                 ))}
               </ol>
             </details>
-            <h3 className="sub-h">連載・番組の一覧</h3>
-            <ul className="sns">
-              {s.snsmedia.map((m) => (
-                <li key={m.caption}>
-                  <a href={m.url}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={img(m.img)!} alt="" loading="lazy" />
-                    <b>{m.caption}</b>
-                  </a>
-                </li>
-              ))}
-            </ul>
           </div>
         </section>
 
@@ -438,24 +431,24 @@ export default function Home() {
         <section className="sec c-orange" id="channels">
           <div className="wrap">
             <Chapter en="CHANNELS" title="発信" lead="毎朝のメルマガ、毎日のnote、YouTube。医療とヘルスケアビジネスの「いま」を届けています。" />
-            <div className="channels">
-              <a href={LINKS.newsletter} className="ch ch-mail">
-                <b>メルマガ</b>
-                <span>加藤浩晃のヘルスケアイノベーション通信。毎朝、海外と国内の医療DXをひとつ読み解く。</span>
-              </a>
-              <a href={LINKS.note} className="ch ch-note">
-                <b>note</b>
-                <span>医療とヘルスケアビジネスのしくみを、毎日ひとつ解説。</span>
-              </a>
-              <a href={LINKS.youtube} className="ch ch-yt">
-                <b>YouTube</b>
-                <span>医療ビジネスチャンネル。#月刊ヘルステック、対談、日々の考え。</span>
-              </a>
-              <a href={LINKS.x} className="ch ch-x">
-                <b>X</b>
-                <span>最新のお知らせと活動。</span>
-              </a>
-            </div>
+            <ul className="channels">
+              {CHANNELS.map((c) => (
+                <li key={c.k}>
+                  <a href={LINKS[c.k]}>
+                    <span className="ch-logo">
+                      {c.logo ? (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={img(c.logo)!} alt={c.name} loading="lazy" />
+                      ) : (
+                        <i>{c.name}</i>
+                      )}
+                    </span>
+                    <b>{c.sub}</b>
+                    <small>{c.d}</small>
+                  </a>
+                </li>
+              ))}
+            </ul>
             {f.note.length > 0 && (
               <ul className="notes">
                 {f.note.map((n) => (
@@ -537,9 +530,13 @@ export default function Home() {
               </div>
               <div className="ct-kinds">
                 {['講演', '取材', '執筆', '顧問', 'その他'].map((k) => (
-                  <span key={k}>{k}</span>
+                  <a key={k} href={`${base}/contact/?type=${encodeURIComponent(k)}`}>
+                    {k}
+                  </a>
                 ))}
-                <p className="ct-note">お問い合わせフォームは準備中です（送信先の設定が必要です）。</p>
+                <a className="ct-go" href={`${base}/contact/`}>
+                  お問い合わせフォームへ →
+                </a>
               </div>
             </div>
           </div>

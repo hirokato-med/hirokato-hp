@@ -625,7 +625,7 @@
    "date": "2024.02.27",
    "title": "ビザスク Innovation Day 2024 ～未知なる領域への挑戦～ SESSION3 マーケティングの視点が生み出す ヘルステック事業開発の新戦略 ～規制やマネタイズの壁を乗り越え、社会実装を成功させるTips～ に登壇しました。",
    "url": "https://www.youtube.com/watch?v=3MZ3RHGXLl8",
-   "img": null,
+   "img": "/img/media/yt-3MZ3RHGXLl8.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -1563,7 +1563,7 @@
    "date": "2026.06.16",
    "title": "【新規事業は「隣接領域」から生まれる】ヘルスケア業界の成功事例と次の成長市場を徹底議論（モデレーター）",
    "url": "https://www.youtube.com/watch?v=J0HbuvH5JvE",
-   "img": "/img/media/d7dc662650ff.webp",
+   "img": "/img/media/yt-J0HbuvH5JvE.webp",
    "media": "XU（クロスユー）YouTube",
    "kind": "VIDEO"
   },
@@ -1571,7 +1571,7 @@
    "date": "2026.06.10",
    "title": "【医師が解説】医療×新規事業の作り方｜成功確率を高める3つのルール【XU Conference 2026】",
    "url": "https://www.youtube.com/watch?v=_8MFvyhaGlE",
-   "img": "/img/media/3e2d62e31c38.webp",
+   "img": "/img/media/yt-_8MFvyhaGlE.webp",
    "media": "XU（クロスユー）YouTube",
    "kind": "VIDEO"
   },
@@ -1579,7 +1579,7 @@
    "date": "2025.12.21",
    "title": "冬の救急が“激混み”する本当の理由──AI診断で医療はどう変わる？厚労省×医師×起業家が語る新時代の医療DX【加藤浩晃氏part1】",
    "url": "https://www.youtube.com/watch?v=eAHbRXoQEhk",
-   "img": "/img/media/cffa1c461ca2.webp",
+   "img": "/img/media/yt-eAHbRXoQEhk.webp",
    "media": "今岡うえき 衆議院議員 YouTube",
    "kind": "VIDEO"
   },
@@ -1587,7 +1587,7 @@
    "date": "2025.12.12",
    "title": "【医療DX】医療×IT革命の最前線！なぜ日本の病院はIT化が進まない？…現役医師が語る「破壊しない」イノベーション戦略",
    "url": "https://www.youtube.com/watch?v=W82YfsTKkGo",
-   "img": "/img/media/976f4f9b8f58.webp",
+   "img": "/img/media/yt-W82YfsTKkGo.webp",
    "media": "XU（クロスユー）YouTube",
    "kind": "VIDEO"
   },
@@ -1595,7 +1595,7 @@
    "date": "2025.07.27",
    "title": "文藝春秋PLUSに「40代からの”戦略的休養”入門」というテーマで出演をしました。",
    "url": "https://www.youtube.com/watch?v=GKNIgW_qmaY",
-   "img": "/img/site/524568949_30517678567880776_4474402466200095028_n.jpg",
+   "img": "/img/media/yt-GKNIgW_qmaY.webp",
    "media": null,
    "kind": "TV・VIDEO"
   },
@@ -1603,7 +1603,7 @@
    "date": "2025.07.26",
    "title": "文化放送 田村淳の「ニュースクラブ」に出演しました。",
    "url": "https://www.youtube.com/watch?v=vSIn3Tv_7WY&t=2590s",
-   "img": "/img/site/523261497_30501407119507921_4190529158032998715_n.jpg",
+   "img": "/img/media/yt-vSIn3Tv_7WY.webp",
    "media": null,
    "kind": "TV・VIDEO"
   },
@@ -1611,7 +1611,7 @@
    "date": "2025.07.22",
    "title": "PIVOTに「40歳からの戦略的休養」のテーマで出演しました。",
    "url": "https://www.youtube.com/watch?v=f66Uh5f6Ev4&t=58s",
-   "img": "/img/site/520690959_30440914588890508_117957526340348121_n.jpg",
+   "img": "/img/media/yt-f66Uh5f6Ev4.webp",
    "media": null,
    "kind": "TV・VIDEO"
   },
@@ -1619,7 +1619,7 @@
    "date": "2025.07.09",
    "title": "Lucky FMの「ダイバーシティーニュース」に戦略的休養のテーマでゲスト出演をしました。",
    "url": "https://www.youtube.com/live/gBCudxULw-E",
-   "img": "/img/site/6.jpg",
+   "img": "/img/media/yt-gBCudxULw-E.webp",
    "media": null,
    "kind": "TV・VIDEO"
   },
@@ -1829,7 +1829,7 @@
  "series": [
   {
    "media": "日本医事新報「医療DX、その制度は現場でどうなる？」",
-   "countLabel": "連載中",
+   "countLabel": "3回・連載中",
    "from": "2026.10",
    "to": "",
    "latest": {
@@ -1896,7 +1896,8 @@
      "title": "新設多数でデジタルヘルス領域に新展開！",
      "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=561509"
     }
-   ]
+   ],
+   "countLabel": "9回・連載中"
   },
   {
    "media": "読売新聞 yomiDr.（ヨミドクター）「Dr.加藤浩晃のメンズヘルス外来」",
@@ -1970,7 +1971,8 @@
      "title": "連載第1回：あなたもひとごとではない「男性更年期」の真実とは？　男性ホルモンの減少が生活の質を左右する",
      "url": "https://www.yomiuri.co.jp/yomidr/article/20251121-OYTET50003/"
     }
-   ]
+   ],
+   "countLabel": "12回・連載中"
   },
   {
    "media": "日本経済新聞「元気の処方箋」",
@@ -2075,7 +2077,7 @@
      "url": "https://www.nikkei.com/article/DGXZQOUD094LP0Z00C23A2000000/"
     }
    ],
-   "countLabel": "30回以上"
+   "countLabel": "30回以上・連載中"
   },
   {
    "media": "ダイヤモンド・オンライン「ビジネスマンが知っておきたい『男性更年期』の話」",
@@ -2120,7 +2122,7 @@
    "media": "日経ビジネス電子版「休養ベスト100」",
    "count": 1,
    "from": "2025.06.10",
-   "to": "2025.06.10",
+   "to": "2025.07.03",
    "latest": {
     "date": "2025.06.10",
     "title": "連載（全9回、2025.06.10〜07.03）第1回：医師が実践、戦略的に休養をとるコツ　眠れないときは「あえて寝ない」",
@@ -2133,7 +2135,8 @@
      "title": "連載（全9回、2025.06.10〜07.03）第1回：医師が実践、戦略的に休養をとるコツ　眠れないときは「あえて寝ない」",
      "url": "https://business.nikkei.com/atcl/gen/19/00752/"
     }
-   ]
+   ],
+   "countLabel": "全9回"
   },
   {
    "media": "CLINICばんぶう（日本医療企画）「未来の医療を知る」「デジタルヘルスの今と可能性」",
