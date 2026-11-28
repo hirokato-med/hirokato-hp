@@ -106,7 +106,7 @@ export function Footer() {
 }
 
 /**
- * 「しごと」（オフィシャル）と「あそび」（あそびば）を切り替えるスイッチ。
+ * 「OFFICIAL」（医師・医療戦略家としての顔）と「CREATIVE」（つくるのが好きな、人としての顔）を切り替えるスイッチ。
  * いまいる側が点いている。押すと反対側へ。
  */
 export function ModeSwitch({ side }: { side: 'official' | 'play' }) {
@@ -115,11 +115,11 @@ export function ModeSwitch({ side }: { side: 'official' | 'play' }) {
     <Link
       href={toPlay ? '/play/' : '/'}
       className={`mode-switch is-${side}`}
-      aria-label={toPlay ? '「あそび」のページ（あそびば）に切り替える' : '「しごと」のページ（オフィシャル）に戻る'}
-      title={toPlay ? 'あそびばへ' : 'しごとへ'}
+      aria-label={toPlay ? 'CREATIVE（つくっているもの）のページに切り替える' : 'OFFICIAL（オフィシャル）のページに戻る'}
+      title={toPlay ? 'CREATIVE へ' : 'OFFICIAL へ'}
     >
-      <span className="ms-o">しごと</span>
-      <span className="ms-p">あそび</span>
+      <span className="ms-o">OFFICIAL</span>
+      <span className="ms-p">CREATIVE</span>
       <i aria-hidden />
     </Link>
   );

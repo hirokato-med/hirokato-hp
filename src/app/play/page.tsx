@@ -3,9 +3,9 @@ import { Mark, ModeSwitch } from '@/components/Chrome';
 import { Entrance } from '@/components/Entrance';
 import { Island } from '@/components/Island';
 
-export const metadata: Metadata = { title: 'あそびば' };
+export const metadata: Metadata = { title: 'CREATIVE' };
 
-/** あそびばの4つのステージ。中身はまだ無いので、置き場所と雰囲気だけ（言葉は下書き） */
+/** CREATIVE の4つのステージ。言葉は下書き（本人に確認する） */
 const SHELVES = [
   {
     id: 'music',
@@ -30,24 +30,24 @@ const SHELVES = [
     art: 'pixel',
   },
   {
-    id: 'handkerchief',
-    en: 'HANDKERCHIEF',
-    jp: 'ハンカチ',
+    id: 'dotart',
+    en: 'DOT ART & GOODS',
+    jp: 'ドット絵とグッズ',
     c: '#ffbe00',
     sb: '#fff6dc',
-    prog: 1,
-    text: 'これからつくるハンカチの、柄と制作の記録。',
-    status: 'じゅんび中',
-    art: 'cloth',
+    prog: 4,
+    text: 'ドット絵を描いて、Tシャツやスマホケースに。YouTube番組『スナック加藤』のグッズもつくりました。',
+    status: 'つくったよ',
+    art: 'phone',
   },
   {
     id: 'apparel',
-    en: 'APPAREL',
-    jp: 'アパレル',
+    en: 'HANDKERCHIEF & APPAREL',
+    jp: 'ハンカチと服',
     c: '#ff1a1a',
     sb: '#ffe9e6',
     prog: 1,
-    text: 'これからつくる服。最初の一着ができるまで。',
+    text: 'これからつくるハンカチと服。最初の一枚ができるまでの記録。',
     status: 'じゅんび中',
     art: 'tee',
   },
@@ -85,6 +85,20 @@ function Art({ kind, c }: { kind: string; c: string }) {
         ))}
       </div>
     );
+  if (kind === 'phone')
+    return (
+      <div className="art phone" aria-hidden>
+        <div className="case">
+          <i className="cam" />
+          <div className="pixel mini">
+            {PIXELS.join('').split('').map((ch, i) => (
+              <i key={i} style={{ background: PX[ch] ?? 'transparent' }} />
+            ))}
+          </div>
+          <b>SNACK KATO</b>
+        </div>
+      </div>
+    );
   if (kind === 'cloth')
     return (
       <div className="art cloth" aria-hidden>
@@ -115,10 +129,9 @@ function Cloud({ x, y, s }: { x: string; y: number; s: number }) {
 }
 
 const TITLE = [
-  ['あ', '#35b4f4'],
-  ['そ', '#00c2b6'],
-  ['び', '#5ccc78'],
-  ['ば', '#ffbe00'],
+  ['つ', '#35b4f4'],
+  ['く', '#5ccc78'],
+  ['る', '#ffbe00'],
 ];
 
 export default function PlayPage() {
@@ -136,9 +149,9 @@ export default function PlayPage() {
           <div className="p-bar">
             <a href="#top" className="p-logo">
               <Mark size={30} />
-              ひろあきのあそびば<small>HIRO&apos;S PLAYGROUND</small>
+              HIRO KATO<small>CREATIVE</small>
             </a>
-            <nav className="p-nav" aria-label="あそびばのメニュー">
+            <nav className="p-nav" aria-label="CREATIVE のメニュー">
               {SHELVES.map((s) => (
                 <a key={s.id} href={`#${s.id}`}>
                   {s.jp}
@@ -152,19 +165,19 @@ export default function PlayPage() {
 
       <main id="top">
         <section className="p-hero wrap">
-          <p className="p-kicker">HIRO&apos;S PLAYGROUND</p>
-          <h1 className="tiles" aria-label="あそびば">
+          <p className="p-kicker">HIRO KATO ─ CREATIVE</p>
+          <h1 className="tiles" aria-label="つくる">
             {TITLE.map(([ch, c], i) => (
               <span key={ch} style={{ '--tc': c, '--d': `${i * 0.15}s` } as React.CSSProperties} aria-hidden>
                 {ch}
               </span>
             ))}
           </h1>
-          <p className="p-lead">音楽をつくる。ゲームをつくる。これから、ハンカチや服もつくる。医師・医療戦略家の加藤浩晃が、しごとの合間に「つくって遊ぶ」場所です。</p>
+          <p className="p-lead">医師・医療戦略家の加藤浩晃は、つくるのが好きです。曲をつくり、ゲームをつくり、ドット絵を描いてTシャツやスマホケースにしてきました。これから、ハンカチや服も。仕事のページでは見えない、もうひとつの顔です。</p>
           <div className="island-wrap">
             <Island />
           </div>
-          <p className="bubble">建物をおすと、そのステージへ。どれから あそぶ？</p>
+          <p className="bubble">建物をおすと、そのステージへ。どれから見る？</p>
         </section>
 
         <section className="wrap shelves">
@@ -196,7 +209,7 @@ export default function PlayPage() {
       </main>
 
       <footer className="ground">
-        <p className="p-foot">© 2026 HIRO KATO ─ あそびば（試作版）</p>
+        <p className="p-foot">© 2026 HIRO KATO ─ CREATIVE（試作版）</p>
       </footer>
     </div>
   );

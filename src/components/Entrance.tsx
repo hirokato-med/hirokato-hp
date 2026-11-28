@@ -24,7 +24,7 @@ export function Entrance() {
 
   useEffect(() => {
     try {
-      if (sessionStorage.getItem('asobiba-entered')) setOpen(false);
+      if (sessionStorage.getItem('creative-entered')) setOpen(false);
     } catch {}
   }, []);
 
@@ -41,12 +41,12 @@ export function Entrance() {
   if (!open) return null;
   const enter = () => {
     try {
-      sessionStorage.setItem('asobiba-entered', '1');
+      sessionStorage.setItem('creative-entered', '1');
     } catch {}
     setOpen(false);
   };
   return (
-    <div className="entrance" role="dialog" aria-label="あそびばの入口">
+    <div className="entrance" role="dialog" aria-label="CREATIVE の入口">
       {SPARKS.map((s, i) => (
         <i key={i} className="spark" style={{ left: `${s.l}%`, top: `${s.t}%`, background: s.c, animationDelay: `${s.d}s` }} />
       ))}
@@ -58,13 +58,13 @@ export function Entrance() {
         </div>
         <div className="ent-foot">
           <p>
-            ひろあきの
+            つくるのが
             <br />
-            あそびば
-            <small>HIRO&apos;S PLAYGROUND</small>
+            好きです。
+            <small>HIRO KATO ─ CREATIVE</small>
           </p>
           <button type="button" onClick={enter} autoFocus>
-            あそぶ <span aria-hidden>▶</span>
+            のぞいてみる <span aria-hidden>▶</span>
           </button>
         </div>
       </div>

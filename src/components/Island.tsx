@@ -1,6 +1,6 @@
 /**
- * あそびばの島：ブロック（ボクセル）を斜め上から見た絵。ビルドのときに SVG を組み立てる。
- * 4つの建物が4つのステージ（音楽・ゲーム・ハンカチ・アパレル）。押すとそのステージへ。
+ * CREATIVE の島：ブロック（ボクセル）を斜め上から見た絵。ビルドのときに SVG を組み立てる。
+ * 4つの建物が4つのステージ（音楽・ゲーム・ドット絵とグッズ・ハンカチと服）。押すとそのステージへ。
  */
 type V = { x: number; y: number; z: number; c: string };
 
@@ -24,8 +24,8 @@ const WATER = '#6cc8f5';
 export const BUILDINGS = [
   { id: 'music', label: '♪ 音楽', c: '#35b4f4', x: 1, y: 1, h: 5 },
   { id: 'games', label: '▶ ゲーム', c: '#5ccc78', x: 12, y: 1, h: 4 },
-  { id: 'handkerchief', label: '◆ ハンカチ', c: '#ffbe00', x: 1, y: 12, h: 3 },
-  { id: 'apparel', label: '★ アパレル', c: '#ff1a1a', x: 12, y: 12, h: 4 },
+  { id: 'dotart', label: '◆ ドット絵', c: '#ffbe00', x: 1, y: 12, h: 3 },
+  { id: 'apparel', label: '★ ハンカチと服', c: '#ff1a1a', x: 12, y: 12, h: 4 },
 ];
 
 function build(): V[] {
@@ -108,7 +108,7 @@ export function Island() {
   const minY = -12 * S;
   const h = 2 * N * CY + 2 * S + 12 * S;
   return (
-    <svg className="island" viewBox={`${minX} ${minY} ${w} ${h}`} role="img" aria-label="あそびばの島：音楽・ゲーム・ハンカチ・アパレルの4つの建物">
+    <svg className="island" viewBox={`${minX} ${minY} ${w} ${h}`} role="img" aria-label="CREATIVE の島：音楽・ゲーム・ドット絵とグッズ・ハンカチと服の4つの建物">
       <g stroke="rgba(35,50,74,0.18)" strokeWidth="0.6" strokeLinejoin="round">
         {vox.map((v, i) => (
           <Cube key={i} {...v} />
@@ -125,7 +125,7 @@ export function Island() {
         const [px, py] = P(b.x + 2, b.y + 2, b.h + 5).split(',').map(Number);
         return (
           <a key={b.id} href={`#${b.id}`} className="pin">
-            <rect x={px - 46} y={py - 20} width="92" height="30" rx="8" fill="#fff" stroke="#23324a" strokeWidth="3" />
+            <rect x={px - 60} y={py - 20} width="120" height="30" rx="8" fill="#fff" stroke="#23324a" strokeWidth="3" />
             <path d={`M${px - 7} ${py + 10} L${px} ${py + 19} L${px + 7} ${py + 10}`} fill="#fff" stroke="#23324a" strokeWidth="3" strokeLinejoin="round" />
             <text x={px} y={py + 1} textAnchor="middle" fontSize="15" fill="#23324a">
               {b.label}
