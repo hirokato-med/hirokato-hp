@@ -31,7 +31,8 @@ img { max-width: 100%; display: block; }
 /* ヘッダー */
 .site-header { position: sticky; top: 0; z-index: 30; background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .bar { display: flex; align-items: center; gap: 22px; height: 80px; }
-.logo { display: flex; flex-direction: column; gap: 5px; flex: none; }
+.logo { display: flex; align-items: center; gap: 10px; flex: none; }
+.logo-t { display: flex; flex-direction: column; gap: 5px; }
 .lname { display: flex; align-items: baseline; gap: 10px; font-size: 27px; font-weight: 900; letter-spacing: 0.06em; line-height: 1; white-space: nowrap; }
 .lname small { font-family: var(--num); font-size: 12px; font-weight: 600; letter-spacing: 0.2em; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .lsub { font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em; color: var(--sub); line-height: 1; }
@@ -195,6 +196,18 @@ img { max-width: 100%; display: block; }
 .gyosei li { break-inside: avoid; padding: 9px 0 9px 18px; border-bottom: 1px solid var(--line); font-size: 14px; position: relative; }
 .gyosei li::before { content: ''; position: absolute; left: 2px; top: 18px; width: 7px; height: 7px; border-radius: 50%; background: var(--cc); }
 
+/* 6つの輪に込めた意味 */
+.rings { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 34px; align-items: center; }
+.rg-l .mark { display: block; margin-bottom: 10px; }
+.rg-l h2 { margin: 2px 0 8px; font-size: 30px; font-weight: 900; }
+.rg-l p { margin: 0; color: #3b4250; font-size: 14.5px; }
+.rg-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.rg-list li { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: #fff; }
+.rg-list i { flex: none; width: 26px; height: 16px; margin-top: 4px; border: 3.5px solid var(--rc); border-radius: 50%; }
+.rg-list b { display: block; font-family: var(--num); font-size: 17px; font-weight: 600; line-height: 1.3; }
+.rg-list b small { margin-left: 8px; font-family: var(--font); font-size: 12.5px; font-weight: 800; color: var(--sub); }
+.rg-list span { display: block; margin-top: 2px; font-size: 13px; color: #3b4250; line-height: 1.6; }
+
 /* プロフィール（トップ） */
 .prof { display: grid; grid-template-columns: 150px 1fr; gap: 34px; align-items: start; padding: 30px 34px; border-radius: 26px; background: var(--grad-soft); }
 .prof-img { width: 150px; height: auto; aspect-ratio: 1188 / 1324; object-fit: cover; border-radius: 16px; border: 5px solid #fff; }
@@ -248,7 +261,7 @@ img { max-width: 100%; display: block; }
   .books { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 860px) {
-  .iryo4, .picks, .results, .ct, .prof { grid-template-columns: 1fr; }
+  .iryo4, .picks, .results, .ct, .prof, .rings { grid-template-columns: 1fr; }
   .hero { flex-direction: column; align-items: stretch; min-height: 0; }
   .hero-motif { position: static; height: 220px; order: -1; object-position: 80% center; }
   .hero::before { display: none; }
@@ -269,12 +282,16 @@ img { max-width: 100%; display: block; }
 }
 @media (max-width: 560px) {
   .bar { height: 64px; }
-  .lname { font-size: 22px; }
+  .lname { font-size: 20px; }
+  .lname small { display: none; }
+  .bar { gap: 12px; }
   .hero-wrap { padding-left: 12px; padding-right: 12px; padding-top: 12px; }
   .hero-copy { padding: 22px 18px 24px; }
   .omoi small { display: none; }
   .hero h1 { font-size: 34px; }
   .hero-roles { grid-template-columns: 1fr; }
+  .rg-list { grid-template-columns: 1fr; }
+  .logo .mark { width: 30px; height: 30px; }
   .mcards { grid-template-columns: 1fr; }
   .numbers b { font-size: 30px; }
   .iryo4, .prof, .ct { padding: 22px 20px; }

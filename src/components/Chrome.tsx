@@ -27,10 +27,13 @@ export function Mark({ size = 44 }: { size?: number }) {
 export function Logo() {
   return (
     <Link href="/" className="logo" aria-label="加藤浩晃 オフィシャルサイト トップへ">
+      <Mark size={40} />
+      <span className="logo-t">
       <span className="lname">
         加藤浩晃<small>HIROAKI KATO</small>
       </span>
       <span className="lsub">{PROFILE_TITLE}</span>
+      </span>
     </Link>
   );
 }
