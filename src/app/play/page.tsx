@@ -139,13 +139,12 @@ const TITLE = [
   ['ブ', '#00a8e8'],
 ];
 
-/** ドット絵の作品。カラフルなもの（北斎・コースター・Tシャツ）を真ん中に。説明は下書き */
+/** ドット絵の作品。カラフルなもの（コースター・Tシャツ）を真ん中に。説明は下書き */
 const WORKS = [
-  { src: '/img/creative/hokusai-wave.webp', w: 1146, h: 704, t: '大波（新作・試作）', d: '葛飾北斎の「神奈川沖浪裏」を、5色のドットで描きなおしたもの。', cls: 'feature' },
-  { src: '/img/creative/coaster.webp', w: 535, h: 520, t: 'コースター', d: 'グラスのマークと「SNACK KATO」を5色のドットで。', cls: 'contain' },
-  { src: '/img/creative/tshirt.webp', w: 1200, h: 495, t: 'Tシャツ', d: '5色のドットで「SNACKKATO」。', cls: 'contain' },
-  { src: '/img/creative/phonecase-iphone.webp', w: 844, h: 1125, t: 'スマホケース', d: '「SNACK KATO」とグラスを、金色のドットで。', cls: '' },
-  { src: '/img/creative/phonecase-hand.webp', w: 900, h: 1318, t: 'スマホケース（できあがり）', d: '透明なケースに、ドットだけが浮かぶように。', cls: '' },
+  { src: '/img/creative/coaster.webp', w: 535, h: 520, t: 'コースター', d: 'グラスのマークと「SNACK KATO」を5色のドットで。', cls: 'contain big2' },
+  { src: '/img/creative/tshirt.webp', w: 1200, h: 495, t: 'Tシャツ', d: '5色のドットで「SNACKKATO」。', cls: 'contain big2' },
+  { src: '/img/creative/phonecase-iphone.webp', w: 844, h: 1125, t: 'スマホケース', d: '「SNACK KATO」とグラスを、金色のドットで。', cls: 'half' },
+  { src: '/img/creative/phonecase-hand.webp', w: 900, h: 1318, t: 'スマホケース（できあがり）', d: '透明なケースに、ドットだけが浮かぶように。', cls: 'half' },
 ];
 
 export default function PlayPage() {
@@ -193,7 +192,7 @@ export default function PlayPage() {
           <div className="g-head">
             <span className="g-kick">DOT ART</span>
             <h2>ドット絵</h2>
-            <p>小さな四角を、すき間をあけて並べる。ピンク・黄・水色・黄緑・オレンジの5色で描くのが、加藤浩晃のドット絵です。『スナック加藤』のロゴから始まり、新作は葛飾北斎の大波。目標は、ドット絵アーティスト。</p>
+            <p>小さな四角を、すき間をあけて並べる。ピンク・黄・水色・黄緑・オレンジの5色で描くのが、加藤浩晃のドット絵です。『スナック加藤』のロゴから始まりました。目標は、ドット絵アーティスト。</p>
           </div>
           <div className="g-grid">
             {WORKS.map((w) => (
