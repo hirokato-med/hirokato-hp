@@ -587,3 +587,5 @@ img { max-width: 100%; display: block; }
 .tiles span { line-height: 1; padding-bottom: 0.16em; box-sizing: border-box; }
 @media (max-width: 860px) { .songs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .songs { grid-template-columns: 1fr; } }
+
+.mags img.mag-logo { object-fit: contain; background: #fff; padding: 14px; border: 1px solid var(--line); box-shadow: none; }
