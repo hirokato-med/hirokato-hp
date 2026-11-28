@@ -1,11 +1,22 @@
 import type { Metadata } from 'next';
 import { Footer, Header } from '@/components/Chrome';
 import { PROFILE_600, PROFILE_SECTIONS, PROFILE_TIMELINE, PROFILE_TITLE } from '@/content/profile';
-import { base } from '@/lib';
+import { base, site } from '@/lib';
 
 export const metadata: Metadata = { title: 'プロフィール' };
 
+/** 「政策」と「政府アドバイザー」は一つにまとめて見せる（本人の指示 2026-11-28。中身は確定版のまま） */
+const SECTIONS = PROFILE_SECTIONS.reduce<{ label: string; items: string[] }[]>((acc, s) => {
+  if (s.label === '政策' || s.label === '政府アドバイザー') {
+    const m = acc.find((x) => x.label === '政策・政府アドバイザー');
+    if (m) m.items.push(...s.items);
+    else acc.push({ label: '政策・政府アドバイザー', items: [...s.items] });
+  } else acc.push(s);
+  return acc;
+}, []);
+
 export default function ProfilePage() {
+  const roles = site().gyosei_list;
   return (
     <>
       <Header />
@@ -29,7 +40,7 @@ export default function ProfilePage() {
 
         <h2 className="ph2">主な役職・活動</h2>
         <div className="psec">
-          {PROFILE_SECTIONS.map((s) => (
+          {SECTIONS.map((s) => (
             <div key={s.label}>
               <b>{s.label}</b>
               <ul>
@@ -40,6 +51,13 @@ export default function ProfilePage() {
             </div>
           ))}
         </div>
+
+        <h2 className="ph2">公職・委員</h2>
+        <ul className="roles">
+          {roles.map((r) => (
+            <li key={r}>{r}</li>
+          ))}
+        </ul>
 
         <h2 className="ph2">略歴</h2>
         <ol className="tl">

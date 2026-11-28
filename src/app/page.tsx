@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Chapter, Footer, Header, Mark } from '@/components/Chrome';
 import { BOOKS, PROFILE_600, PROFILE_TITLE } from '@/content/profile';
-import { base, feed, img, LINKS, site, type Item } from '@/lib';
+import { base, byDate, feed, img, LINKS, site, type Item } from '@/lib';
 
 /** 数字で見る加藤浩晃（確定版プロフィールにある数字だけを使う） */
 const NUMBERS = [
@@ -9,6 +9,16 @@ const NUMBERS = [
   { n: '日本初', u: '', t: 'AI新医療機器「nodoca」の承認・保険適用', c: '#00a89c' },
   { n: '200', u: '社超', t: '事業戦略・新規事業の支援（相談含む）', c: '#2fa85a' },
   { n: '40', u: '冊以上', t: '著書（監修含む）', c: '#f29100' },
+];
+
+/** 主な実績（確定版プロフィールにある事実だけ。受賞は「共同創業したアイリス株式会社が受賞」の形） */
+const HIGHLIGHTS = [
+  { y: '2022', t: '日本初のAI新医療機器「nodoca」', s: 'アイリスで薬事承認・保険適用を実現', c: '#1f9ad9' },
+  { y: '2023', t: 'Startup World Cup 2023 世界大会 優勝', s: '共同創業したアイリス株式会社', c: '#00a89c' },
+  { y: '受賞', t: '第7回 日本医療研究開発大賞 スタートアップ奨励賞', s: '共同創業したアイリス株式会社', c: '#2fa85a' },
+  { y: '2026', t: '日本スタートアップ大賞2026 審査委員会特別賞', s: '共同創業したアイリス株式会社', c: '#f29100' },
+  { y: '2025', t: '日本ヘルスケアイノベーション学会を設立', s: '理事長に就任', c: '#e8413c' },
+  { y: '2016', t: '厚生労働省 医系技官', s: '医療ベンチャー政策・法律制定に従事', c: '#5d6573' },
 ];
 
 /** 医療・起業・政策・大学の4つの顔 */
@@ -23,17 +33,26 @@ function Cards({ items, n }: { items: Item[]; n: number }) {
   return (
     <ul className="mcards">
       {items.slice(0, n).map((x) => {
+        const src = img(x.img);
+        const year = x.date?.slice(0, 4);
         const inner = (
           <>
-            <span className="mc-img">
-              {x.img ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={img(x.img)!} alt="" loading="lazy" />
-              ) : (
-                <Mark size={54} />
-              )}
+            {src ? (
+              <span className="mc-img" style={{ '--bg': `url("${src}")` } as React.CSSProperties}>
+                {/* 横長の枠に、切らずに全体を収める（余白は同じ画像をぼかして埋める） */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={src} alt="" loading="lazy" />
+              </span>
+            ) : (
+              <span className="mc-img mc-text" aria-hidden>
+                <small>{x.kind ?? ''}</small>
+                <b>{x.media ?? year ?? ''}</b>
+              </span>
+            )}
+            <span className="mc-meta">
+              {x.date && <time>{x.date}</time>}
+              {x.media && src && <em>{x.media}</em>}
             </span>
-            {x.date && <time>{x.date}</time>}
             <b>{x.title}</b>
           </>
         );
@@ -156,6 +175,15 @@ export default function Home() {
         <section className="sec c-blue" id="works">
           <div className="wrap">
             <Chapter en="WORKS" title="実績・活動" lead="医療現場・制度・ビジネスの3つの視点から、日本初となる事業を形にしてきました。" />
+            <ul className="hl">
+              {HIGHLIGHTS.map((h) => (
+                <li key={h.t} style={{ '--hc': h.c } as React.CSSProperties}>
+                  <span>{h.y}</span>
+                  <b>{h.t}</b>
+                  <small>{h.s}</small>
+                </li>
+              ))}
+            </ul>
             <div className="picks">
               {s.pick.map((p) => (
                 <a key={p.title} className="pick" href={p.url ?? '#'}>

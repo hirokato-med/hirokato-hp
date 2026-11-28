@@ -7,7 +7,10 @@ export const base = process.env.NEXT_PUBLIC_BASE_PATH || '';
 /** 画像のパス（今のサイトから写した画像は /img/site/…） */
 export const img = (p: string | null | undefined) => (p ? (p.startsWith('http') ? p : `${base}${p}`) : null);
 
-export type Item = { date?: string; title: string; img?: string | null; url?: string | null; desc?: string; sub?: string };
+export type Item = { date?: string; title: string; img?: string | null; url?: string | null; desc?: string; sub?: string; media?: string; kind?: string };
+/** 日付（YYYY.MM.DD / YYYY.MM / YYYY）で新しい順に並べる。日付のないものは最後 */
+export const byDate = <T extends { date?: string | null }>(a: T[]) =>
+  [...a].sort((x, y) => (y.date ?? '').localeCompare(x.date ?? ''));
 export type Site = {
   pick: { label: string; img: string; title: string; text: string[]; url?: string }[];
   result: Item[];
