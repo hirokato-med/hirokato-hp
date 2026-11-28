@@ -52,8 +52,9 @@ function Cards({ items, n }: { items: Item[]; n: number }) {
               </span>
             )}
             <span className="mc-meta">
+              {x.kind === '予定' && <span className="plan">予定</span>}
               {x.date && <time>{x.date}</time>}
-              {x.media && src && <em>{x.media}</em>}
+              {x.media && <em className={src ? undefined : 'sp-only'}>{x.media}</em>}
             </span>
             <b>{x.title}</b>
           </>
@@ -79,13 +80,16 @@ function More({ items, n }: { items: Item[]; n: number }) {
 }
 
 type Book = { title: string; role: string; publisher: string; year?: string; isbn?: string | null; amazon?: string | null; img?: string | null; url?: string | null };
-const books: { main: Book[]; part: Book[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'books.json'), 'utf8'));
+const books: { main: Book[]; part: Book[]; all: Book[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'books.json'), 'utf8'));
 /** 中心の4冊（CLAUDE.md）を先頭に、残りは新しい順 */
 const CORE = ['0次予防から始まる健康国家戦略', '医療と算盤', '医療4.0 実践編', '医療4.0'];
 const mainBooks = [
   ...CORE.map((c) => books.main.find((b) => b.title.split('：')[0] === c)).filter((b): b is Book => !!b),
   ...books.main.filter((b) => !CORE.includes(b.title.split('：')[0])),
 ];
+
+type Series = { media: string; count: number; from: string; to: string; latest: { date: string; title: string; url: string }; img?: string | null };
+const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
 
 export default function Home() {
   const s = site();
@@ -262,13 +266,16 @@ export default function Home() {
               })}
             </ul>
             <details className="more">
-              <summary>分担執筆 {books.part.length} 冊を見る</summary>
+              <summary>すべての著書・執筆（{books.all.length} 冊）を見る</summary>
               <ul className="part-books">
-                {books.part.map((b) => (
-                  <li key={b.title}>
-                    <time>{b.year?.slice(0, 4)}</time>
-                    {b.amazon ? <a href={b.amazon}>{b.title.split('：')[0]}</a> : <span>{b.title.split('：')[0]}</span>}
-                    <small>{b.publisher}</small>
+                {books.all.map((b) => (
+                  <li key={b.year + b.title}>
+                    <time>{b.year}</time>
+                    <span>{b.title}</span>
+                    <small>
+                      {b.publisher}
+                      {b.role !== '著' ? `（${b.role}）` : ''}
+                    </small>
                   </li>
                 ))}
               </ul>
@@ -276,19 +283,56 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 講演・メディア */}
+        {/* 講演（data/activity.json。新しい順） */}
         <section className="sec c-green" id="media">
           <div className="wrap">
-            <Chapter en="LECTURE & MEDIA" title="講演・メディア" lead="講演、テレビ、Web・雑誌での発信。" />
-            <h3 className="sub-h">講演</h3>
-            <More items={s.lecture} n={6} />
-            <h3 className="sub-h">テレビ・動画</h3>
-            <More items={s.tv} n={3} />
-            <h3 className="sub-h">Web</h3>
-            <More items={s.web} n={3} />
+            <Chapter en="LECTURE" title="講演・登壇" lead={`学会・大学・官公庁・企業での講演、モデレーター。${act.lectures.length}件（新しい順）。`} more={{ href: s.profile.pdf, label: '執筆・講演 実績一覧（PDF）' }} />
+            <More items={act.lectures} n={9} />
+          </div>
+        </section>
+
+        {/* メディア */}
+        <section className="sec c-orange" id="press">
+          <div className="wrap">
+            <Chapter en="MEDIA" title="メディア" lead="新聞・Webの連載、テレビ・動画・ラジオ、Web・雑誌の記事。" />
+            <h3 className="sub-h">連載</h3>
+            <ul className="series">
+              {act.series.map((r) => (
+                <li key={r.media}>
+                  <a href={r.latest.url}>
+                    {r.img && (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={img(r.img)!} alt="" loading="lazy" />
+                    )}
+                    <span>
+                      <em>
+                        {r.count > 1 ? `全${r.count}回` : '連載'}　{r.from.slice(0, 7)}〜{r.to.slice(0, 7)}
+                      </em>
+                      <b>{r.media}</b>
+                      <small>最新回：{r.latest.title}</small>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <h3 className="sub-h">テレビ・動画・ラジオ</h3>
+            <More items={act.video} n={6} />
+            <h3 className="sub-h">Web・新聞</h3>
+            <More items={act.web} n={6} />
             <h3 className="sub-h">雑誌</h3>
-            <More items={s.magazine} n={3} />
-            <h3 className="sub-h">連載・メディア</h3>
+            <ul className="mags">
+              {act.magazine.map((m) => (
+                <li key={m.title + m.date}>
+                  {m.img && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={img(m.img)!} alt="" loading="lazy" />
+                  )}
+                  <time>{m.date}</time>
+                  <b>{m.title}</b>
+                </li>
+              ))}
+            </ul>
+            <h3 className="sub-h">連載・番組の一覧</h3>
             <ul className="sns">
               {s.snsmedia.map((m) => (
                 <li key={m.caption}>
@@ -358,10 +402,20 @@ export default function Home() {
               ))}
             </div>
             <ul className="gyosei">
-              {s.gyosei_list.map((g) => (
+              {s.gyosei_list.slice(0, 12).map((g) => (
                 <li key={g}>{g}</li>
               ))}
             </ul>
+            {s.gyosei_list.length > 12 && (
+              <details className="more">
+                <summary>ほか {s.gyosei_list.length - 12} 件を見る</summary>
+                <ul className="gyosei">
+                  {s.gyosei_list.slice(12).map((g) => (
+                    <li key={g}>{g}</li>
+                  ))}
+                </ul>
+              </details>
+            )}
           </div>
         </section>
 

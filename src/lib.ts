@@ -57,7 +57,8 @@ export const NAV = [
   { href: '/#iryo4', label: '医療4.0' },
   { href: '/#works', label: '実績' },
   { href: '/#books', label: '著書' },
-  { href: '/#media', label: '講演・メディア' },
+  { href: '/#media', label: '講演' },
+  { href: '/#press', label: 'メディア' },
   { href: '/profile/', label: 'プロフィール' },
   { href: '/#contact', label: 'お問い合わせ' },
 ];

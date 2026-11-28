@@ -1,0 +1,1067 @@
+{
+ "lectures": [
+  {
+   "date": "2026.12.15",
+   "title": "TechGALA Japan 2026（名古屋）のセッション「『ロンジェビティ先進国』日本が紐解く社会と産業 〜『長く生きる』から、最期まで『よく生きる』社会と産業へ〜」に登壇します。",
+   "url": "https://techgala.jp/sessions/c1-4/",
+   "img": "/img/media/87ef217a2192.webp",
+   "media": "TechGALA Japan 2026",
+   "kind": "予定",
+   "plan": true
+  },
+  {
+   "date": "2026.12.06",
+   "title": "第3回日本美容内科学会総会のシンポジウム「機能的美容を支える個別化医療DX」で、「美容内科を『健康最適化プラットフォーム』へ」というテーマで講演します。",
+   "url": "https://sokai2026.jaim-society.com/program/",
+   "img": "/img/media/4515a073e58c.webp",
+   "media": "日本美容内科学会（第3回総会、会頭 斎藤糧三）",
+   "kind": "予定",
+   "plan": true
+  },
+  {
+   "date": "2026.11.26",
+   "title": "福岡（博多）で、病院の将来像と医療DXをテーマに講演しました。",
+   "url": "https://hiroakikato.substack.com/p/1127vol186chatgptwebmd-igniteopenai",
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2026.09.26",
+   "title": "第26回日本メンズヘルス医学会（山口）のシンポジウム「メンズヘルスアップデート2026」で、「テクノロジーと制度からみたメンズヘルス医学アップデート2026」というテーマで講演しました。",
+   "url": "https://www.c-linkage.co.jp/menshealth26/doc/program.pdf",
+   "img": null,
+   "media": "日本メンズヘルス医学会（第26回、会長 白石晃司）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2026.09.12",
+   "title": "理事長を務める日本ヘルスケアイノベーション学会の第2回学術大会を、一橋講堂で開催しました。",
+   "url": "https://hiroakikato.substack.com/p/913nejmaijevons-paradox",
+   "img": "/img/media/92b2fe41537e.webp",
+   "media": "日本ヘルスケアイノベーション学会",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2026.09.02",
+   "title": "日本経営学会 第100回大会（早稲田大学）で、「イノベーションの40年の長期停滞と解消の動的プロセス：日本におけるピル承認過程の分析」という研究報告をしました。",
+   "url": "https://keiei-gakkai.jp/wp-content/uploads/2026/07/2608program100_260818.pdf",
+   "img": null,
+   "media": "日本経営学会",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2026.06.27",
+   "title": "第26回日本抗加齢医学会総会で、会長企画シンポジウムのAIプログラムを企画し、座長を務めました。",
+   "url": "https://hiroakikato.substack.com/p/628oura-ring-5",
+   "img": null,
+   "media": "日本抗加齢医学会（第26回総会、パシフィコ横浜ノース）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2026.06.05",
+   "title": "母校の浜松医科大学で、学生向けに「2040年における医療の未来予想図」というテーマで講義をしました。",
+   "url": "https://hiroakikato.substack.com/p/65",
+   "img": null,
+   "media": "浜松医科大学",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2026.06.02",
+   "title": "関西医薬品協会の第26回デジタルヘルスセミナー「新規モダリティとしてのデジタルアプリの展開」で、「医療DX時代におけるデジタルアプリの構造的役割」というテーマで講演しました。",
+   "url": "https://www.link-j.org/event/article-52230.html",
+   "img": "/img/media/ad858a856e3b.webp",
+   "media": "関西医薬品協会（LINK-J・大阪商工会議所・関西健康・医療創生会議 協力）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2026.03.20",
+   "title": "田村淳さんの XU が開く XU Conference 2026 で、ヘルスケアのセッションを企画し、「医療×新規事業」をテーマに登壇しました。",
+   "url": "https://hiroakikato.hatenablog.jp/entry/2026/03/22/202426",
+   "img": "/img/media/1eb291f976c0.webp",
+   "media": "XU（クロスユー）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2026.03.15",
+   "title": "日本ヘルスケアイノベーション学会を設立し、第1回学術大会を開催しました。",
+   "url": "https://x.com/HiroakiKato/status/2033008659979186372",
+   "img": null,
+   "media": "日本ヘルスケアイノベーション学会",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2026.03.13",
+   "title": "メドコムのウェビナー「変わる医療現場、変わる医師の働き方――2026年に必要な経営戦略と働き方改革」で、Q&A・パネルディスカッションのモデレーターを務めました。",
+   "url": "https://medcom.ne.jp/seminar/12",
+   "img": "/img/media/489ec1a7a5b9.webp",
+   "media": "株式会社メドコム",
+   "kind": "MODERATOR",
+   "plan": false
+  },
+  {
+   "date": "2026.02.28",
+   "title": "静岡社会健康医学大学院大学の社会人専門講座「SWING2026」（医療・ヘルスケア・介護の産官学連携）に登壇しました。",
+   "url": "https://s-sph.ac.jp/news/sph-474.html",
+   "img": null,
+   "media": "静岡社会健康医学大学院大学",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2026.02.19",
+   "title": "財務省 財務総合政策研究所のランチミーティングで、「医療2040：『0次予防』〜2040年の医療・ヘルスケア市場の展望と戦略的アプローチ〜」というテーマで講演しました。",
+   "url": "https://www.mof.go.jp/pri/research/seminar/fy2025/lm20260219.pdf",
+   "img": null,
+   "media": "財務省 財務総合政策研究所",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.11.23",
+   "title": "YOBO万博2025／第1回日本予防学術大会（北九州・小倉）で、セッション「『常識』が通じない時代における医療職キャリア戦略」に登壇しました（翌24日はヘルスケアピッチの審査員）。",
+   "url": "https://yobolife.jp/expo2025/",
+   "img": "/img/media/72b9c2e01e17.webp",
+   "media": "予防医療普及協会（共催：北九州市）",
+   "kind": "PANEL",
+   "plan": false
+  },
+  {
+   "date": "2025.11.21",
+   "title": "東京科学大学で、医学部1年生向けの講義をしました。",
+   "url": "https://x.com/HiroakiKato/status/1992086361277637037",
+   "img": null,
+   "media": "東京科学大学 医学部",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.08.23",
+   "title": "日本健康経営専門医機構の「健康経営フォーラム2025」で、顧問として「健康経営専門医の名称の使い方・気をつけること」というテーマで講演しました。",
+   "url": "https://www.link-j.org/bulletinboard/article-48360.html",
+   "img": "/img/media/1a7de254d371.webp",
+   "media": "日本健康経営専門医機構",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.07.16",
+   "title": "横浜市立大学で「臨床研究における ビッグデータの応用 ～臨床研究とビジネスがつながる方法～」というテーマで講演を行いました。",
+   "url": null,
+   "img": null,
+   "media": "横浜市立大学",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.07.14",
+   "title": "浜松医科大学で「問題分析の方法 ～医師起業家/コンサルタントがしていること～」というテーマで講演を行いました。",
+   "url": null,
+   "img": null,
+   "media": "浜松医科大学",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.07.02",
+   "title": "日本臨床衛生検査技師会とメディカルトリビューンのウェビナー「医療DXとAIが臨床検査に与えるインパクト」で、横地常広会長と対談し解説しました。",
+   "url": "https://kyodonewsprwire.jp/release/202506170658",
+   "img": "/img/media/57955813c85b.webp",
+   "media": "日本臨床衛生検査技師会（提供：メディカルトリビューン）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.07.02",
+   "title": "IVS京都で「医療機器・DTx業界のIPO戦略に必要な思考のリアル」のセッションに登壇しました。",
+   "url": "https://www.ivs.events/ja",
+   "img": "/img/site/7.jpg",
+   "media": "IVS",
+   "kind": "PANEL",
+   "plan": false
+  },
+  {
+   "date": "2025.06.24",
+   "title": "大阪・関西万博の未来医療シンポジウム「いのち輝く社会を目指して」で、「2100年まで続く未来医療のデザイン」というテーマで基調講演を行いました。",
+   "url": "https://jmva.or.jp/infomation/20250624/",
+   "img": "/img/site/522097881_23976395658655965_752352544004881871_n-1.jpg",
+   "media": "日本医療ベンチャー協会（JMVA）／経済産業省主催イベント内",
+   "kind": "KEYNOTE",
+   "plan": false
+  },
+  {
+   "date": "2025.06.12",
+   "title": "ビザスクで「未来構想から逆算する 〜2040年の医療・ヘルスケア市場の展望と戦略的アプローチ〜」というテーマで講演しました。",
+   "url": "https://visasq.co.jp/seminar/healthcare0612",
+   "img": "/img/site/02dd8dfe0b1800e50515584cffcc506a.jpg",
+   "media": "株式会社ビザスク",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.06.10",
+   "title": "公立小松大学大学院で「持続的社会と医療DX」というテーマで講演を行いました。",
+   "url": null,
+   "img": null,
+   "media": "公立小松大学大学院",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.05.15",
+   "title": "タウンドクターの健康経営セミナー「人事/健保担当者も知っておきたいビジネス知識 ～デジタル健康経営とは～」で講演しました。",
+   "url": "https://www.link-j.org/member_event/article-46309.html",
+   "img": "/img/media/f2fce031a628.webp",
+   "media": "タウンドクター（LINK-J 特別会員開催イベント）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.02.27",
+   "title": "一橋ビジネススクール 戦略的経営者研究会 医療・ヘルスケア分科会の第2回講演会で、「『医療×テクノロジー』の未来像」というテーマで講演しました。",
+   "url": "https://www.str.hub.hit-u.ac.jp/healthcare/past/medseminar2/",
+   "img": null,
+   "media": "一橋ビジネススクール 戦略的経営者研究会",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.12.12",
+   "title": "Healthtech Summit 2024 の「A Decade Fighters 10年の進歩を支えたスタープレイヤーたち」というセッションに登壇しました。",
+   "url": "https://2024.healthtechsummit.jp/program_day1.html",
+   "img": "/img/site/514439838_30134343959547574_6455505446041843658_n.jpg",
+   "media": "Healthtech Summit 運営委員会（メドピア）",
+   "kind": "PANEL",
+   "plan": false
+  },
+  {
+   "date": "2024.11.12",
+   "title": "日本医薬品卸売業連合会のセミナーで、「2030年に向けた医療の大変革 ～AIの進化と医療DX～」というテーマで講演しました。",
+   "url": "https://jpwa.or.jp/jpwa/wp-content/uploads/2025/01/kaihou_202412_06.pdf",
+   "img": null,
+   "media": "日本医薬品卸売業連合会",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.10.04",
+   "title": "アポプラスステーションのセミナー「医療4.0における医療DXスタートアップ企業の実践 〜市場認知・拡大のための人材戦略とは〜」の第1部で講演しました。",
+   "url": "https://www.yakuji.co.jp/entry112380.html",
+   "img": "/img/media/095c552e1520.webp",
+   "media": "アポプラスステーション",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.06.25",
+   "title": "HAMIQ（九州ヘルスケア産業推進協議会）ヘルスケア交流DAY2024で、「2030年に向けた医療の展望 ～デジタル医療の進化論～」というテーマで特別講演を行いました。",
+   "url": "https://hamiq.koic.or.jp/cms/wp-content/uploads/2024/05/c8c3ad11a961443a908832abf96600f2.pdf",
+   "img": null,
+   "media": "九州ヘルスケア産業推進協議会（HAMIQ）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.05.12",
+   "title": "第73回日本医学検査学会で、「デジタル医療の進化論 ―2030年に向けた医療業界の変革―」というテーマで教育講演を行いました。",
+   "url": "https://convention.jtbcom.co.jp/73jamt/program/index.html",
+   "img": null,
+   "media": "日本臨床衛生検査技師会（第73回日本医学検査学会）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.03.01",
+   "title": "TOCKIN' NAGOYA 2024 の Healthcare Startup Session「世界で注目される医療スタートアップの魅力と成功の鍵」に登壇しました。",
+   "url": "https://tockin-nagoya2024.tongali.net/contents/myeq5qn6tmbl/",
+   "img": "/img/media/7ce34051484a.webp",
+   "media": "TOCKIN' NAGOYA 2024",
+   "kind": "PANEL",
+   "plan": false
+  },
+  {
+   "date": "2024.02.10",
+   "title": "厚生労働省主催のJHVSシンポジウムで、「SaMDベンチャー×大手企業～企業間連携のすすめ～」のモデレーターを務めました。",
+   "url": "https://mediso.mhlw.go.jp/jhvs2023-symposium/program.html",
+   "img": "/img/site/1718613316.jpg",
+   "media": "厚生労働省（JHVS 医療系ベンチャー・アカデミアのためのシンポジウム）",
+   "kind": "MODERATOR",
+   "plan": false
+  },
+  {
+   "date": "2023.12.11",
+   "title": "Healthtech/SUM 2023 の「Government Update：Own my Data, Choose Your Life for Your Better」というセッションに登壇しました。",
+   "url": null,
+   "img": "/img/site/409174369_24310350625280299_1193518262452159310_n.jpg",
+   "media": "日本経済新聞社（Healthtech/SUM 2023）",
+   "kind": "PANEL",
+   "plan": false
+  },
+  {
+   "date": "2023.11.18",
+   "title": "Healthcare Venture KNOT 2023 のトークセッション「ヘルスケアのしくじり先生」に登壇しました。",
+   "url": "https://healthcareventureknot.jp/2023/11/30/shikujiri/",
+   "img": "/img/media/64fbd2f69527.webp",
+   "media": "キャピタルメディカ・ベンチャーズ、おうちの診療所",
+   "kind": "PANEL",
+   "plan": false
+  },
+  {
+   "date": "2023.06.22",
+   "title": "日経主催 SX/DX/GX Summit のシンポジウム「データが切り拓く持続可能性、両利きの医療と両利きの経営」に登壇しました。",
+   "url": null,
+   "img": null,
+   "media": "日経BP",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2023.04.25",
+   "title": "COPELコンサルティングの「メディカル・ヘルスケア事業創出講座」第2回「これからの医療を考えるために：医療とアートから見る人間とAI」で講師を務めました。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000014.000055257.html",
+   "img": "/img/media/1608f62ea4c3.webp",
+   "media": "株式会社COPELコンサルティング",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2023.03.16",
+   "title": "ビザスクで「先進企業135社の事例から予測！医療・ヘルスケア業界のデジタルトレンド2023」というテーマで講演しました。",
+   "url": "https://visasq.co.jp/seminar/healthcare20230316",
+   "img": "/img/site/FrUmOryaQAIWrsi.jpg",
+   "media": "株式会社ビザスク",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2023.01.16",
+   "title": "LINK-J主催「政策キーパーソンと語ろう! ～vol.11 経済産業省 生物化学産業課長 下田裕和氏との60分間～」に登壇しました。",
+   "url": "https://www.link-j.org/event/post-5437.html",
+   "img": "/img/media/a25545e85a07.webp",
+   "media": "LINK-J",
+   "kind": "PANEL",
+   "plan": false
+  },
+  {
+   "date": "2022.09.14",
+   "title": "日経SDGsフェス ヘルスケアDX会議で、「医療4.0 デジタル大変革がカギとなる 日本の医療・ヘルスケアの近未来」というテーマで基調講演を行いました。",
+   "url": "https://project.nikkeibp.co.jp/event/sdgs2022/09/health_care/",
+   "img": "/img/site/1718157633.png",
+   "media": "日本経済新聞社・日経BP（日経SDGsフェス）",
+   "kind": "KEYNOTE",
+   "plan": false
+  },
+  {
+   "date": "2022.08.31",
+   "title": "DMMオンライン展示会「ヘルスケア＆ウェルネスWeek」のヘルスケアテックEXPOで、「医療4.0時代のヘルステック最新動向」というテーマで基調講演を行いました。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000092.000081780.html",
+   "img": "/img/media/1cfbdeec1a3a.webp",
+   "media": "合同会社DMM.com",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2022.08.09",
+   "title": "ビザスクで「『医療4.0』を創る ヘルスケアビジネス新戦略 ～2030年に向けた展望と事業の生み出し方～」というテーマで講演しました。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000104.000015233.html",
+   "img": "/img/media/d8b637831eb7.webp",
+   "media": "株式会社ビザスク",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2022.07.12",
+   "title": "LINK-J主催「政策キーパーソンと語ろう! ～vol.10 NEDO イノベーション推進部 吉田部長との60分間～」に登壇しました。",
+   "url": "https://www.link-j.org/report/post-4867.html",
+   "img": null,
+   "media": "LINK-J",
+   "kind": "PANEL",
+   "plan": false
+  },
+  {
+   "date": "2022.06.01",
+   "title": "LINK-J主催「政策キーパーソンと語ろう! ～vol.8 AMED 経営企画部 浅野次長との60分間～」に登壇しました。",
+   "url": "https://www.link-j.org/event/post-4508.html",
+   "img": null,
+   "media": "LINK-J",
+   "kind": "PANEL",
+   "plan": false
+  },
+  {
+   "date": "2022.03.04",
+   "title": "特許庁 IP BASE の勉強会「『デジタルヘルストレンド』著者が語る医療・ヘルステック分野の最新事業戦略」で講演しました。",
+   "url": "https://ipbase.go.jp/news/2022/02/news-0221.php",
+   "img": "/img/media/6b933fea5d03.webp",
+   "media": "特許庁（IP BASE）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2022.02.08",
+   "title": "LINK-Jのイベント「デジタルヘルスの今 -企業から生まれるヘルスケアイノベーション-」で、「デジタルヘルストレンド2022」というテーマで講演しました。",
+   "url": "https://www.link-j.org/event/post-4255.html",
+   "img": "/img/media/11dc8aea7e8d.webp",
+   "media": "LINK-J（神戸市関連イベント）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2021.08.04",
+   "title": "ノモカのオンライン勉強会「1日外来50人のクリニックは何故オンライン診療より先に自動精算機を入れたのか？」に講師として登壇しました。",
+   "url": "https://nomoca.net/seminar/210804/",
+   "img": null,
+   "media": "ノモカ（自動精算機）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2019.10",
+   "title": "日経クロスヘルスEXPO2019 の「医療×AI 2020」セッションでモデレーターを務めました。",
+   "url": "https://hiroakikato.hatenablog.jp/entry/2019/10/11/150000",
+   "img": "/img/media/0f0ce3412154.webp",
+   "media": "日経BP（日経クロスヘルスEXPO2019）",
+   "kind": "MODERATOR",
+   "plan": false
+  }
+ ],
+ "video": [
+  {
+   "date": "2026.06.16",
+   "title": "【新規事業は「隣接領域」から生まれる】ヘルスケア業界の成功事例と次の成長市場を徹底議論（モデレーター）",
+   "url": "https://www.youtube.com/watch?v=J0HbuvH5JvE",
+   "img": "/img/media/d7dc662650ff.webp",
+   "media": "XU（クロスユー）YouTube",
+   "kind": "VIDEO"
+  },
+  {
+   "date": "2026.06.10",
+   "title": "【医師が解説】医療×新規事業の作り方｜成功確率を高める3つのルール【XU Conference 2026】",
+   "url": "https://www.youtube.com/watch?v=_8MFvyhaGlE",
+   "img": "/img/media/3e2d62e31c38.webp",
+   "media": "XU（クロスユー）YouTube",
+   "kind": "VIDEO"
+  },
+  {
+   "date": "2025.12.21",
+   "title": "冬の救急が“激混み”する本当の理由──AI診断で医療はどう変わる？厚労省×医師×起業家が語る新時代の医療DX【加藤浩晃氏part1】",
+   "url": "https://www.youtube.com/watch?v=eAHbRXoQEhk",
+   "img": "/img/media/cffa1c461ca2.webp",
+   "media": "今岡うえき 衆議院議員 YouTube",
+   "kind": "VIDEO"
+  },
+  {
+   "date": "2025.12.12",
+   "title": "【医療DX】医療×IT革命の最前線！なぜ日本の病院はIT化が進まない？…現役医師が語る「破壊しない」イノベーション戦略",
+   "url": "https://www.youtube.com/watch?v=W82YfsTKkGo",
+   "img": "/img/media/976f4f9b8f58.webp",
+   "media": "XU（クロスユー）YouTube",
+   "kind": "VIDEO"
+  },
+  {
+   "date": "2025.07.27",
+   "title": "文藝春秋PLUSに「40代からの”戦略的休養”入門」というテーマで出演をしました。",
+   "url": "https://www.youtube.com/watch?v=GKNIgW_qmaY",
+   "img": "/img/site/524568949_30517678567880776_4474402466200095028_n.jpg",
+   "media": null,
+   "kind": "TV・VIDEO"
+  },
+  {
+   "date": "2025.07.26",
+   "title": "文化放送 田村淳の「ニュースクラブ」に出演しました。",
+   "url": "https://www.youtube.com/watch?v=vSIn3Tv_7WY&t=2590s",
+   "img": "/img/site/523261497_30501407119507921_4190529158032998715_n.jpg",
+   "media": null,
+   "kind": "TV・VIDEO"
+  },
+  {
+   "date": "2025.07.22",
+   "title": "PIVOTに「40歳からの戦略的休養」のテーマで出演しました。",
+   "url": "https://www.youtube.com/watch?v=f66Uh5f6Ev4&t=58s",
+   "img": "/img/site/520690959_30440914588890508_117957526340348121_n.jpg",
+   "media": null,
+   "kind": "TV・VIDEO"
+  },
+  {
+   "date": "2025.07.09",
+   "title": "Lucky FMの「ダイバーシティーニュース」に戦略的休養のテーマでゲスト出演をしました。",
+   "url": "https://www.youtube.com/live/gBCudxULw-E",
+   "img": "/img/site/6.jpg",
+   "media": null,
+   "kind": "TV・VIDEO"
+  },
+  {
+   "date": null,
+   "title": "フジテレビ「ミラクルビト〜未来を創る人〜」で特集され、2週にわたり放送されました。",
+   "url": "https://www.fujitv.co.jp/miraclebito/",
+   "img": "/img/site/1718594920.jpg",
+   "media": null,
+   "kind": "TV・VIDEO"
+  },
+  {
+   "date": null,
+   "title": "TOKYO MX「田村淳の訊きたい放題！」に出演しました。",
+   "url": "https://s.mxtv.jp/variety/kikitai/",
+   "img": "/img/site/1718595381.jpg",
+   "media": null,
+   "kind": "TV・VIDEO"
+  },
+  {
+   "date": null,
+   "title": "NHK BS「ワールドニュース」に出演しました。（2017年9月）",
+   "url": null,
+   "img": "/img/site/1718604911.jpg",
+   "media": null,
+   "kind": "TV・VIDEO"
+  }
+ ],
+ "web": [
+  {
+   "date": "2026.07.27",
+   "title": "寝苦しい夏の夜に効果を期待できる…医学部教授が「寝つけない時は身に付けて」という“快眠アイテム”（『疲労回復学BEST100』より）",
+   "url": "https://president.jp/articles/-/116575",
+   "img": "/img/media/a396ec8a6202.webp",
+   "media": "プレジデントオンライン",
+   "kind": "WEB"
+  },
+  {
+   "date": "2026.07.26",
+   "title": "速攻で眠りに落ち脳が安心して休める…研究で明らかになった“スマホ厳禁”とは別の就寝前「5分習慣」（『疲労回復学BEST100』より）",
+   "url": "https://president.jp/articles/-/116574",
+   "img": "/img/media/286c4bccf60f.webp",
+   "media": "プレジデントオンライン",
+   "kind": "WEB"
+  },
+  {
+   "date": "2026.07.17",
+   "title": "平日は休んで、週末に動く。エビデンスに基づく新しい「疲労回復」習慣（『疲労回復学BEST100』書評）",
+   "url": "https://www.lifehacker.jp/article/2607-book_to_read-1994/",
+   "img": "/img/media/a6d846a4c7b3.webp",
+   "media": "ライフハッカー・ジャパン【毎日書評】",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.11.29",
+   "title": "加齢に負けるな！ぎっくり腰・四十肩・頸椎症の原因と、おすすめのケア方法（『休養ベスト100』抜粋）",
+   "url": "https://diamond.jp/articles/-/376455",
+   "img": "/img/media/6a102dd1f2ad.webp",
+   "media": "ダイヤモンド・オンライン",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.11.28",
+   "title": "毎日のデスクワークに取り入れたい……目の疲れや頭痛をケアするおすすめの方法（『休養ベスト100』抜粋）",
+   "url": "https://diamond.jp/articles/-/376454",
+   "img": "/img/media/fd04ef6d0e06.webp",
+   "media": "ダイヤモンド・オンライン",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.11.27",
+   "title": "ウェアラブルデバイスを取り入れるなら今！夜中のトイレやいびきを解消して、睡眠の質を上げよう（『休養ベスト100』抜粋）",
+   "url": "https://diamond.jp/articles/-/376453",
+   "img": "/img/media/7ae889e6c405.webp",
+   "media": "ダイヤモンド・オンライン",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.09.01",
+   "title": "『休養ベスト100』の要約が掲載",
+   "url": "https://www.flierinc.com/summary/4299",
+   "img": "/img/media/1d0aa383009d.webp",
+   "media": "flier（フライヤー）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.08.06",
+   "title": "忙しい人こそ必読、「休養スキル」を高める15の習慣",
+   "url": "https://business.nikkei.com/atcl/gen/19/00636/080100048/",
+   "img": "/img/media/a416d2582597.webp",
+   "media": "日経ビジネス電子版",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.08.05",
+   "title": "『休養ベスト100』読者プレゼントで紹介",
+   "url": "https://www.nikkan-gendai.com/articles/view/present/375756",
+   "img": "/img/media/40614d0c4433.webp",
+   "media": "日刊ゲンダイDIGITAL",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.07.22",
+   "title": "「通勤のときに階段を上っている」だけの人はもったいない…「下り」の動きが身体にもたらす“素晴らしい効果”（『休養ベスト100』より）",
+   "url": "https://president.jp/articles/-/97879",
+   "img": "/img/media/5def20e6d950.webp",
+   "media": "プレジデントオンライン",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.07.16",
+   "title": "ウェルビーイングメディア Welluluに「戦略的休養×デジタルヘルス」のテーマで登場しました。",
+   "url": "https://wellulu.com/new-discovery/48052/",
+   "img": "/img/site/518318885_30358293767152591_8825859010514285340_n.jpg",
+   "media": null,
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.07.16",
+   "title": "「半身浴VS.全身浴」どちらのほうが疲れが取れるのか…医師がタスクに追われる現代人に勧める“平日の入浴術”（『休養ベスト100』より）",
+   "url": "https://president.jp/articles/-/97877",
+   "img": "/img/media/f4a741d063e5.webp",
+   "media": "プレジデントオンライン",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.07.14",
+   "title": "「22時までに夕食は済ませる」毎日決まった時間にスムーズに眠るために医師が実践している“夜のルーティン”（『休養ベスト100』より）",
+   "url": "https://president.jp/articles/-/97876",
+   "img": "/img/media/ce550b942994.webp",
+   "media": "プレジデントオンライン",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.07.03",
+   "title": "万年「肩こり」は危険信号！　仕事のパフォーマンスを下げる“国民病”の意外な原因と改善策",
+   "url": "https://toyokeizai.net/articles/-/887007",
+   "img": "/img/media/b2c10cf99c4a.webp",
+   "media": "東洋経済オンライン",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.06.13",
+   "title": "はじめに：『休養ベスト100　科学的根拠に基づく戦略的に休むスキル』",
+   "url": "https://bookplus.nikkei.com/atcl/column/032900009/052800953/",
+   "img": "/img/media/cd3253b0142b.webp",
+   "media": "日経BOOKプラス",
+   "kind": "WEB"
+  },
+  {
+   "date": "2023.11.20",
+   "title": "Interview─ヘルステックのトレンドを語る「ヘルステックは無視できない存在になる」",
+   "url": "https://www.innervision.co.jp/itvision_online/healthtech_future/interview02",
+   "img": null,
+   "media": "インナービジョン ITvision Online",
+   "kind": "WEB"
+  },
+  {
+   "date": "2023.04.19",
+   "title": "「ここ3年で医療DXが大きく進む」（講演の報道）",
+   "url": "https://medical-tribune.co.jp/news/2023/0419556343/",
+   "img": "/img/media/53df4ad6de65.webp",
+   "media": "Medical Tribune（ニュース）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2023.03.29",
+   "title": "NewsPicks「【医療DX元年】“マイナ保険証”の先に、患者体験に起こること」に登場しました。",
+   "url": "https://newspicks.com/news/8228069/body/?ref=user_279452",
+   "img": "/img/media/4180bbc4abe8.webp",
+   "media": null,
+   "kind": "WEB"
+  },
+  {
+   "date": "2022.04.14",
+   "title": "NewsPicks「【加藤浩晃×キヤノン】診断、治療だけじゃない。私たちが目指す「新・医療」の世界」に登場しました。",
+   "url": "https://newspicks.com/news/6902026/body/?ref=user_279452",
+   "img": "/img/media/99a4f37c4da3.webp",
+   "media": null,
+   "kind": "WEB"
+  },
+  {
+   "date": "2022.01.31",
+   "title": "「賢人論。」のインタビューに登場しました。",
+   "url": "https://www.minnanokaigo.com/news/special/hiroakikato/",
+   "img": "/img/media/89a92a52e931.webp",
+   "media": null,
+   "kind": "WEB"
+  },
+  {
+   "date": "2021.10.29",
+   "title": "NewsPicks「【素朴な疑問】なぜ医療現場は、今も“アナログ”なのか」に登場しました。",
+   "url": "https://newspicks.com/news/6295909/body/?ref=user_279452",
+   "img": "/img/media/3513e831c81b.webp",
+   "media": null,
+   "kind": "WEB"
+  },
+  {
+   "date": "2019.03.08",
+   "title": "DOC WEB「クリニックの未来と起業・アントレドクター」のインタビューに登場しました。",
+   "url": "https://doctokyo.jp/article/d006/",
+   "img": "/img/media/97f2cd6f4f74.webp",
+   "media": null,
+   "kind": "WEB"
+  },
+  {
+   "date": "2018.12.31",
+   "title": "「coFFee doctors」のインタビューに登場しました。",
+   "url": "https://coffeedoctors.jp/doctors/3843/",
+   "img": "/img/media/16c218171635.webp",
+   "media": null,
+   "kind": "WEB"
+  },
+  {
+   "date": "2018.10.27",
+   "title": "m3.com「医療維新」のインタビューに登場しました。",
+   "url": "https://www.m3.com/news/iryoishin/637867",
+   "img": "/img/media/bdd3bfe7f3f5.webp",
+   "media": null,
+   "kind": "WEB"
+  },
+  {
+   "date": "2016.04.16",
+   "title": "Medical Note「眼科における医学教育」のインタビューに登場しました。",
+   "url": "https://medicalnote.jp/contents/160402-001-DS",
+   "img": "/img/media/3a753463b5b5.webp",
+   "media": null,
+   "kind": "WEB"
+  }
+ ],
+ "series": [
+  {
+   "media": "Medical Tribune「デジタルヘルス最前線」",
+   "count": 9,
+   "from": "2024.03.01",
+   "to": "2026.11.24",
+   "latest": {
+    "date": "2026.11.24",
+    "title": "「スマートリングに無呼吸の通知が出た」と患者が受診してきたら？",
+    "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=621597"
+   },
+   "img": "/img/media/23dd7481b82f.webp",
+   "items": [
+    {
+     "date": "2026.11.24",
+     "title": "「スマートリングに無呼吸の通知が出た」と患者が受診してきたら？",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=621597"
+    },
+    {
+     "date": "2026.10.19",
+     "title": "患者の「AIに聞いてきた」にどう対応すべき？",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=617774"
+    },
+    {
+     "date": "2026.09.19",
+     "title": "生成AIの「健康助言」は安全か（2026年の連載再開回）",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=613637"
+    },
+    {
+     "date": "2025.04.10",
+     "title": "いまが変革期！デジタルヘルスは「3.0」へ（3月のデジタルヘルスニュース②）",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566996"
+    },
+    {
+     "date": "2025.04.09",
+     "title": "医療DXは「技術ありき」から「ニーズ主導」の時代に（3月のデジタルヘルスニュース①）",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566994"
+    },
+    {
+     "date": "2025.03.11",
+     "title": "電子処方箋と医療DXの現在地（2月のデジタルヘルスニュース）",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566656"
+    },
+    {
+     "date": "2024.06.28",
+     "title": "生成AIの衝撃――2030年の「医療革命」とは",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=563448"
+    },
+    {
+     "date": "2024.04.17",
+     "title": "2024年度診療報酬改定が最終決定！",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=562116"
+    },
+    {
+     "date": "2024.03.01",
+     "title": "新設多数でデジタルヘルス領域に新展開！",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=561509"
+    }
+   ]
+  },
+  {
+   "media": "読売新聞 yomiDr.（ヨミドクター）「Dr.加藤浩晃のメンズヘルス外来」",
+   "count": 12,
+   "from": "2025.12.04",
+   "to": "2026.11.12",
+   "latest": {
+    "date": "2026.11.12",
+    "title": "冬に血圧が上がるのは仕方ない？危険？　寒さ・血管・男性ホルモンの関係",
+    "url": "https://www.yomiuri.co.jp/yomidr/article/20261030-GYTET00001/"
+   },
+   "img": "/img/media/a1687457a4a8.webp",
+   "items": [
+    {
+     "date": "2026.11.12",
+     "title": "冬に血圧が上がるのは仕方ない？危険？　寒さ・血管・男性ホルモンの関係",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20261030-GYTET00001/"
+    },
+    {
+     "date": "2026.10.05",
+     "title": "健康診断の結果から「男性ホルモンの状態」は読み取れるか？　腹囲・中性脂肪・血糖とテストステロンの関係とは？",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260928-GYTET00014/"
+    },
+    {
+     "date": "2026.09.17",
+     "title": "「涼しくなったのに起きるのがつらい」…秋口に気分が上がらないのはなぜか",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260831-GYTET00003/"
+    },
+    {
+     "date": "2026.08.27",
+     "title": "夏バテを招くその食べ方…食欲低下と亜鉛、テストステロンの関係とは？",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260820-GYTET00001/"
+    },
+    {
+     "date": "2026.07.27",
+     "title": "猛暑は男性ホルモンの敵か味方か？　暑熱、熱帯夜、サウナ…テストステロン「夏の陣」を乗り切る",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260721-GYTET00008/"
+    },
+    {
+     "date": "2026.06.29",
+     "title": "梅雨時に体が重くなるのはなぜか　気圧・自律神経・男性ホルモンの「三角関係」とは？",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260625-GYTET00001/"
+    },
+    {
+     "date": "2026.05.21",
+     "title": "五月病？新人じゃあるまいし…40代がGW明けに「失速する」理由とは",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260515-GYTET00003/"
+    },
+    {
+     "date": "2026.04.20",
+     "title": "似たような生活なのに、ボディーメイキングや体調に差がつくのはなぜか？　体質の違いを医学的に読み解く",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260407-GYTET00013/"
+    },
+    {
+     "date": "2026.03.20",
+     "title": "「徹夜しても平気だったのに、今は引きずる」…それは男性ホルモン環境の乱れかも",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260311-GYTET00002/"
+    },
+    {
+     "date": "2026.02.20",
+     "title": "スポーツをやめたあと、なぜ「体のキレ」と「頭の冴え」が同時に落ちるのか？",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260203-GYTET00004/"
+    },
+    {
+     "date": "2026.01.20",
+     "title": "「最近、急に太った」…それは意志の問題ではない　40代以降の体内で起こる「変化」とは",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260113-GYTET00017/"
+    },
+    {
+     "date": "2025.12.04",
+     "title": "連載第1回：あなたもひとごとではない「男性更年期」の真実とは？　男性ホルモンの減少が生活の質を左右する",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20251121-OYTET50003/"
+    }
+   ]
+  },
+  {
+   "media": "日本経済新聞「元気の処方箋」",
+   "count": 18,
+   "from": "2023.02.27",
+   "to": "2026.11.10",
+   "latest": {
+    "date": "2026.11.10",
+    "title": "疲れと関連するミトコンドリア　運動と食事で働き強化",
+    "url": "https://www.nikkei.com/article/DGXZQOUD156A50V11C26A0000000/"
+   },
+   "img": "/img/media/2d40b6250ac3.webp",
+   "items": [
+    {
+     "date": "2026.11.10",
+     "title": "疲れと関連するミトコンドリア　運動と食事で働き強化",
+     "url": "https://www.nikkei.com/article/DGXZQOUD156A50V11C26A0000000/"
+    },
+    {
+     "date": "2026.09.29",
+     "title": "自分で定める「活躍寿命」　逆算し行動や習慣選んで延ばす",
+     "url": "https://www.nikkei.com/article/DGXZQOUD077F00X00C26A9000000/"
+    },
+    {
+     "date": "2026.08.04",
+     "title": "冷房で固まる体、こまめなストレッチで柔軟性取り戻す",
+     "url": "https://www.nikkei.com/article/DGXZQOUD149H80U6A710C2000000/"
+    },
+    {
+     "date": "2026.06.16",
+     "title": "呼吸整えて心身リラックス　吐く息を長めに、手軽に習慣化",
+     "url": "https://www.nikkei.com/article/DGXZQOUD272YX0X20C26A5000000/"
+    },
+    {
+     "date": "2026.04.28",
+     "title": "午後イチの眠気招く血糖値の乱高下、昼食と食べ方で抑制",
+     "url": "https://www.nikkei.com/article/DGXZQOUD10A7H0Q6A410C2000000/"
+    },
+    {
+     "date": "2026.03.10",
+     "title": "腸内細菌を味方に　野菜や発酵食品取って多様な菌の効果を",
+     "url": "https://www.nikkei.com/article/DGXZQOUD208JO0Q6A220C2000000/"
+    },
+    {
+     "date": "2026.01.20",
+     "title": "なんだか頭が重い、集中できない…正体は鉄不足かも　解は食事にあり",
+     "url": "https://www.nikkei.com/article/DGXZQOUD073NT0X00C26A1000000/"
+    },
+    {
+     "date": "2025.11.25",
+     "title": "運動習慣、1日10分から　「速歩と筋トレ」で相乗効果",
+     "url": "https://www.nikkei.com/article/DGXZQOUD06CSX0W5A101C2000000/"
+    },
+    {
+     "date": "2025.10.07",
+     "title": "マグネシウム不足で不調　ストレスや加齢と誤解しやすく",
+     "url": "https://www.nikkei.com/article/DGXZQOUD16A9O0W5A910C2000000/"
+    },
+    {
+     "date": "2025.08.19",
+     "title": "休養は戦略的投資　軽い活動取り入れて生産性高める",
+     "url": "https://www.nikkei.com/article/DGXZQOUD226SE0S5A720C2000000/"
+    },
+    {
+     "date": "2025.06.30",
+     "title": "老化は治せる　進行の8割は生活習慣に起因、遺伝は2割",
+     "url": "https://www.nikkei.com/article/DGXZQOUD1126V0R10C25A6000000/"
+    },
+    {
+     "date": "2025.05.12",
+     "title": "何をいつ食べる？　体内時計と相談、気分や集中力高める",
+     "url": "https://www.nikkei.com/article/DGXZQOUD200U70Q5A420C2000000/"
+    },
+    {
+     "date": "2025.03.24",
+     "title": "パフォーマンス上げる「断食」　実践しやすい方法は",
+     "url": "https://www.nikkei.com/article/DGXZQOUD057ST0V00C25A3000000/"
+    },
+    {
+     "date": "2025.02.03",
+     "title": "腸内環境と脳は影響し合う　パフォーマンス高めるには",
+     "url": "https://www.nikkei.com/article/DGXZQOUD173030X10C25A1000000/"
+    },
+    {
+     "date": "2024.12.09",
+     "title": "「健康資産」もコツコツためよう　高パフォーマンス実現",
+     "url": "https://www.nikkei.com/article/DGXZQOUD215370R21C24A1000000/"
+    },
+    {
+     "date": "2024.10.21",
+     "title": "筋トレで仕事のパフォーマンス向上　睡眠の質も改善",
+     "url": "https://www.nikkei.com/article/DGXZQOUD078LO0X01C24A0000000/"
+    },
+    {
+     "date": "2023.12.25",
+     "title": "次世代の医療、治療・予防より体の最大能力発揮へ",
+     "url": "https://www.nikkei.com/article/DGXZQOUD091KD0Z01C23A2000000/"
+    },
+    {
+     "date": "2023.02.27",
+     "title": "アンチエイジングの目的、美容よりも健康増進",
+     "url": "https://www.nikkei.com/article/DGXZQOUD094LP0Z00C23A2000000/"
+    }
+   ]
+  },
+  {
+   "media": "ダイヤモンド・オンライン「ビジネスマンが知っておきたい『男性更年期』の話」",
+   "count": 5,
+   "from": "2025.12.03",
+   "to": "2026.06.06",
+   "latest": {
+    "date": "2026.06.06",
+    "title": "40代以降も疲れにくい人が「3時のおやつ」に食べる物4選【医師が解説】",
+    "url": "https://diamond.jp/articles/-/391450"
+   },
+   "img": "/img/media/3796cf9b86e3.webp",
+   "items": [
+    {
+     "date": "2026.06.06",
+     "title": "40代以降も疲れにくい人が「3時のおやつ」に食べる物4選【医師が解説】",
+     "url": "https://diamond.jp/articles/-/391450"
+    },
+    {
+     "date": "2026.06.06",
+     "title": "40代から「疲れやすくなる人」と「疲れにくい人」食事に表れる決定的な違い",
+     "url": "https://diamond.jp/articles/-/391448"
+    },
+    {
+     "date": "2026.04.15",
+     "title": "「寝ても疲れが取れない人」が根本的に間違えている“たった1つのこと”",
+     "url": "https://diamond.jp/articles/-/387313"
+    },
+    {
+     "date": "2025.12.27",
+     "title": "40代から「急速に老けていく人」と「若々しい人」を分ける“たった1つのシンプルな習慣”",
+     "url": "https://diamond.jp/articles/-/380346"
+    },
+    {
+     "date": "2025.12.03",
+     "title": "「若い頃のように働ける人」と「急にやる気を失う人」40代で現れる決定的な違い",
+     "url": "https://diamond.jp/articles/-/378150"
+    }
+   ]
+  },
+  {
+   "media": "日経ビジネス電子版「休養ベスト100」",
+   "count": 1,
+   "from": "2025.06.10",
+   "to": "2025.06.10",
+   "latest": {
+    "date": "2025.06.10",
+    "title": "連載（全9回、2025.06.10〜07.03）第1回：医師が実践、戦略的に休養をとるコツ　眠れないときは「あえて寝ない」",
+    "url": "https://business.nikkei.com/atcl/gen/19/00752/"
+   },
+   "img": "/img/media/0f4649e2f50e.webp",
+   "items": [
+    {
+     "date": "2025.06.10",
+     "title": "連載（全9回、2025.06.10〜07.03）第1回：医師が実践、戦略的に休養をとるコツ　眠れないときは「あえて寝ない」",
+     "url": "https://business.nikkei.com/atcl/gen/19/00752/"
+    }
+   ]
+  }
+ ],
+ "magazine": [
+  {
+   "date": "2024.05",
+   "title": "JMP日本医療企画（連載） 『クリニックばんぶう』2024年5月号",
+   "img": "/img/site/1717669997.jpg"
+  },
+  {
+   "date": "2022.12",
+   "title": "週刊ダイヤモンド 2023総予測",
+   "img": "/img/site/61MyXVkMoXL._SY445_SX342_.jpg"
+  },
+  {
+   "date": "2022.10",
+   "title": "Journal of Internet of Medical Things 2022年10月号（Vol.5 No.1）",
+   "img": "/img/site/1718697125.jpg"
+  },
+  {
+   "date": "2022.04",
+   "title": "週刊東洋経済",
+   "img": "/img/site/81yCFNOFChL._SY342_.jpg"
+  },
+  {
+   "date": "2021.10",
+   "title": "日経新聞社 医学部受験を考えたらまず読む本",
+   "img": "/img/site/1718684014.jpg"
+  },
+  {
+   "date": "2021.07",
+   "title": "日経新聞社 DXスタートアップ革命",
+   "img": "/img/site/1718092191.jpg"
+  },
+  {
+   "date": "2019.01",
+   "title": "Forbes JAPAN",
+   "img": "/img/site/1718683888.jpg"
+  },
+  {
+   "date": "2018.11",
+   "title": "Forbes JAPAN",
+   "img": "/img/site/1718683655.jpg"
+  }
+ ]
+}
