@@ -106,8 +106,8 @@ export function Footer() {
 }
 
 /**
- * 表（オフィシャル）と裏（趣味：PLAY）を切り替えるスイッチ。
- * いまいる側が左右どちらに点いているかで、表か裏かがわかる。押すと反対側へ。
+ * 「しごと」（オフィシャル）と「あそび」（あそびば）を切り替えるスイッチ。
+ * いまいる側が点いている。押すと反対側へ。
  */
 export function ModeSwitch({ side }: { side: 'official' | 'play' }) {
   const toPlay = side === 'official';
@@ -115,11 +115,11 @@ export function ModeSwitch({ side }: { side: 'official' | 'play' }) {
     <Link
       href={toPlay ? '/play/' : '/'}
       className={`mode-switch is-${side}`}
-      aria-label={toPlay ? '裏の顔（趣味のページ PLAY）に切り替える' : '表の顔（オフィシャル）に戻る'}
-      title={toPlay ? '裏面へ：PLAY' : '表面へ：OFFICIAL'}
+      aria-label={toPlay ? '「あそび」のページ（あそびば）に切り替える' : '「しごと」のページ（オフィシャル）に戻る'}
+      title={toPlay ? 'あそびばへ' : 'しごとへ'}
     >
-      <span className="ms-o">表</span>
-      <span className="ms-p">裏</span>
+      <span className="ms-o">しごと</span>
+      <span className="ms-p">あそび</span>
       <i aria-hidden />
     </Link>
   );

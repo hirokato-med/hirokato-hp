@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T02:24:02.507Z",
+ "updatedAt": "2026-11-28T02:39:32.469Z",
  "dx": [
   {
    "slug": "1127vol186chatgptwebmd-igniteopenai",
@@ -36,6 +36,13 @@
  ],
  "note": [
   {
+   "key": "nde3f76888b38",
+   "title": "電子処方箋とは──薬局は9割、医療機関は約2割の導入と重複投薬等チェック",
+   "url": "https://note.com/hiroakikato/n/nde3f76888b38",
+   "date": "2026-11-28",
+   "image": "https://assets.st-note.com/production/uploads/images/341330989/rectangle_large_type_2_76ab4a4686d9e1188b31d75abc7fbe3a.png?fit=bounds&quality=85&width=1280"
+  },
+  {
    "key": "n021b9dbe2d75",
    "title": "全国医療情報プラットフォームとは──電子カルテ情報共有サービスと「3文書6情報」",
    "url": "https://note.com/hiroakikato/n/n021b9dbe2d75",
@@ -55,13 +62,6 @@
    "url": "https://note.com/hiroakikato/n/n32b591e95560",
    "date": "2026-11-25",
    "image": "https://assets.st-note.com/production/uploads/images/340086224/rectangle_large_type_2_6d67ee738962c29584372a39e1da30c9.png?fit=bounds&quality=85&width=1280"
-  },
-  {
-   "key": "n7109f3951df2",
-   "title": "医薬品と医療機器で、保険の決まり方はどう違うのか──薬価収載と保険適用区分",
-   "url": "https://note.com/hiroakikato/n/n7109f3951df2",
-   "date": "2026-11-24",
-   "image": "https://assets.st-note.com/production/uploads/images/339105952/rectangle_large_type_2_b58249bf56abc454b739871a3353dc98.png?fit=bounds&quality=85&width=1280"
   }
  ]
 }

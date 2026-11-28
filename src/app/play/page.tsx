@@ -1,17 +1,19 @@
 import type { Metadata } from 'next';
 import { Mark, ModeSwitch } from '@/components/Chrome';
 
-export const metadata: Metadata = { title: 'PLAY（裏面）' };
+export const metadata: Metadata = { title: 'あそびば' };
 
-/** 裏面（趣味）の4つの棚。中身はまだ無いので、置き場所と雰囲気だけ（言葉は下書き） */
+/** あそびばの4つのステージ。中身はまだ無いので、置き場所と雰囲気だけ（言葉は下書き） */
 const SHELVES = [
   {
     id: 'music',
     en: 'MUSIC',
     jp: '音楽',
     c: '#35b4f4',
+    sb: '#e4f5ff',
+    prog: 2,
     text: 'つくった曲を、ここで聴けるように。',
-    status: '準備中',
+    status: 'つくり中',
     art: 'eq',
   },
   {
@@ -19,8 +21,10 @@ const SHELVES = [
     en: 'GAMES',
     jp: 'ゲーム',
     c: '#5ccc78',
+    sb: '#e7f8ec',
+    prog: 2,
     text: 'つくったゲームを、ここで遊べるように。',
-    status: '準備中',
+    status: 'つくり中',
     art: 'pixel',
   },
   {
@@ -28,8 +32,10 @@ const SHELVES = [
     en: 'HANDKERCHIEF',
     jp: 'ハンカチ',
     c: '#ffbe00',
+    sb: '#fff6dc',
+    prog: 1,
     text: 'これからつくるハンカチの、柄と制作の記録。',
-    status: 'これから',
+    status: 'じゅんび中',
     art: 'cloth',
   },
   {
@@ -37,8 +43,10 @@ const SHELVES = [
     en: 'APPAREL',
     jp: 'アパレル',
     c: '#ff1a1a',
+    sb: '#ffe9e6',
+    prog: 1,
     text: 'これからつくる服。最初の一着ができるまで。',
-    status: 'これから',
+    status: 'じゅんび中',
     art: 'tee',
   },
 ] as const;
@@ -79,14 +87,14 @@ function Art({ kind, c }: { kind: string; c: string }) {
     return (
       <div className="art cloth" aria-hidden>
         <div className="kerchief">
-          <Mark size={70} />
+          <Mark size={64} />
         </div>
       </div>
     );
   return (
     <div className="art tee" aria-hidden>
       <svg viewBox="0 0 120 110" width="150">
-        <path d="M38 6 L18 14 L2 36 L20 46 L28 38 L28 104 L92 104 L92 38 L100 46 L118 36 L102 14 L82 6 Q60 22 38 6 Z" fill="none" stroke={c} strokeWidth="2.5" strokeLinejoin="round" />
+        <path d="M38 6 L18 14 L2 36 L20 46 L28 38 L28 104 L92 104 L92 38 L100 46 L118 36 L102 14 L82 6 Q60 22 38 6 Z" fill="#fff" stroke="#23324a" strokeWidth="3.5" strokeLinejoin="round" />
       </svg>
       <span className="tee-mark">
         <Mark size={34} />
@@ -95,67 +103,94 @@ function Art({ kind, c }: { kind: string; c: string }) {
   );
 }
 
+/** ドット絵の雲 */
+function Cloud({ x, y, s }: { x: string; y: number; s: number }) {
+  return (
+    <svg viewBox="0 0 16 8" width={16 * s} height={8 * s} style={{ left: x, top: y }} shapeRendering="crispEdges" aria-hidden>
+      <path d="M5 1h3v1h1V1h2v1h1v1h1v1h1v3H1V5h1V4h1V3h1V2h1z" fill="#fff" />
+    </svg>
+  );
+}
+
+const TITLE = [
+  ['あ', '#35b4f4'],
+  ['そ', '#00c2b6'],
+  ['び', '#5ccc78'],
+  ['ば', '#ffbe00'],
+];
+
 export default function PlayPage() {
   return (
     <div className="play">
+      <div className="clouds" aria-hidden>
+        <Cloud x="6%" y={130} s={9} />
+        <Cloud x="78%" y={110} s={7} />
+        <Cloud x="84%" y={420} s={5} />
+        <Cloud x="16%" y={520} s={6} />
+      </div>
       <header className="p-header">
-        <div className="wrap p-bar">
-          <a href="#top" className="p-logo">
-            HIRO KATO<small>PLAY</small>
-          </a>
-          <nav className="p-nav" aria-label="裏面のメニュー">
-            {SHELVES.map((s) => (
-              <a key={s.id} href={`#${s.id}`}>
-                {s.en}
-              </a>
-            ))}
-          </nav>
-          <ModeSwitch side="play" />
+        <div className="wrap">
+          <div className="p-bar">
+            <a href="#top" className="p-logo">
+              <Mark size={30} />
+              ひろあきのあそびば<small>HIRO&apos;S PLAYGROUND</small>
+            </a>
+            <nav className="p-nav" aria-label="あそびばのメニュー">
+              {SHELVES.map((s) => (
+                <a key={s.id} href={`#${s.id}`}>
+                  {s.jp}
+                </a>
+              ))}
+            </nav>
+            <ModeSwitch side="play" />
+          </div>
         </div>
       </header>
 
       <main id="top">
         <section className="p-hero wrap">
-          <p className="p-kicker">
-            <span>B-SIDE</span>　加藤浩晃のもうひとつの顔
-          </p>
-          <h1>
-            表では、医療の未来を。
-            <br />
-            <em>裏では、好きなものを。</em>
-          </h1>
-          <p className="p-lead">音をつくる。ゲームをつくる。これから、ハンカチや服もつくる。仕事とは別の「つくる」を置いておく場所です。</p>
-          <div className="p-six" aria-hidden>
-            {SIX.map((c) => (
-              <i key={c} style={{ background: c, color: c }} />
+          <p className="p-kicker">HIRO&apos;S PLAYGROUND</p>
+          <h1 className="tiles" aria-label="あそびば">
+            {TITLE.map(([ch, c], i) => (
+              <span key={ch} style={{ '--tc': c, '--d': `${i * 0.15}s` } as React.CSSProperties} aria-hidden>
+                {ch}
+              </span>
             ))}
-          </div>
+          </h1>
+          <p className="p-lead">音楽をつくる。ゲームをつくる。これから、ハンカチや服もつくる。医師・医療戦略家の加藤浩晃が、しごとの合間に「つくって遊ぶ」場所です。</p>
+          <p className="bubble">どれから あそぶ？</p>
         </section>
 
         <section className="wrap shelves">
           {SHELVES.map((s, i) => (
-            <article key={s.id} id={s.id} className="shelf" style={{ '--sc': s.c } as React.CSSProperties}>
+            <article key={s.id} id={s.id} className="shelf" style={{ '--sc': s.c, '--sb': s.sb } as React.CSSProperties}>
+              <div className="sh-top">
+                <span>STAGE {i + 1}</span>
+                <span>{s.status}</span>
+              </div>
               <Art kind={s.art} c={s.c} />
               <div className="sh-body">
-                <span className="sh-no">0{i + 1}</span>
                 <h2>
-                  {s.en}
-                  <small>{s.jp}</small>
+                  {s.jp}
+                  <small>{s.en}</small>
                 </h2>
                 <p>{s.text}</p>
-                <span className="sh-status">{s.status}</span>
+                <div className="meter">
+                  <span>できぐあい</span>
+                  <b>
+                    {[0, 1, 2, 3, 4].map((k) => (
+                      <i key={k} className={k < s.prog ? 'on' : ''} />
+                    ))}
+                  </b>
+                </div>
               </div>
             </article>
           ))}
         </section>
-
-        <section className="wrap p-back">
-          <p>表の顔（医師・医療戦略家）のページへ戻るときは、右上のスイッチを「表」に。</p>
-        </section>
       </main>
 
-      <footer className="wrap p-foot">
-        <span>© 2026 HIRO KATO — PLAY（試作版）</span>
+      <footer className="ground">
+        <p className="p-foot">© 2026 HIRO KATO ─ あそびば（試作版）</p>
       </footer>
     </div>
   );
