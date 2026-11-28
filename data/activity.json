@@ -28,6 +28,15 @@
    "plan": false
   },
   {
+   "date": "2026.11.20",
+   "title": "東京科学大学 医学科1年生「医学導入」で講義しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2026.11.15",
    "title": "一橋大学 社会連携プログラム 第9回医療経済短期集中コース 特別講義2「医療AI・DXの社会実装とスタートアップ― 医療経済・制度・現場をつなぐ実践知 ―」を実施しました。",
    "url": null,
@@ -280,11 +289,29 @@
    "plan": false
   },
   {
+   "date": "2025.10.02",
+   "title": "LINK-J 共催ウェビナーにパネリストとして登壇しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2025.08.23",
    "title": "日本健康経営専門医機構の「健康経営フォーラム2025」で、顧問として「健康経営専門医の名称の使い方・気をつけること」というテーマで講演しました。",
    "url": "https://www.link-j.org/bulletinboard/article-48360.html",
    "img": "/img/media/1a7de254d371.webp",
    "media": "日本健康経営専門医機構",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.07.30",
+   "title": "医療機器センター 40周年記念式典に登壇しました。",
+   "url": null,
+   "img": null,
+   "media": null,
    "kind": "LECTURE",
    "plan": false
   },
@@ -406,6 +433,15 @@
    "plan": false
   },
   {
+   "date": "2025.05.08",
+   "title": "Beyond Next Ventures のカンファレンス（TECHNIUM）に登壇しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2025.04.28",
    "title": "THN（Tokyo HealthCare Network）＃28 「医療と算盤」 渋沢栄一の思想に学び、2040年の医療を構想するに登壇しました。",
    "url": "https://peatix.com/event/4359893",
@@ -445,6 +481,15 @@
    "date": "2025.03.13",
    "title": "岡山大学ヘルスケアスタートアップシンポジウム ～ヘルスケア分野のスタートアップ創出に向けて 「ヘルスケア事業化に向けたポイント」 に登壇しました。",
    "url": "https://venture.okayama-u.ac.jp/topics/1878/",
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.03.04",
+   "title": "東京科学大学 医療政策セミナーで講演しました。",
+   "url": null,
    "img": null,
    "media": null,
    "kind": "LECTURE",
@@ -505,6 +550,15 @@
    "plan": false
   },
   {
+   "date": "2024.12.01",
+   "title": "日本眼科AI学会で特別講演「2030年に向けた医療の展望～AIの進化と医師の新たな役割～」を行いました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2024.11.14",
    "title": "第78回日本臨床眼科学会 インストラクションコース「これからの『テクノロジー×眼科』の話をしよう Episode 8」に登壇しました（三宅正裕・猪俣武範・秋山雅人と）に登壇しました。",
    "url": "https://convention.jtbcom.co.jp/78ringan/information.html",
@@ -546,6 +600,15 @@
    "url": "https://www.yakuji.co.jp/entry112380.html",
    "img": "/img/media/095c552e1520.webp",
    "media": "アポプラスステーション",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.10.01",
+   "title": "早稲田大学ビジネススクールで講義しました。",
+   "url": null,
+   "img": null,
+   "media": null,
    "kind": "LECTURE",
    "plan": false
   },
@@ -613,6 +676,15 @@
    "plan": false
   },
   {
+   "date": "2024.04.27",
+   "title": "新潟県イノベーター育成臨床研修コースで講義しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2024.03.28",
    "title": "株式会社Medii メディア限定勉強会 診療報酬改定の歴史に見る「オンライン診療」〜医師の働き方改革の成功、2025年問題解消への糸口になるか？〜 に登壇しました。",
    "url": null,
@@ -635,6 +707,15 @@
    "title": "ビザスク Innovation Day 2024 ～未知なる領域への挑戦～ SESSION3 マーケティングの視点が生み出す ヘルステック事業開発の新戦略 ～規制やマネタイズの壁を乗り越え、社会実装を成功させるTips～ に登壇しました。",
    "url": "https://www.youtube.com/watch?v=3MZ3RHGXLl8",
    "img": "/img/media/yt-3MZ3RHGXLl8.webp",
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.02.22",
+   "title": "日本医療政策機構 医療DXフォーラムのパネルに登壇しました。",
+   "url": null,
+   "img": null,
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -721,6 +802,33 @@
    "plan": false
   },
   {
+   "date": "2023.11.11",
+   "title": "新潟県イノベーター育成臨床研修コースで講義しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2023.11.10",
+   "title": "東京医科歯科大学 1年生講義「医学―過去・現在・未来」で講義しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2023.10.28",
+   "title": "新潟県イノベーター育成臨床研修コースで講義しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2023.10.25",
    "title": "Pharma Japan 2023 のパネル「ヘルステック×ファーマ：ヘルスケア産業のイノベーションの地図」に登壇しました。",
    "url": "https://events.reutersevents.com/pharma/pharma-japan/jp/agenda",
@@ -793,6 +901,24 @@
    "plan": false
   },
   {
+   "date": "2023.07.12",
+   "title": "横浜市立大学で「臨床研究におけるビッグデータの活用2」について講義しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2023.07.12",
+   "title": "順天堂大学で講義しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2023.07.10",
    "title": "浜松医大 アントレプレナーシップ授業 3限：「問題分析の方法－医師起業家がしていること―」に登壇しました。",
    "url": "https://hama-med-nx-cec.com/news/%E3%82%A2%E3%83%B3%E3%83%88%E3%83%AC%E3%83%97%E3%83%AC%E3%83%8A%E3%83%BC%E3%82%B7%E3%83%83%E3%83%97%E6%8E%88%E6%A5%AD%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
@@ -838,6 +964,15 @@
    "plan": false
   },
   {
+   "date": "2023.04.22",
+   "title": "新潟県イノベーター育成臨床研修コースで講義しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2023.04.20",
    "title": "Medtec Japan 医療DX「医療DXによる日本の医療のあり方の変革 に登壇しました。",
    "url": "http://www.medtecjapan.com/ja/seminar_program2023#.",
@@ -870,6 +1005,15 @@
    "url": "https://visasq.co.jp/seminar/healthcare20230316",
    "img": "/img/site/FrUmOryaQAIWrsi.jpg",
    "media": "株式会社ビザスク",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2023.03.13",
+   "title": "SHIP で講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
    "kind": "LECTURE",
    "plan": false
   },
@@ -1063,6 +1207,15 @@
    "plan": false
   },
   {
+   "date": "2022.10.15",
+   "title": "自費研フェスで「医療DX」について講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2022.10.13",
    "title": "第76回 臨床眼科学会 これからの「医療DX」の話をしように登壇しました。",
    "url": "https://convention.jtbcom.co.jp/76ringan/instruction_list/index.html",
@@ -1093,6 +1246,15 @@
    "date": "2022.10.01",
    "title": "LINK-Jアカデミア発メドテックピッチコンテスト 1次ピッチ審査 に登壇しました。",
    "url": "https://www.link-j.org/event/post-4954.html",
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2022.09.17",
+   "title": "日本緑内障学会で講演しました。",
+   "url": null,
    "img": null,
    "media": null,
    "kind": "LECTURE",
@@ -1318,6 +1480,15 @@
    "date": "2022.03.02",
    "title": "LINK-J イベント デジタルスタートアップシリーズ 「デジタルヘルススタートアップwebinars Vol.4 JHeC特集」 に登壇しました。",
    "url": "https://www.link-j.org/event/post-4287.html",
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2022.02.18",
+   "title": "東京医科歯科大学で「臨床医以外の生き方」について講義しました。",
+   "url": null,
    "img": null,
    "media": null,
    "kind": "LECTURE",
@@ -1684,6 +1855,15 @@
    "plan": false
   },
   {
+   "date": "2021.01.15",
+   "title": "文京区・大田区・川崎市 医工連携オンラインセミナーで講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2020.12.09",
    "title": "Healthtech/SUM 2020「COVID-19時代『オンライン診療』のリアル」に登壇しました。",
    "url": null,
@@ -1774,6 +1954,15 @@
    "plan": false
   },
   {
+   "date": "2020.11.06",
+   "title": "第1回眼科経営診療研究会（大阪）で講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2020.11.04",
    "title": "TECH FOR LIFE で「デジタルヘルスの現状と今後の展開」について講演しました。",
    "url": null,
@@ -1819,8 +2008,26 @@
    "plan": false
   },
   {
+   "date": "2020.09.17",
+   "title": "京都大学で講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2020.09.12",
    "title": "公立小松大学 市民公開フォーラムで「医療4.0に向けて ～次世代の医療に向けた取り組み～」について講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2020.08.08",
+   "title": "第111回富山大学臨床カンファレンスで講演しました。",
    "url": null,
    "img": null,
    "media": null,
@@ -1999,6 +2206,15 @@
    "plan": false
   },
   {
+   "date": "2019.10.15",
+   "title": "MERO 公開講座で講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2019.10.10",
    "title": "ジャパン・ヘルスケアベンチャー・サミット（JHVS）でプレゼンテーションしました。",
    "url": null,
@@ -2035,6 +2251,15 @@
    "plan": false
   },
   {
+   "date": "2019.10.05",
+   "title": "第23回日本遠隔医療学会学術大会（盛岡）のランチョンセミナーで座長を務めました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2019.10.03",
    "title": "経済産業省 J-Startupサロン（J-Startupカフェ）で登壇しました。",
    "url": null,
@@ -2062,6 +2287,15 @@
    "plan": false
   },
   {
+   "date": "2019.08.31",
+   "title": "Refractive Surgery Update Seminar 関西（京都）で「自由診療の臨床研究」について講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2019.08.05",
    "title": "LINK-J イベントで登壇しました。",
    "url": null,
@@ -2073,6 +2307,15 @@
   {
    "date": "2019.07.30",
    "title": "厚生労働省 MEDISO（医療系ベンチャー・トータルサポート事業）セミナーで「医療系ベンチャーのリアル」について講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2019.07.26",
+   "title": "第51回日本医学教育学会大会で口演しました。",
    "url": null,
    "img": null,
    "media": null,
@@ -2107,8 +2350,26 @@
    "plan": false
   },
   {
+   "date": "2019.07.20",
+   "title": "日本ITヘルスケア学会（大阪）で講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2019.07.05",
    "title": "経済産業省 Healthcare Innovation Hub（InnoHub）開設記念フォーラムでパネリストとして登壇しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2019.06.18",
+   "title": "千葉大学のセミナーで講演しました。",
    "url": null,
    "img": null,
    "media": null,
@@ -2170,6 +2431,24 @@
    "plan": false
   },
   {
+   "date": "2019.02.01",
+   "title": "日本眼科手術学会のインストラクションコースで講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2019.01.26",
+   "title": "琉球大学で講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2018.11.20",
    "title": "第16回千葉大学医工学シンポジウムで「『医療4.0』時代を見据えた医療機器開発」について基調講演を行いました。",
    "url": null,
@@ -2181,6 +2460,15 @@
   {
    "date": "2018.11.06",
    "title": "埼玉県「平成30年度 医療機器等試作品コンテスト」で基調講演を行いました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2018.10.13",
+   "title": "第72回日本臨床眼科学会のインストラクションコースで講演しました。",
    "url": null,
    "img": null,
    "media": null,
@@ -2208,6 +2496,33 @@
   {
    "date": "2018.10",
    "title": "日経 xTECH EXPO 2018「デジタルヘルスDAYS」シアターで講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2018.09.28",
+   "title": "東京医科歯科大学で「医療4.0」について講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2018.09.09",
+   "title": "Healthcare Venture Knot（キャピタルメディカ・ベンチャーズ×SHIP）で基調講演を行いました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2018.09.08",
+   "title": "第10回鴨川眼科研究会（京都）でトピック講演「どうなる??これからの眼科医療」を行いました。",
    "url": null,
    "img": null,
    "media": null,
