@@ -122,15 +122,6 @@
     "url": "https://www.amazon.co.jp/dp/4840475229"
    },
    {
-    "title": "ウィナー2 大学入試 実力養成 数学I・A・II・B（新装版）",
-    "role": "著",
-    "publisher": "文英堂",
-    "year": "2019",
-    "isbn": "9784578274544",
-    "amazon": "https://www.amazon.co.jp/dp/4578274543",
-    "img": null
-   },
-   {
     "title": "Dr.加藤のこれだけ眼科（DVD）",
     "role": "著（出演）",
     "publisher": "ケアネット",
@@ -192,6 +183,15 @@
     "year": "2004",
     "img": "/img/books2/math-center-2b.webp",
     "url": "https://www.amazon.co.jp/s?k=%E5%8A%A0%E8%97%A4%E6%B5%A9%E6%99%83%E3%81%AE%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%AF%E3%81%93%E3%82%8C%E3%81%A0%E3%81%91%EF%BC%81%E6%95%B0%E5%AD%A6II%E3%83%BBB"
+   },
+   {
+    "title": "ウィナー2 大学入試 実力養成 数学I・A・II・B（新装版）",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": "2019",
+    "isbn": "9784578274544",
+    "amazon": "https://www.amazon.co.jp/dp/4578274543",
+    "img": null
    },
    {
     "title": "ウィナー2 数学I・A・II・B 大学入試180（三訂版）",
