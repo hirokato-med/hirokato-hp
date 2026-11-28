@@ -152,8 +152,10 @@ function BookShelf({ items }: { items: Book[] }) {
 
 type Series = { media: string; count?: number; countLabel?: string; from: string; to: string; latest: { date: string; title: string; url: string | null }; img?: string | null };
 type Press = { no: number; authors: string; title: string; source: string; vol: string; year: string; url: string };
+type Ichu = { no: number; title: string; authors: string; source: string; date: string; kind: string };
+const ichushi: Ichu[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'ichushi.json'), 'utf8'));
 const press: Press[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'press.json'), 'utf8'));
-const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[]; articles: { date: string; title: string; media: string; img?: string | null }[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
+const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[]; articles: { date: string; title: string; media: string; img?: string | null }[]; episodes: { series: string; items: { date: string; title: string; url: string }[] }[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
 
 export default function Home() {
   const s = site();
@@ -381,6 +383,26 @@ export default function Home() {
                 return <li key={r.media}>{r.latest.url ? <a href={r.latest.url}>{inner}</a> : <div>{inner}</div>}</li>;
               })}
             </ul>
+            <details className="more">
+              <summary>連載の各回を見る（{act.episodes.reduce((n, e) => n + e.items.length, 0)} 本）</summary>
+              {act.episodes.map((e) => (
+                <div key={e.series} className="bk-list">
+                  <h4>
+                    {e.series}（{e.items.length}）
+                  </h4>
+                  <ol className="press-list">
+                    {e.items.map((x) => (
+                      <li key={x.url}>
+                        <time>{x.date}</time>
+                        <span>
+                          <a href={x.url}>{x.title}</a>
+                        </span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              ))}
+            </details>
             <h3 className="sub-h">テレビ・動画・ラジオ</h3>
             <More items={act.video} n={8} sm />
             <h3 className="sub-h">Web・新聞</h3>
@@ -405,6 +427,38 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+            <h3 className="sub-h">
+              医学論文・学会発表<small>医中誌 {ichushi.length} 件</small>
+            </h3>
+            <details className="more">
+              <summary>
+                論文・解説（{ichushi.filter((x) => x.kind !== '会議録').length}）と学会発表（{ichushi.filter((x) => x.kind === '会議録').length}）を見る
+              </summary>
+              {[
+                ['論文・解説', ichushi.filter((x) => x.kind !== '会議録')],
+                ['学会発表', ichushi.filter((x) => x.kind === '会議録')],
+              ].map(([label, list]) => (
+                <div key={label as string} className="bk-list">
+                  <h4>
+                    {label as string}（{(list as Ichu[]).length}）
+                  </h4>
+                  <ol className="press-list">
+                    {(list as Ichu[]).map((x) => (
+                      <li key={x.no}>
+                        <time>{x.date}</time>
+                        <span>
+                          {x.title.replace(/\((解説|会議録|Q&A|座談会|図説)\)$/, '')}
+                          <small>
+                            {x.source}
+                            {x.authors && x.authors !== '加藤浩晃' ? `（${x.authors}）` : ''}
+                          </small>
+                        </span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              ))}
+            </details>
             <details className="more">
               <summary>学術誌・雑誌・Web への執筆と掲載（{press.length} 件・2010〜2024年）を見る</summary>
               <ol className="press-list">

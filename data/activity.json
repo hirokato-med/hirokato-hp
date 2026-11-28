@@ -1674,6 +1674,22 @@
    "kind": "WEB"
   },
   {
+   "date": "2026.07.03",
+   "title": "生成AIが医師を超える時代？ 「DX推進」×「予防中心」で日本が目指す新たな“医療のカタチ”",
+   "url": "https://medicaldoc.jp/m/column-m/th-t0380/",
+   "img": null,
+   "media": "メディカルドック",
+   "kind": "WEB"
+  },
+  {
+   "date": "2026.06.04",
+   "title": "AIが人を超える時代に医療職は何をすべき？“予防医療の新定義”が変える「医療の新常識」",
+   "url": "https://medicaldoc.jp/m/column-m/th-t0390/",
+   "img": null,
+   "media": "メディカルドック",
+   "kind": "WEB"
+  },
+  {
    "date": "2025.11.29",
    "title": "加齢に負けるな！ぎっくり腰・四十肩・頸椎症の原因と、おすすめのケア方法（『休養ベスト100』抜粋）",
    "url": "https://diamond.jp/articles/-/376455",
@@ -1695,6 +1711,14 @@
    "url": "https://diamond.jp/articles/-/376453",
    "img": "/img/media/7ae889e6c405.webp",
    "media": "ダイヤモンド・オンライン",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.09.10",
+   "title": "夜中スマホ・寝酒はNG！ 本当に疲れが取れる“エビデンスのある休み方”を医師が解説",
+   "url": "https://medicaldoc.jp/m/column-m/202508t0293/",
+   "img": null,
+   "media": "メディカルドック",
    "kind": "WEB"
   },
   {
@@ -1810,11 +1834,123 @@
    "kind": "WEB"
   },
   {
+   "date": "2021.04.08",
+   "title": "【保存版】オンライン診療事業者が語る“オンライン診療” ～オンライン診療とは(事前解説)",
+   "url": "https://medionlife.jp/article29/",
+   "img": null,
+   "media": "MedionLife",
+   "kind": "WEB"
+  },
+  {
+   "date": "2021.03.31",
+   "title": "【DX塾：医療】2030年の医療を予測する3つのキーワード「多角化」「個別化」「主体化」",
+   "url": "https://www.softbank.jp/biz/future_stride/entry/technology/dx/20210331/",
+   "img": "/img/media/w-0e1d0e3c0b.webp",
+   "media": "ソフトバンク ビジネスブログ（FUTURE STRIDE）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2020.12.01",
+   "title": "デジタルによる変化の転換点 ヘルスケアビジネスの未来予測",
+   "url": "https://www.projectdesign.jp/202101/sdgs-future-conference-2020/008813.php",
+   "img": "/img/media/w-3e26531d37.webp",
+   "media": "事業構想オンライン（月刊事業構想）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2020.10.05",
+   "title": "医療の未来はどうなる？ 「デジタルヘルス」が秘める可能性",
+   "url": "https://medicaldoc.jp/m/column-m/202009p1240/",
+   "img": null,
+   "media": "メディカルドック",
+   "kind": "WEB"
+  },
+  {
+   "date": "2020.10.02",
+   "title": "医療現場に広まりつつある「オンライン診療」 その実態と未来とは？",
+   "url": "https://medicaldoc.jp/m/column-m/202009p1244/",
+   "img": null,
+   "media": "メディカルドック",
+   "kind": "WEB"
+  },
+  {
+   "date": "2020.07.02",
+   "title": "歯科のオンライン診療にできることとは？ 歯科医療の未来についてオンライン診療の有識者たちが解説",
+   "url": "https://medicaldoc.jp/column/202005t0032/",
+   "img": null,
+   "media": "メディカルドック",
+   "kind": "WEB"
+  },
+  {
+   "date": "2020.06.01",
+   "title": "インフル遠隔診療への期待（神田昌典「未来にモテるマーケティング」でコメント）",
+   "url": "https://www.kandamasanori.com/media/13019/",
+   "img": null,
+   "media": "日経MJ",
+   "kind": "新聞"
+  },
+  {
+   "date": "2020.05.31",
+   "title": "求められる医療のDX 「通院しない」未来は来るか",
+   "url": "https://www.projectdesign.jp/202007/for-guess-after-covid19/007993.php",
+   "img": "/img/media/w-3edc30fa28.webp",
+   "media": "事業構想オンライン（月刊事業構想）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2020.03.05",
+   "title": "「進化する医療ICT」をメインテーマに開催（日本医師会 医療情報システム協議会の報道）",
+   "url": "https://www.med.or.jp/nichiionline/article/009154.html",
+   "img": "/img/media/w-57232c56b5.webp",
+   "media": "日医ニュース（日医on-line）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2019.10.29",
+   "title": "2021年にもAIが医師の診断能力を超える、4人の医師が議論",
+   "url": "https://xtech.nikkei.com/atcl/nxt/event/18/00083/00012/",
+   "img": "/img/media/w-d1cf606740.webp",
+   "media": "日経クロステック（日経デジタルヘルス）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2019.09.10",
+   "title": "これが「ヘルスケア起業のリアル」、本音トークで明かす",
+   "url": "https://project.nikkeibp.co.jp/behealth/atcl/feature/00004/090900069/",
+   "img": "/img/media/w-786ed4e1c9.webp",
+   "media": "Beyond Health（日経BP）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2019.09.04",
+   "title": "90兆円市場に成長するヘルステック・ビジネスの「勝ち筋」",
+   "url": "https://newspicks.com/news/4190135/body/",
+   "img": "/img/media/w-c77f3a7d81.webp",
+   "media": "NewsPicks（NewsPicks MOOC 紹介記事）",
+   "kind": "WEB"
+  },
+  {
    "date": "2019.06.18",
    "title": "オンライン診療の課題解決、「5G」の活用が糸口に（シンポジウムで座長）",
    "url": "https://project.nikkeibp.co.jp/behealth/atcl/feature/00008/061700008/",
    "img": "/img/media/bh-20190618.webp",
    "media": "日経BP Beyond Health",
+   "kind": "WEB"
+  },
+  {
+   "date": "2019.05.08",
+   "title": "「医工学診療」の専門家が登場する",
+   "url": "https://project.nikkeibp.co.jp/behealth/atcl/opinion/00001/051300004/",
+   "img": "/img/media/w-72c8761f86.webp",
+   "media": "Beyond Health（日経BP）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2019.04.12",
+   "title": "「あの頃は、7人くらいしかいなかった」ー多動力を発揮する加藤浩晃氏が見据えるのは",
+   "url": "https://medit.tech/dr-kato-salon",
+   "img": "/img/media/w-a051f99821.webp",
+   "media": "Med IT Tech",
    "kind": "WEB"
   },
   {
@@ -1834,6 +1970,46 @@
    "kind": "WEB"
   },
   {
+   "date": "2018.11.16",
+   "title": "オンライン診療報酬、要件の細目を「議論した内容が読み取りにくい」",
+   "url": "https://xtech.nikkei.com/dm/atcl/feature/15/327442/111600277/",
+   "img": "/img/media/w-177f8bedaa.webp",
+   "media": "日経クロステック（日経デジタルヘルス）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2018.11.14",
+   "title": "オンライン診療料の要件「現場の実態に合っていない」 実践医が問題提起",
+   "url": "https://mf.jiho.jp/article/192165",
+   "img": "/img/media/w-6069bc1496.webp",
+   "media": "MEDIFAX web（じほう）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2018.11.07",
+   "title": "病気の見落としや技術格差をなくしたい 医師と起業家が語る、医療×AIのフロンティア",
+   "url": "https://logmi.jp/brandtopics/319535",
+   "img": "/img/media/w-baaf910c62.webp",
+   "media": "ログミーBiz（ブランドトピックス）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2018.11.06",
+   "title": "医療はAIの導入でどう変わるのか？ ヘルステックが解決する医療課題と、患者の抱く心理的障壁",
+   "url": "https://logmi.jp/business/articles/319401",
+   "img": "/img/media/w-97682f172f.webp",
+   "media": "ログミーBiz",
+   "kind": "WEB"
+  },
+  {
+   "date": "2018.10.31",
+   "title": "医師起業家が激論！「医療4.0」時代にどう臨むか",
+   "url": "https://xtech.nikkei.com/dm/atcl/event/15/101000173/103000039/",
+   "img": "/img/media/w-ed2652b689.webp",
+   "media": "日経クロステック（日経デジタルヘルス）",
+   "kind": "WEB"
+  },
+  {
    "date": "2018.10.27",
    "title": "m3.com「医療維新」のインタビューに登場しました。",
    "url": "https://www.m3.com/news/iryoishin/637867",
@@ -1842,11 +2018,59 @@
    "kind": "WEB"
   },
   {
+   "date": "2018.08.31",
+   "title": "2050年 栄える診療科､衰退する診療科はここだ！ 医師本音座談会",
+   "url": "https://toyokeizai.net/articles/-/566465",
+   "img": "/img/media/w-26a6137201.webp",
+   "media": "東洋経済オンライン",
+   "kind": "WEB"
+  },
+  {
+   "date": "2018.03.12",
+   "title": "自動車に匹敵する産業が生まれる！？ 「ヘルスケアビジネス」が成長を続ける理由",
+   "url": "https://canary.lounge.dmm.com/19884/",
+   "img": "/img/media/w-37c5db1152.webp",
+   "media": "CANARY（DMMオンラインサロン）",
+   "kind": "WEB"
+  },
+  {
+   "date": "2017.11.26",
+   "title": "スマホ診察、ルールに遅れ　ベンチャーは手探り",
+   "url": "https://www.nikkei.com/article/DGXMZO23804510S7A121C1TCJ000/",
+   "img": "/img/media/w-3dc70b712f.webp",
+   "media": "日本経済新聞",
+   "kind": "新聞"
+  },
+  {
+   "date": "2017.07.21",
+   "title": "テクノロジーが実現する「医療イノベーション」～豊田剛一郎×馬場稔正×原聖吾×加藤浩晃",
+   "url": "https://globis.jp/article/5576/",
+   "img": null,
+   "media": "GLOBIS学び放題×知見録",
+   "kind": "WEB"
+  },
+  {
+   "date": "2016.12.07",
+   "title": "【特別寄稿：Health2.0レポート】在宅医療の旗手が見た、遠隔医療の視座",
+   "url": "https://medit.tech/special-contribution-perspective-of-telemedicine-seen-by-bearer-of-home-medical-care/",
+   "img": "/img/media/w-0e4fcee14a.webp",
+   "media": "Med IT Tech",
+   "kind": "WEB"
+  },
+  {
    "date": "2016.04.16",
    "title": "Medical Note「眼科における医学教育」のインタビューに登場しました。",
    "url": "https://medicalnote.jp/contents/160402-001-DS",
    "img": "/img/media/3a753463b5b5.webp",
    "media": null,
+   "kind": "WEB"
+  },
+  {
+   "date": "2016.04.12",
+   "title": "眼科疾患を診ざるを得ない非眼科医の先生へ",
+   "url": "https://medical.nikkeibp.co.jp/leaf/mem/pub/opinion/orgnl/201604/546355.html",
+   "img": "/img/media/w-68fa88fd8e.webp",
+   "media": "日経メディカル",
    "kind": "WEB"
   }
  ],
@@ -2608,6 +2832,953 @@
    "media": "眼科グラフィック 2巻6号（2013）",
    "title": "バルベルト緑内障インプラント（前房挿入タイプ）の手順（森和彦と共著）／Advanced surgical skills 緑内障チューブシャント手術",
    "img": null
+  }
+ ],
+ "episodes": [
+  {
+   "series": "Medical Tribune「加藤浩晃のデジタルヘルス最前線」",
+   "items": [
+    {
+     "date": "2026.11.24",
+     "title": "「スマートリングに無呼吸の通知が出た」と患者が受診してきたら？",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=621597"
+    },
+    {
+     "date": "2026.10.19",
+     "title": "患者の「AIに聞いてきた」にどう対応すべき？",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=617774"
+    },
+    {
+     "date": "2026.09.19",
+     "title": "生成AIの「健康助言」は安全か",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=613637"
+    },
+    {
+     "date": "2025.04.10",
+     "title": "いまが変革期！デジタルヘルスは「3.0」へ（3月のデジタルヘルスニュース②）",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566996"
+    },
+    {
+     "date": "2025.04.09",
+     "title": "医療DXは「技術ありき」から「ニーズ主導」の時代に（3月のデジタルヘルスニュース①）",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566994"
+    },
+    {
+     "date": "2025.03.11",
+     "title": "電子処方箋と医療DXの現在地（2月のデジタルヘルスニュース）",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=566656"
+    },
+    {
+     "date": "2024.06.28",
+     "title": "生成AIの衝撃――2030年の「医療革命」とは",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=563448"
+    },
+    {
+     "date": "2024.04.17",
+     "title": "2024年度診療報酬改定が最終決定！",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=562116"
+    },
+    {
+     "date": "2024.03.01",
+     "title": "新設多数でデジタルヘルス領域に新展開！",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=561509"
+    },
+    {
+     "date": "2023.12.07",
+     "title": "医療現場が対応すべき医療DXとは？",
+     "url": "https://medical-tribune.co.jp/rensai/articles/?blogid=11&entryid=559953"
+    }
+   ]
+  },
+  {
+   "series": "yomiDr.「Dr.加藤浩晃のメンズヘルス外来」",
+   "items": [
+    {
+     "date": "2026.11.12",
+     "title": "冬に血圧が上がるのは仕方ない？危険？　寒さ・血管・男性ホルモンの関係",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20261030-GYTET00001/"
+    },
+    {
+     "date": "2026.10.05",
+     "title": "健康診断の結果から「男性ホルモンの状態」は読み取れるか？　腹囲・中性脂肪・血糖とテストステロンの関係とは？",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260928-GYTET00014/"
+    },
+    {
+     "date": "2026.09.17",
+     "title": "「涼しくなったのに起きるのがつらい」…秋口に気分が上がらないのはなぜか",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260831-GYTET00003/"
+    },
+    {
+     "date": "2026.08.27",
+     "title": "夏バテを招くその食べ方…食欲低下と亜鉛、テストステロンの関係とは？",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260820-GYTET00001/"
+    },
+    {
+     "date": "2026.07.27",
+     "title": "猛暑は男性ホルモンの敵か味方か？　暑熱、 熱帯夜、サウナ…テストステロン「夏の陣」を乗り切る",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260721-GYTET00008/"
+    },
+    {
+     "date": "2026.06.29",
+     "title": "梅雨時に体が重くなるのはなぜか　気圧・自律神経・男性ホルモンの「三角関係」とは？　乗り切るための生活改善策は",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260625-GYTET00001/"
+    },
+    {
+     "date": "2026.05.21",
+     "title": "五月病？新人じゃあるまいし…４０代がＧＷ明けに「失速する」理由とは",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260515-GYTET00003/"
+    },
+    {
+     "date": "2026.04.20",
+     "title": "似たような生活なのに、ボディーメイキングや体調に差がつくのはなぜか？　体質の違いを医学的に読み解く",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260407-GYTET00013/"
+    },
+    {
+     "date": "2026.03.20",
+     "title": "「徹夜しても平気だったのに、今は引きずる」「夜中に目覚めて眠れない」「朝から重い」…それは男性ホルモン環境の乱れかも",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260311-GYTET00002/"
+    },
+    {
+     "date": "2026.02.20",
+     "title": "スポーツをやめたあと、なぜ「体のキレ」と「頭の冴え」が同時に落ちるのか？　刺激をとりもどせ！",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260203-GYTET00004/"
+    },
+    {
+     "date": "2026.01.20",
+     "title": "「最近、急に太った」…それは意志の問題ではない　４０代以降の体内で起こる「変化」とは",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20260113-GYTET00017/"
+    },
+    {
+     "date": "2025.12.04",
+     "title": "あなたもひとごとではない「男性更年期」の真実とは？　男性ホルモンの減少が生活の質を左右する",
+     "url": "https://www.yomiuri.co.jp/yomidr/article/20251121-OYTET50003/"
+    }
+   ]
+  },
+  {
+   "series": "日本経済新聞「元気の処方箋」",
+   "items": [
+    {
+     "date": "2026.11.10",
+     "title": "疲れと関連するミトコンドリア、運動と食事で働き強化",
+     "url": "https://www.nikkei.com/article/DGXZQOUD156A50V11C26A0000000/"
+    },
+    {
+     "date": "2026.09.29",
+     "title": "自分で定める「活躍寿命」　逆算し行動や習慣選んで延ばす",
+     "url": "https://www.nikkei.com/article/DGXZQOUD077F00X00C26A9000000/"
+    },
+    {
+     "date": "2026.08.04",
+     "title": "冷房で固まる体、こまめなストレッチで柔軟性取り戻す",
+     "url": "https://www.nikkei.com/article/DGXZQOUD149H80U6A710C2000000/"
+    },
+    {
+     "date": "2026.06.16",
+     "title": "呼吸整えて心身リラックス　吐く息を長めに、手軽に習慣化",
+     "url": "https://www.nikkei.com/article/DGXZQOUD272YX0X20C26A5000000/"
+    },
+    {
+     "date": "2026.04.28",
+     "title": "午後イチの眠気招く血糖値の乱高下、昼食と食べ方で抑制",
+     "url": "https://www.nikkei.com/article/DGXZQOUD10A7H0Q6A410C2000000/"
+    },
+    {
+     "date": "2026.03.10",
+     "title": "腸内細菌を味方に　野菜や発酵食品取って多様な菌の効果を",
+     "url": "https://www.nikkei.com/article/DGXZQOUD208JO0Q6A220C2000000/"
+    },
+    {
+     "date": "2026.01.20",
+     "title": "なんだか頭が重い、集中できない…正体は鉄不足かも　解は食事にあり",
+     "url": "https://www.nikkei.com/article/DGXZQOUD073NT0X00C26A1000000/"
+    },
+    {
+     "date": "2025.11.25",
+     "title": "運動習慣、1日10分から　「速歩と筋トレ」で相乗効果",
+     "url": "https://www.nikkei.com/article/DGXZQOUD06CSX0W5A101C2000000/"
+    },
+    {
+     "date": "2025.10.07",
+     "title": "マグネシウム不足で不調　ストレスや加齢と誤解しやすく",
+     "url": "https://www.nikkei.com/article/DGXZQOUD16A9O0W5A910C2000000/"
+    },
+    {
+     "date": "2025.08.19",
+     "title": "休養は戦略的投資　軽い活動取り入れて生産性高める",
+     "url": "https://www.nikkei.com/article/DGXZQOUD226SE0S5A720C2000000/"
+    },
+    {
+     "date": "2025.06.30",
+     "title": "老化は治せる　進行の8割は生活習慣に起因、遺伝は2割",
+     "url": "https://www.nikkei.com/article/DGXZQOUD1126V0R10C25A6000000/"
+    },
+    {
+     "date": "2025.05.12",
+     "title": "何をいつ食べる？　体内時計と相談、気分や集中力高める",
+     "url": "https://www.nikkei.com/article/DGXZQOUD200U70Q5A420C2000000/"
+    },
+    {
+     "date": "2025.03.24",
+     "title": "パフォーマンス上げる「ファスティング」　実践しやすい方法は",
+     "url": "https://www.nikkei.com/article/DGXZQOUD057ST0V00C25A3000000/"
+    },
+    {
+     "date": "2025.02.03",
+     "title": "腸内環境と脳は影響し合う　パフォーマンス高めるには",
+     "url": "https://www.nikkei.com/article/DGXZQOUD173030X10C25A1000000/"
+    },
+    {
+     "date": "2024.12.09",
+     "title": "「健康資産」もコツコツためよう　高パフォーマンス実現",
+     "url": "https://www.nikkei.com/article/DGXZQOUD215370R21C24A1000000/"
+    },
+    {
+     "date": "2024.10.21",
+     "title": "筋トレで仕事のパフォーマンス向上　睡眠の質も改善",
+     "url": "https://www.nikkei.com/article/DGXZQOUD078LO0X01C24A0000000/"
+    },
+    {
+     "date": "2024.09.02",
+     "title": "テストステロンと男性更年期",
+     "url": "https://www.nikkei.com/article/DGXZQOUD142U40U4A810C2000000/"
+    },
+    {
+     "date": "2024.07.15",
+     "title": "よい仕事はよい睡眠から　理想の温度や湿度、習慣とは",
+     "url": "https://www.nikkei.com/article/DGXZQOUD28C350Y4A620C2000000/"
+    },
+    {
+     "date": "2024.05.27",
+     "title": "筋肉の分泌物質「マイオカイン」　健康のカギ",
+     "url": "https://www.nikkei.com/article/DGXZQOUD135F70T10C24A5000000/"
+    },
+    {
+     "date": "2024.04.08",
+     "title": "不足しやすい亜鉛　体内で200種類以上の酵素に関与",
+     "url": "https://www.nikkei.com/article/DGXZQOUD2613O0W4A320C2000000/"
+    },
+    {
+     "date": "2024.02.19",
+     "title": "無気力・疲労感　その体調不良、男性更年期障害では？",
+     "url": "https://www.nikkei.com/article/DGXZQOUD054GG0V00C24A2000000/"
+    },
+    {
+     "date": "2023.12.25",
+     "title": "次世代の医療、治療・予防より体の最大能力発揮へ",
+     "url": "https://www.nikkei.com/article/DGXZQOUD091KD0Z01C23A2000000/"
+    },
+    {
+     "date": "2023.11.06",
+     "title": "フェムテック、女性が使える時間の増加に期待",
+     "url": "https://www.nikkei.com/article/DGXZQOUD20B6I0Q3A021C2000000/"
+    },
+    {
+     "date": "2023.09.18",
+     "title": "ウォーキングや筋トレ、運動は低強度でも効果がある",
+     "url": "https://www.nikkei.com/article/DGXZQOUD050GT0V00C23A9000000/"
+    },
+    {
+     "date": "2023.07.31",
+     "title": "質の高い睡眠に不可欠　メラトニンの分泌増やすには",
+     "url": "https://www.nikkei.com/article/DGXZQOUD1964Y0Z10C23A7000000/"
+    },
+    {
+     "date": "2023.06.12",
+     "title": "イソフラボンは複数ある　女性ホルモン作用が強いのは",
+     "url": "https://www.nikkei.com/article/DGXZQOUD268640W3A520C2000000/"
+    },
+    {
+     "date": "2023.04.24",
+     "title": "免疫・生殖　骨代謝だけじゃないビタミンDの多様な機能",
+     "url": "https://www.nikkei.com/article/DGXZQOUD06BBY0W3A400C2000000/"
+    },
+    {
+     "date": "2023.02.27",
+     "title": "アンチエイジングの目的、美容よりも健康増進",
+     "url": "https://www.nikkei.com/article/DGXZQOUD094LP0Z00C23A2000000/"
+    },
+    {
+     "date": "2022.12.12",
+     "title": "活力の元はDHEAホルモン、年齢とともに減少",
+     "url": "https://www.nikkei.com/article/DGXZQOUD244M60U2A121C2000000/"
+    },
+    {
+     "date": "2022.09.12",
+     "title": "アスタキサンチン・アントシアニン　目を守る栄養素は",
+     "url": "https://www.nikkei.com/article/DGXZQOUD250SG0V20C22A8000000/"
+    },
+    {
+     "date": "2022.07.04",
+     "title": "糖尿病による視力低下　進行度によって異なる治療法",
+     "url": "https://www.nikkei.com/article/DGXZQOUD210GA0R20C22A6000000/"
+    },
+    {
+     "date": "2022.04.18",
+     "title": "突然の視力低下…網膜中心動脈閉塞症の可能性も",
+     "url": "https://www.nikkei.com/article/DGXZQOUD061820W2A400C2000000/"
+    },
+    {
+     "date": "2022.02.21",
+     "title": "まぶたが腫れた…「ものもらい」と「はやり目」の違い",
+     "url": "https://www.nikkei.com/article/DGXZQOUD303KI0Q2A130C2000000/"
+    },
+    {
+     "date": "2021.12.20",
+     "title": "目が疲れる…ドライアイ、原因に3つの「コン」",
+     "url": "https://www.nikkei.com/article/DGXZQOUD061F10W1A201C2000000/"
+    },
+    {
+     "date": "2021.11.08",
+     "title": "片目隠して見え方チェック　視界がゆがむ加齢黄斑変性",
+     "url": "https://www.nikkei.com/article/DGXZQOUD2235Z0S1A021C2000000/"
+    },
+    {
+     "date": "2021.09.20",
+     "title": "近視で高まる目の病気のリスク　緑内障や網膜剝離",
+     "url": "https://www.nikkei.com/article/DGXZQOUD0625G0W1A900C2000000/"
+    },
+    {
+     "date": "2021.08.02",
+     "title": "視界に糸くず、実は飛蚊症　多くは加齢で生じるが…",
+     "url": "https://www.nikkei.com/article/DGXZQOUD198TU0Z10C21A7000000/"
+    }
+   ]
+  },
+  {
+   "series": "ダイヤモンド・オンライン「ビジネスマンが知っておきたい『男性更年期』の話」",
+   "items": [
+    {
+     "date": "2026.06.06",
+     "title": "40代から「疲れやすくなる人」と「疲れにくい人」食事に表れる決定的な違い",
+     "url": "https://diamond.jp/articles/-/391448"
+    },
+    {
+     "date": "2026.06.06",
+     "title": "40代以降も疲れにくい人が「3時のおやつ」に食べる物4選【医師が解説】",
+     "url": "https://diamond.jp/articles/-/391450"
+    },
+    {
+     "date": "2026.04.15",
+     "title": "「寝ても疲れが取れない人」が根本的に間違えている“たった1つのこと”",
+     "url": "https://diamond.jp/articles/-/387313"
+    },
+    {
+     "date": "2025.12.27",
+     "title": "40代から「急速に老けていく人」と「若々しい人」を分ける“たった1つのシンプルな習慣”",
+     "url": "https://diamond.jp/articles/-/380346"
+    },
+    {
+     "date": "2025.12.03",
+     "title": "「若い頃のように働ける人」と「急にやる気を失う人」40代で現れる決定的な違い",
+     "url": "https://diamond.jp/articles/-/378150"
+    }
+   ]
+  },
+  {
+   "series": "CLINICばんぶう「デジタルヘルスの今と可能性」",
+   "items": [
+    {
+     "date": "2025.08.01",
+     "title": "デジタル時代で勝ち抜く 先進的マーケティング戦略",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202504-05_07/"
+    },
+    {
+     "date": "2025.06.27",
+     "title": "アインシュタイン級の能力が 月額200ドルで利用可能に",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202503_11/"
+    },
+    {
+     "date": "2025.04.23",
+     "title": "保険診療一本はリスクが高い ビジネス視点での戦略再構築のススメ",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202502_07/"
+    },
+    {
+     "date": "2025.03.19",
+     "title": "経営の効率性を爆上げする 生成ＡＩの可能性を考える",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202501_03/"
+    },
+    {
+     "date": "2025.02.28",
+     "title": "医療法への位置づけが検討されるオンライン診療",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202412_07/"
+    },
+    {
+     "date": "2025.01.17",
+     "title": "「新規開業制限」議論が本格化 診療所と地域医療への影響を考える",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202411_03/"
+    },
+    {
+     "date": "2024.12.18",
+     "title": "デジタルヘルス時代における 地域の健康拠点化戦略の重要性",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202410_07/"
+    },
+    {
+     "date": "2024.11.18",
+     "title": "注目されるパフォーマンスヘルス 生産性を上げる医療の可能性",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202409_06/"
+    },
+    {
+     "date": "2024.10.18",
+     "title": "厚労省ホワイトペーパーから見る クリニックのＤＸの未来と実践",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202408_09/"
+    },
+    {
+     "date": "2024.08.26",
+     "title": "GPT-4oの登場で感じた 医師のあり方を変える可能性",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202407_02/"
+    },
+    {
+     "date": "2024.08.19",
+     "title": "Med-Geminiの登場によって 見えてきた医療の未来の姿",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202406_14/"
+    },
+    {
+     "date": "2024.07.01",
+     "title": "診療所のデジタルヘルス導入の起点には 省人化目的が向いている",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202309_01/"
+    },
+    {
+     "date": "2024.06.14",
+     "title": "現行の医療提供体制から これからの医療はどう変わるか",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202308_11/"
+    },
+    {
+     "date": "2024.05.01",
+     "title": "【過去News】2030年に向けた医療DXの イメージと工程表が発表（2023年6月）",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202307_08/"
+    },
+    {
+     "date": "2024.03.29",
+     "title": "「NFT」が変えるのは コミュニティ形成のあり方",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202306_09/"
+    },
+    {
+     "date": "2024.02.02",
+     "title": "汎用ＡＩの台頭・普及で加速する シンギュラリティの到来",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202305_04/"
+    },
+    {
+     "date": "2023.12.22",
+     "title": "知りたいことは検索ではなく ＡＩに聞くのが当たり前の時代に？",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202304_04/"
+    },
+    {
+     "date": "2023.11.15",
+     "title": "薬局のデジタルヘルスの変化は 地域医療のあり方に影響する",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202303_02/"
+    },
+    {
+     "date": "2023.10.30",
+     "title": "2023年の動向を大胆予想！ 新しい時代への転換は近いか",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202302_10/"
+    },
+    {
+     "date": "2023.09.20",
+     "title": "デジタルヘルス時代に際した 大変革との相対する姿勢とは",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202301_09/"
+    },
+    {
+     "date": "2023.07.28",
+     "title": "今のデジタル医療の変化は より大きな変化の過渡期だ",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202212_03/"
+    },
+    {
+     "date": "2023.07.10",
+     "title": "医療ＤＸ推進本部がいよいよ始動 主要な施策の方向性とは？",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202211_10/"
+    },
+    {
+     "date": "2023.05.19",
+     "title": "時代や社会の変化に気づき 「時代遅れ」ではない「常識」を",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202210_01/"
+    },
+    {
+     "date": "2023.04.17",
+     "title": "次世代の医療ニーズに応えられる 診療所モデルの構築を模索する",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202209_02/"
+    },
+    {
+     "date": "2023.04.12",
+     "title": "オンライン診療を受けられる 場所の拡大が期待される",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202208_12/"
+    },
+    {
+     "date": "2023.03.08",
+     "title": "国策におけるデジタルヘルス 推進の方向性とは",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202207_11/"
+    },
+    {
+     "date": "2023.01.13",
+     "title": "20代が医療・ヘルスケアビジネスに 参入してきている",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202206_02/"
+    },
+    {
+     "date": "2022.12.05",
+     "title": "診療所のDXについて考える",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202205_03/"
+    },
+    {
+     "date": "2022.10.31",
+     "title": "「医療の2025年問題」が 働き方改革を引き金に起こる？",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202204_04/"
+    },
+    {
+     "date": "2022.10.21",
+     "title": "2022年度診療報酬改定 オンライン診療の注目点とは？",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202203_13/"
+    },
+    {
+     "date": "2022.09.09",
+     "title": "2022年に注目しておきたい デジタルヘルストレンド",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202202_12/"
+    },
+    {
+     "date": "2022.07.25",
+     "title": "診療所を選ぶ際の判断基準に 「診療前相談」がかかわる？",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202201_08/"
+    },
+    {
+     "date": "2022.06.24",
+     "title": "オンライン診療の初診解禁に かかわる５つの論点",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202112_10/"
+    },
+    {
+     "date": "2022.05.27",
+     "title": "デジタル＆企業共創型診療所で 新しい価値の創出を目指す",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202111_14/"
+    },
+    {
+     "date": "2022.04.04",
+     "title": "デジタル庁がいよいよ創設 社会も医療界も変化する9月",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202110_08/"
+    },
+    {
+     "date": "2022.02.14",
+     "title": "コンセプトがないまま デジタル化する意味はない",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202109_02/"
+    },
+    {
+     "date": "2022.01.26",
+     "title": "日本におけるAI医療機器の 申請と承認状況の現状",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202108_06/"
+    },
+    {
+     "date": "2022.01.07",
+     "title": "かかりつけ医以外も初診解禁？ オンライン診療の最新動向",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202107_11/"
+    },
+    {
+     "date": "2021.11.10",
+     "title": "セルフメディケーションを 推進する専門室が新設",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202106_03/"
+    },
+    {
+     "date": "2021.10.29",
+     "title": "話題の「オンライン資格確認」 本格稼働先送りも進行中",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202105_13/"
+    },
+    {
+     "date": "2021.09.06",
+     "title": "医療機関の「イノベーション」 今一度その可能性を考える",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202104_08/"
+    },
+    {
+     "date": "2021.07.26",
+     "title": "2030年までに起こりえる医療の変化とは？",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202103_09/"
+    },
+    {
+     "date": "2021.06.23",
+     "title": "オンライン診療の方向性 決着は21年6月へ持ち越し",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202102_21/"
+    },
+    {
+     "date": "2021.06.07",
+     "title": "2021年は、新時代に乗り遅れないための準備期間",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202101_07/"
+    },
+    {
+     "date": "2021.04.30",
+     "title": "デジタル化は表面的なこと 今起きているのは価値観の変化だ",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202012_09/"
+    },
+    {
+     "date": "2021.04.07",
+     "title": "新内閣発足から1カ月でデジタルヘルスの動向も急展開",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202011_21/"
+    },
+    {
+     "date": "2021.03.24",
+     "title": "Apple Watchで医療が日常に広がる時代が始まる",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202010_09/"
+    },
+    {
+     "date": "2021.03.10",
+     "title": "時限措置の3カ月延長が決定 オンライン診療の動向と今後",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202009_17/"
+    },
+    {
+     "date": "2020.11.02",
+     "title": "医療ＡＩに関する新工程表から未来の医療の形を読み解く",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202008_02/"
+    },
+    {
+     "date": "2020.07.19",
+     "title": "今こそ診療所は理念に立ち返り 果たすべき役割を自認するとき",
+     "url": "https://healthcare-mgt.com/article/iryo/bamboo202007_11/"
+    }
+   ]
+  },
+  {
+   "series": "日経ビジネス電子版「休養ベスト100」",
+   "items": [
+    {
+     "date": "2025.07.03",
+     "title": "快眠できない理由は「寝返りできないベッド」かもしれない",
+     "url": "https://business.nikkei.com/atcl/gen/19/00752/062500010/"
+    },
+    {
+     "date": "2025.07.01",
+     "title": "「生理」について知識不足の男性管理職が職場の生産性を下げる",
+     "url": "https://business.nikkei.com/atcl/gen/19/00752/062500009/"
+    },
+    {
+     "date": "2025.06.26",
+     "title": "「ゆる断食」で集中力やパフォーマンスをアップ",
+     "url": "https://business.nikkei.com/atcl/gen/19/00752/061700008/"
+    },
+    {
+     "date": "2025.06.24",
+     "title": "原因が分からない腰痛　「同じ姿勢のとりすぎ」を避ける",
+     "url": "https://business.nikkei.com/atcl/gen/19/00752/061700007/"
+    },
+    {
+     "date": "2025.06.20",
+     "title": "理由もなくイライラ・頭痛　その場ですぐできる「4-7-8呼吸法」",
+     "url": "https://business.nikkei.com/atcl/gen/19/00752/061100005/"
+    },
+    {
+     "date": "2025.06.18",
+     "title": "「頭がさえて眠れない」を防ぐために、医師がやっている習慣",
+     "url": "https://business.nikkei.com/atcl/gen/19/00752/061100006/"
+    },
+    {
+     "date": "2025.06.16",
+     "title": "「いつ食べるか」で肥満予防　疲れにくい体をつくるコツ",
+     "url": "https://business.nikkei.com/atcl/gen/19/00752/061000004/"
+    },
+    {
+     "date": "2025.06.13",
+     "title": "パフォーマンスのカギを握る朝食　体調に合わせて2種類を使い分ける",
+     "url": "https://business.nikkei.com/atcl/gen/19/00752/060600003/"
+    },
+    {
+     "date": "2025.06.10",
+     "title": "［新連載］医師が実践、戦略的に休養をとるコツ　眠れないときは「あえて寝ない」",
+     "url": "https://business.nikkei.com/atcl/gen/19/00752/060600001/"
+    }
+   ]
+  },
+  {
+   "series": "月刊事業構想「ヘルスケアビジネスの新戦略」",
+   "items": [
+    {
+     "date": "2023.08.31",
+     "title": "「志」が新規事業を強くする 新規事業担当者に求められる姿勢",
+     "url": "https://www.projectdesign.jp/articles/59e01adc-6311-4686-a16f-e1ea18bdd512"
+    },
+    {
+     "date": "2023.07.31",
+     "title": "製品・サービスの「価値」とは何か 購買行動の”そもそも”を考察",
+     "url": "https://www.projectdesign.jp/articles/f460f971-b6fa-4b29-b3c3-d85002573e1f"
+    },
+    {
+     "date": "2023.06.29",
+     "title": "揺らぐ保険医療制度 医療概念のパラダイムシフトに着目せよ",
+     "url": "https://www.projectdesign.jp/articles/135e946d-65d9-4545-bb83-d5ba4ca41dad"
+    },
+    {
+     "date": "2023.05.31",
+     "title": "ニーズと未来を捉える手法とは 新規事業開発、２つの手法を分析",
+     "url": "https://www.projectdesign.jp/articles/50cce298-59af-4a9e-9321-6ec3d869d5cd"
+    },
+    {
+     "date": "2023.04.29",
+     "title": "想像以上に速いChatGPTの進化 新事業の「タイミング」を見極めよ",
+     "url": "https://www.projectdesign.jp/articles/de0d7db2-77d6-4b86-a5c4-60bd0c99ace0"
+    },
+    {
+     "date": "2023.03.31",
+     "title": "生成系AIが変える医療・ヘルスケア テクノロジーの急速な進化の影響",
+     "url": "https://www.projectdesign.jp/articles/7fe170e5-836f-4167-a6a4-7ba15142ed6f"
+    },
+    {
+     "date": "2023.02.28",
+     "title": "解像度を上げて考える、医療・ヘルスケア新規事業開発のポイント",
+     "url": "https://www.projectdesign.jp/articles/f250d8e1-bc80-4f88-906b-76bd7342b2df"
+    },
+    {
+     "date": "2023.01.31",
+     "title": "2023年は「大変革」の前夜 原点を見つめ直し発想を磨く",
+     "url": "https://www.projectdesign.jp/articles/e01ec5df-5183-42a9-bdb1-ca221c991286"
+    },
+    {
+     "date": "2022.12.27",
+     "title": "本格化する「医療4.0」、デジタル社会の医療の価値とは？",
+     "url": "https://www.projectdesign.jp/articles/06a9c611-d0f3-4baa-ae55-1c618f68a240"
+    },
+    {
+     "date": "2022.11.30",
+     "title": "未来を創造した事業開発 データ×AI時代の医療ビジネス",
+     "url": "https://www.projectdesign.jp/articles/15f2bf89-8cda-468b-989a-bc17b5cf0ad9"
+    },
+    {
+     "date": "2022.10.31",
+     "title": "デジタルヘルス社会実装へ 医療・ヘルスケアビジネスの販売戦略",
+     "url": "https://www.projectdesign.jp/articles/e66865d7-3920-42cd-b355-3b4e9199a18f"
+    },
+    {
+     "date": "2022.09.29",
+     "title": "分類から見出す事業開発のヒント イノベーション視点からニーズ探索",
+     "url": "https://www.projectdesign.jp/articles/168490ea-7f2c-4427-b63c-c427d481180e"
+    },
+    {
+     "date": "2022.08.31",
+     "title": "新規事業は「作って売る」から「売れて作る」へ 発想の転換",
+     "url": "https://www.projectdesign.jp/articles/0cc83e25-a400-40e7-b41a-2933544d1395"
+    },
+    {
+     "date": "2022.07.31",
+     "title": "起業する医療者が注意すべきこと 続くビジネスのための3つの視点",
+     "url": "https://www.projectdesign.jp/articles/0c20d3ee-8552-496b-9e7e-50f25ca0447f"
+    },
+    {
+     "date": "2022.06.30",
+     "title": "本格化する医療DX 「骨太の方針2022」に見るチャンス",
+     "url": "https://www.projectdesign.jp/articles/5a665398-8f07-449b-a52f-f6a9b8bb40a9"
+    },
+    {
+     "date": "2022.05.31",
+     "title": "クリニック事業から見えてきた医療機関向けビジネスのカギ",
+     "url": "https://www.projectdesign.jp/articles/79f06216-d644-4e29-959c-9c5e7d7b0004"
+    },
+    {
+     "date": "2022.04.29",
+     "title": "シュンペーター、ドラッカーの指摘から見るヘルスケア領域",
+     "url": "https://www.projectdesign.jp/articles/a813d012-e8d3-460b-8a0e-c520244b946d"
+    },
+    {
+     "date": "2022.03.31",
+     "title": "メガトレンドから医療・ヘルスケアビジネスの未来を考える",
+     "url": "https://www.projectdesign.jp/articles/e4693624-7e30-4469-804b-6b39f0a485ac"
+    },
+    {
+     "date": "2022.02.28",
+     "title": "医療はオンラインファーストへ 診療報酬改定でゲームチェンジ",
+     "url": "https://www.projectdesign.jp/articles/51bc753e-1140-4456-929f-552695b91e05"
+    },
+    {
+     "date": "2022.01.31",
+     "title": "創造的破壊が始まる 2022年・医療ヘルスケア7大トレンド",
+     "url": "https://www.projectdesign.jp/articles/871daad2-b037-46c4-a1c0-a42712100d24"
+    },
+    {
+     "date": "2021.12.27",
+     "title": "「加藤のヘルスケアビジネス分類」で探る、事業のチャンス",
+     "url": "https://www.projectdesign.jp/articles/bd168922-5113-4f71-ae00-b02896e908b9"
+    },
+    {
+     "date": "2021.11.30",
+     "title": "コロナ対応の一過性ビジネスから、中長期の構想へ",
+     "url": "https://www.projectdesign.jp/articles/71a516e1-bb86-411c-8698-b2dc7e3806c7"
+    },
+    {
+     "date": "2021.10.31",
+     "title": "日本が創るべき、世界に通じる「サステナブルな医療ビジネス」",
+     "url": "https://www.projectdesign.jp/articles/870f0b36-18c5-4084-b4c9-dd7cf2450ecd"
+    },
+    {
+     "date": "2021.09.30",
+     "title": "社内新規事業のそのアイデア、徹底した調査・研究はできているか",
+     "url": "https://www.projectdesign.jp/articles/550b4279-2627-43a1-a1b9-68a52dbd1588"
+    },
+    {
+     "date": "2021.08.31",
+     "title": "医療・ヘルスケアの競争戦略 最後に差がつく「人」の要素",
+     "url": "https://www.projectdesign.jp/articles/3549389f-c772-42a7-8c54-35c88534236f"
+    },
+    {
+     "date": "2021.07.29",
+     "title": "ヘルスケアビジネスを実行に移すタイミングは、いつか？",
+     "url": "https://www.projectdesign.jp/articles/6609fa51-ea71-4ef0-967a-bfcdfb7d170c"
+    },
+    {
+     "date": "2021.06.30",
+     "title": "医療ビジネスの成功を左右する、チームの人選で気をつけたいこと",
+     "url": "https://www.projectdesign.jp/articles/6c34bf79-da22-4833-93d0-5a415f6a8a87"
+    },
+    {
+     "date": "2021.05.31",
+     "title": "医療・ヘルスケア領域の「値付け」の誤解 価格から見る参入余地",
+     "url": "https://www.projectdesign.jp/202107/new-act-at-healthcare-business/009558.php"
+    },
+    {
+     "date": "2021.04.30",
+     "title": "医療・ヘルスケア領域で成功する事業アイデアの発想法と絞り込み",
+     "url": "https://www.projectdesign.jp/202106/new-act-at-healthcare-business/009459.php"
+    },
+    {
+     "date": "2021.04.01",
+     "title": "「両利きの経営」を医療・ヘルスケア領域に応用すると？",
+     "url": "https://www.projectdesign.jp/202105/new-act-at-healthcare-business/009369.php"
+    },
+    {
+     "date": "2021.02.28",
+     "title": "医療・ヘルスケアビジネスの「ブランド構築」で注意すべきこと",
+     "url": "https://www.projectdesign.jp/202104/new-act-at-healthcare-business/009155.php"
+    },
+    {
+     "date": "2021.01.31",
+     "title": "テクノロジー、ニーズ起点を脱却 未来からビジネスを構想する",
+     "url": "https://www.projectdesign.jp/202103/new-act-at-healthcare-business/009038.php"
+    },
+    {
+     "date": "2020.12.28",
+     "title": "医療・ヘルスケア領域における顧客対象・提供価値・マネタイズ",
+     "url": "https://www.projectdesign.jp/202102/new-act-at-healthcare-business/008905.php"
+    },
+    {
+     "date": "2020.11.30",
+     "title": "「医療領域」での新規事業に取り組むには 知っておきたい基礎知識",
+     "url": "https://www.projectdesign.jp/202101/new-act-at-healthcare-business/008759.php"
+    },
+    {
+     "date": "2020.10.29",
+     "title": "公的保険制度のある日本で成り立つヘルスケアビジネスとは？",
+     "url": "https://www.projectdesign.jp/202012/new-act-at-healthcare-business/008616.php"
+    },
+    {
+     "date": "2020.10.01",
+     "title": "他業界のビジネスモデルは通用しない？ 押さえるべきルールとは",
+     "url": "https://www.projectdesign.jp/202011/new-act-at-healthcare-business/008518.php"
+    },
+    {
+     "date": "2020.08.03",
+     "title": "多様なプレーヤーが参入、変革期の医療・ヘルスケア業界を知る",
+     "url": "https://www.projectdesign.jp/202009/new-act-at-healthcare-business/008289.php"
+    },
+    {
+     "date": "2020.08.01",
+     "title": "ビッグデータ化する個人の健康・医療情報が生み出す新市場",
+     "url": "https://www.projectdesign.jp/202010/new-act-at-healthcare-business/008405.php"
+    }
+   ]
+  },
+  {
+   "series": "日経メディカル「医療4.0実践編 ～これからのヘルステック戦略～」",
+   "items": [
+    {
+     "date": "2022.08.12",
+     "title": "新医療1.0には「医師のOSアップデート」が必要",
+     "url": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/iryou4/202208/576003.html"
+    },
+    {
+     "date": "2022.08.04",
+     "title": "今が「新医療1.0」を始めるべきタイミング",
+     "url": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/iryou4/202208/576002.html"
+    },
+    {
+     "date": "2022.07.28",
+     "title": "このままでは日本の医療は衰退する",
+     "url": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/iryou4/202207/576001.html"
+    },
+    {
+     "date": "2022.07.21",
+     "title": "2030年には通院がなくなる？",
+     "url": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/iryou4/202207/575860.html"
+    },
+    {
+     "date": "2022.07.14",
+     "title": "これからは医療の多角化・個別化・主体化が進む",
+     "url": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/iryou4/202207/575858.html"
+    },
+    {
+     "date": "2022.07.07",
+     "title": "第4次産業革命は医療をどう変える？",
+     "url": "https://medical.nikkeibp.co.jp/leaf/mem/pub/series/iryou4/202207/575803.html"
+    }
+   ]
+  },
+  {
+   "series": "村田製作所「医療とテクノロジーの未来」（全5回・執筆監修）",
+   "items": [
+    {
+     "date": "2021.05.18",
+     "title": "第3回 AI活用による診断補助",
+     "url": "https://article.murata.com/ja-jp/article/future-of-medical-and-technology-3"
+    },
+    {
+     "date": "2021.05.18",
+     "title": "第4回 遠隔医療の期待が集まる5G",
+     "url": "https://article.murata.com/ja-jp/article/future-of-medical-and-technology-4"
+    },
+    {
+     "date": "2021.05.18",
+     "title": "第5回 進化する医療技術と医療の未来",
+     "url": "https://article.murata.com/ja-jp/article/future-of-medical-and-technology-5"
+    },
+    {
+     "date": "2021.04.23",
+     "title": "第1回 医療の未来を考える",
+     "url": "https://article.murata.com/ja-jp/article/future-of-medical-and-technology-1"
+    },
+    {
+     "date": "2021.04.23",
+     "title": "第2回 医療の裾野を広げるIoT",
+     "url": "https://article.murata.com/ja-jp/article/future-of-medical-and-technology-2"
+    }
+   ]
+  },
+  {
+   "series": "m3.com 医療維新 インタビュー（全4回、Vol.1は既存）",
+   "items": [
+    {
+     "date": "2018.11.11",
+     "title": "「未来の医療をつくる人をつくる」-加藤浩晃・デジタルハリウッド大学大学院/眼科医◆Vol.3",
+     "url": "https://www.m3.com/open/iryoIshin/article/638086/"
+    },
+    {
+     "date": "2018.11.04",
+     "title": "医系技官「1日3万円で厚労省で勉強」-加藤浩晃・デジタルハリウッド大学大学院/眼科医◆Vol.2",
+     "url": "https://www.m3.com/open/iryoIshin/article/638082/"
+    }
+   ]
+  },
+  {
+   "series": "NewsPicks Expert エキスパートインタビュー（全4回）",
+   "items": [
+    {
+     "date": "2017.12.06",
+     "title": "【インタビュー】医療業界における新規事業エキスパートに何が求められるか。加藤浩晃（第4回）",
+     "url": "https://newspicks.expert/media/post/interview_telemedicine4"
+    },
+    {
+     "date": "2017.12.05",
+     "title": "【インタビュー】医療系企業カオスマップからみる医療ベンチャーの事業機会。加藤浩晃（第3回）",
+     "url": "https://newspicks.expert/media/post/interview_telemedicine3"
+    },
+    {
+     "date": "2017.12.04",
+     "title": "【インタビュー】2019年には現在の倍の規模に。遠隔診療の市場規模と可能性。加藤浩晃（第2回）",
+     "url": "https://newspicks.expert/media/post/interview_telemedicine2"
+    },
+    {
+     "date": "2017.12.03",
+     "title": "【インタビュー】ビジネス、現場、制度の3領域から見る、遠隔診療を取り巻く動き。加藤浩晃（第1回）",
+     "url": "https://newspicks.expert/media/post/interview_telemedicine1"
+    }
+   ]
   }
  ]
 }

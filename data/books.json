@@ -122,6 +122,15 @@
     "url": "https://www.amazon.co.jp/dp/4840475229"
    },
    {
+    "title": "ウィナー2 大学入試 実力養成 数学I・A・II・B（新装版）",
+    "role": "著",
+    "publisher": "文英堂",
+    "year": "2019",
+    "isbn": "9784578274544",
+    "amazon": "https://www.amazon.co.jp/dp/4578274543",
+    "img": null
+   },
+   {
     "title": "Dr.加藤のこれだけ眼科（DVD）",
     "role": "著（出演）",
     "publisher": "ケアネット",
@@ -222,6 +231,15 @@
     "url": "https://www.amazon.co.jp/dp/4344041593",
     "img": "/img/books2/chatgpt-taizen.webp",
     "part": "「TECHNIQUE 8 医師×ChatGPT」を担当"
+   },
+   {
+    "title": "医療者のための情報発信：SNS時代に伝えたいことを伝えたい人に届けるヒント（井上祥 編）",
+    "role": "共著",
+    "publisher": "中外医学社",
+    "year": "2022",
+    "isbn": "9784498148123",
+    "amazon": "https://www.amazon.co.jp/dp/4498148126",
+    "img": "/img/books2/iryosha-hasshin.webp"
    },
    {
     "title": "DXスタートアップ革命",
@@ -403,6 +421,13 @@
    "group": "単著"
   },
   {
+   "year": "2022",
+   "title": "医療者のための情報発信：SNS時代に伝えたいことを伝えたい人に届けるヒント（井上祥 編）",
+   "publisher": "中外医学社",
+   "role": "共著",
+   "group": "共著"
+  },
+  {
    "year": "2021",
    "title": "デジタルヘルストレンド2021",
    "publisher": "メディカ出版",
@@ -485,6 +510,13 @@
    "publisher": "メディックメディア",
    "role": "共著",
    "group": "共著"
+  },
+  {
+   "year": "2019",
+   "title": "ウィナー2 大学入試 実力養成 数学I・A・II・B（新装版）",
+   "publisher": "文英堂",
+   "role": "著",
+   "group": "単著"
   },
   {
    "year": "2018",
