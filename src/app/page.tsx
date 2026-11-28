@@ -149,7 +149,7 @@ function BookShelf({ items }: { items: Book[] }) {
 type Series = { media: string; count?: number; countLabel?: string; from: string; to: string; latest: { date: string; title: string; url: string | null }; img?: string | null };
 type Press = { no: number; authors: string; title: string; source: string; vol: string; year: string; url: string };
 const press: Press[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'press.json'), 'utf8'));
-const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
+const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[]; articles: { date: string; title: string; media: string }[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
 
 export default function Home() {
   const s = site();
@@ -391,6 +391,18 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+            <h3 className="sub-h">雑誌への寄稿・インタビュー</h3>
+            <ol className="press-list">
+              {act.articles.map((a) => (
+                <li key={a.media + a.title}>
+                  <time>{a.date}</time>
+                  <span>
+                    {a.title}
+                    <small>{a.media}</small>
+                  </span>
+                </li>
+              ))}
+            </ol>
             <details className="more">
               <summary>学術誌・雑誌・Web への執筆と掲載（{press.length} 件・2010〜2024年）を見る</summary>
               <ol className="press-list">
