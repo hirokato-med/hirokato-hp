@@ -1837,7 +1837,7 @@
     "title": "",
     "url": null
    },
-   "img": null
+   "img": "/img/mags/jmj202610.webp"
   },
   {
    "media": "Medical Tribune「デジタルヘルス最前線」",
@@ -2148,7 +2148,7 @@
     "title": "デジタル時代で勝ち抜く 先進的マーケティング戦略（最終回）",
     "url": "https://healthcare-mgt.com/article/iryo/bamboo_202504-05_07/"
    },
-   "img": null
+   "img": "/img/mags/bamboo202504.webp"
   },
   {
    "media": "月刊事業構想「ヘルスケアビジネスの新戦略」",
@@ -2159,7 +2159,7 @@
     "title": "ヘルスケアビジネスの新戦略",
     "url": null
    },
-   "img": null,
+   "img": "/img/mags/jigyo202009.webp",
    "countLabel": "約38回"
   },
   {
@@ -2172,7 +2172,7 @@
     "title": "",
     "url": null
    },
-   "img": null
+   "img": "/img/mags/jcosmo201904.webp"
   },
   {
    "media": "レジデントノート（羊土社）「眼科エマージェンシー こんなときどうする？」",
@@ -2184,7 +2184,7 @@
     "title": "研修医のための眼科の症例",
     "url": null
    },
-   "img": null
+   "img": "/img/mags/rnote201602.webp"
   },
   {
    "media": "東京商工会議所新聞「デジタルヘルス」",
@@ -2208,7 +2208,7 @@
     "title": "眼科Q&A相談室",
     "url": null
    },
-   "img": null
+   "img": "/img/mags/sogo201510.webp"
   },
   {
    "media": "へるすあっぷ21（法研）「ウソ・ホント？目の健康」",
@@ -2220,7 +2220,7 @@
     "title": "",
     "url": null
    },
-   "img": null
+   "img": "/img/mags/healthup201204.webp"
   },
   {
    "media": "眼科ケア（メディカ出版）「現場が気になる！最新眼科検査機器」",
@@ -2232,7 +2232,7 @@
     "title": "最新眼科検査機器",
     "url": null
    },
-   "img": null
+   "img": "/img/mags/gankacare201105.webp"
   }
  ],
  "magazine": [
@@ -2279,29 +2279,34 @@
  ],
  "articles": [
   {
+   "date": "2026.09",
+   "title": "災害時の遠隔医療・モバイル診療の活用と今後の展望",
+   "media": "あたらしい眼科 2026年9月号",
+   "img": "/img/mags/atarashi202609.webp"
+  },
+  {
    "date": "2026.08",
    "title": "見えない不調が組織のリスクに 企業が進める男性更年期支援策",
-   "media": "月刊総務 2026年8月号"
+   "media": "月刊総務 2026年8月号",
+   "img": "/img/mags/somu202608.webp"
   },
   {
    "date": "2026.08",
    "title": "NEJM/JAMA 出典付きAIの到来と外来診療のパラダイム変化：OpenEvidenceが何を変えるか",
-   "media": "医学教育 57巻4号"
-  },
-  {
-   "date": "2026.09",
-   "title": "災害時の遠隔医療・モバイル診療の活用と今後の展望",
-   "media": "あたらしい眼科 2026年9月号"
+   "media": "医学教育 57巻4号",
+   "img": "/img/mags/igakukyoiku5704.webp"
   },
   {
    "date": "2026.04",
    "title": "炎症プロファイルから生物学的年齢を推定するAIモデル",
-   "media": "アンチ・エイジング医学 Vol.22 No.2"
+   "media": "アンチ・エイジング医学 Vol.22 No.2",
+   "img": "/img/mags/antiaging2202.webp"
   },
   {
    "date": "2026.01",
    "title": "感染症検査における機械学習技術の適用（沖山翔と共著）",
-   "media": "インフルエンザ 26巻4号"
+   "media": "インフルエンザ 26巻4号",
+   "img": "/img/mags/influenza2604.webp"
   },
   {
    "date": "2025.06",
@@ -2309,14 +2314,34 @@
    "media": "IOL&RS 2025年6月号"
   },
   {
+   "date": "2024.05",
+   "media": "『クリニックばんぶう』2024年5月号",
+   "title": "",
+   "img": "/img/site/1717669997.jpg"
+  },
+  {
    "date": "2023.12",
    "title": "「どこでも」「データにより受けられる」医療への変革を（インタビュー）",
-   "media": "健康保険（健保連）2023年12月号"
+   "media": "健康保険（健保連）2023年12月号",
+   "img": "/img/mags/kenpo202312.webp"
   },
   {
    "date": "2023.09",
    "title": "DXで10年後の医療は全く新しいかたちに（インタビュー）",
-   "media": "月刊保険診療 2023年9月号"
+   "media": "月刊保険診療 2023年9月号",
+   "img": "/img/mags/hoken202309.webp"
+  },
+  {
+   "date": "2022.12",
+   "media": "週刊ダイヤモンド 2023総予測",
+   "title": "",
+   "img": "/img/site/61MyXVkMoXL._SY445_SX342_.jpg"
+  },
+  {
+   "date": "2022.10",
+   "media": "Journal of Internet of Medical Things 2022年10月号（Vol.5 No.1）",
+   "title": "",
+   "img": "/img/site/1718697125.jpg"
   },
   {
    "date": "2022.09",
@@ -2324,9 +2349,16 @@
    "media": "日本内科学会雑誌 111巻9号"
   },
   {
+   "date": "2022.04",
+   "media": "週刊東洋経済",
+   "title": "",
+   "img": "/img/site/81yCFNOFChL._SY342_.jpg"
+  },
+  {
    "date": "2021.12",
    "title": "オンラインをいかに最大活用するか（鼎談：黒木春郎・三島千明と）",
-   "media": "月刊保険診療 2021年12月号"
+   "media": "月刊保険診療 2021年12月号",
+   "img": "/img/mags/hoken202112.webp"
   },
   {
    "date": "2021.10",
@@ -2334,24 +2366,40 @@
    "media": "Journal of Internet of Medical Things Vol.4 No.1"
   },
   {
+   "date": "2021.10",
+   "media": "日経新聞社 医学部受験を考えたらまず読む本",
+   "title": "",
+   "img": "/img/site/1718684014.jpg"
+  },
+  {
    "date": "2021.05",
    "title": "日本におけるオンライン診療の変遷と向かうべき未来",
-   "media": "medicina 58巻6号"
+   "media": "medicina 58巻6号",
+   "img": "/img/mags/medicina5806.webp"
+  },
+  {
+   "date": "2019.01",
+   "media": "Forbes JAPAN",
+   "title": "",
+   "img": "/img/site/1718683888.jpg"
   },
   {
    "date": "2018.11",
    "title": "「今は異端、次世代は主流」となる変革者の条件",
-   "media": "Forbes JAPAN 2018年11月号"
+   "media": "Forbes JAPAN 2018年11月号",
+   "img": "/img/mags/forbes201811.webp"
   },
   {
    "date": "2018.10",
    "title": "オンライン診療＆連携の「教室」（黒田知宏と）",
-   "media": "月刊保険診療 2018年10月号"
+   "media": "月刊保険診療 2018年10月号",
+   "img": "/img/mags/hoken201810.webp"
   },
   {
    "date": "2018.09",
    "title": "医師本音座談会 2050年 栄える診療科、衰退する診療科はここだ！",
-   "media": "週刊東洋経済 2018年9月8日号"
+   "media": "週刊東洋経済 2018年9月8日号",
+   "img": "/img/mags/toyo20180908.webp"
   },
   {
    "date": "2018.05",
@@ -2359,29 +2407,33 @@
    "media": "Journal of Internet of Medical Things Vol.1 No.1"
   },
   {
-   "date": "2018",
-   "title": "特別座談会「IoT・AI時代の医療：遠隔診療を中心に」（髙尾洋之と）",
-   "media": "眼科グラフィック 2018年4号"
-  },
-  {
    "date": "2018.03",
    "title": "医療における診断へのICT技術活用の取組と展望（共著）",
    "media": "道路 2018年3月号"
   },
   {
+   "date": "2018",
+   "title": "特別座談会「IoT・AI時代の医療：遠隔診療を中心に」（髙尾洋之と）",
+   "media": "眼科グラフィック 2018年4号",
+   "img": "/img/mags/gankagra201804.webp"
+  },
+  {
    "date": "2017.12",
    "title": "Q&A 第一人者が遠隔診療の疑問すべてに応える",
-   "media": "CLINICばんぶう 2017年12月号"
+   "media": "CLINICばんぶう 2017年12月号",
+   "img": "/img/mags/bamboo201712.webp"
   },
   {
    "date": "2017.11",
    "title": "特集「眼科医に必要な医療制度の知識」の編集（三宅正裕と）。「遠隔診療に関する制度」「臨床研究法の法制化」を執筆",
-   "media": "あたらしい眼科 2017年11月号"
+   "media": "あたらしい眼科 2017年11月号",
+   "img": "/img/mags/atarashi201711.webp"
   },
   {
    "date": "2017.11",
    "title": "外科診療へのAIの応用（中山俊と共著）",
-   "media": "外科 2017年11月号"
+   "media": "外科 2017年11月号",
+   "img": "/img/mags/geka201711.webp"
   }
  ]
 }

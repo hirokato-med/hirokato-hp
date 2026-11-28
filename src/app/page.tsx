@@ -150,7 +150,7 @@ function BookShelf({ items }: { items: Book[] }) {
 type Series = { media: string; count?: number; countLabel?: string; from: string; to: string; latest: { date: string; title: string; url: string | null }; img?: string | null };
 type Press = { no: number; authors: string; title: string; source: string; vol: string; year: string; url: string };
 const press: Press[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'press.json'), 'utf8'));
-const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[]; articles: { date: string; title: string; media: string }[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
+const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[]; articles: { date: string; title: string; media: string; img?: string | null }[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
 
 export default function Home() {
   const s = site();
@@ -357,7 +357,7 @@ export default function Home() {
                   <>
                     {r.img ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={img(r.img)!} alt="" loading="lazy" />
+                      <img src={img(r.img)!} alt="" loading="lazy" className={r.img.includes('/mags/') ? 'port' : undefined} />
                     ) : (
                       <span className="se-mag" aria-hidden>
                         連載
@@ -382,31 +382,26 @@ export default function Home() {
             <More items={act.video} n={8} sm />
             <h3 className="sub-h">Web・新聞</h3>
             <More items={act.web} n={8} sm />
-            <h3 className="sub-h">雑誌</h3>
+            <h3 className="sub-h">
+              雑誌（寄稿・インタビュー・座談会）<small>{act.articles.length} 件</small>
+            </h3>
             <ul className="mags">
-              {act.magazine.map((m) => (
-                <li key={m.title + m.date}>
-                  {m.img && (
+              {act.articles.map((m) => (
+                <li key={m.media + m.date}>
+                  {m.img ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={img(m.img)!} alt="" loading="lazy" />
+                    <img src={img(m.img)!} alt={m.media} loading="lazy" />
+                  ) : (
+                    <span className="mag-text" aria-hidden>
+                      {m.media.replace(/\s?\d{4}年.*$|\s?(Vol\.|\d+巻).*$/, '')}
+                    </span>
                   )}
                   <time>{m.date}</time>
-                  <b>{m.title}</b>
+                  <b>{m.media}</b>
+                  {m.title && <small>{m.title}</small>}
                 </li>
               ))}
             </ul>
-            <h3 className="sub-h">雑誌への寄稿・インタビュー</h3>
-            <ol className="press-list">
-              {act.articles.map((a) => (
-                <li key={a.media + a.title}>
-                  <time>{a.date}</time>
-                  <span>
-                    {a.title}
-                    <small>{a.media}</small>
-                  </span>
-                </li>
-              ))}
-            </ol>
             <details className="more">
               <summary>学術誌・雑誌・Web への執筆と掲載（{press.length} 件・2010〜2024年）を見る</summary>
               <ol className="press-list">
