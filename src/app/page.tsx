@@ -114,7 +114,7 @@ const BOOK_GROUPS: { key: string; label: string; note?: string }[] = [
   { key: '単著', label: '単著', note: '編著をふくみます。数学の本は、医学部時代に予備校で教えていたころのものです。' },
   { key: '共著', label: '共著' },
 ];
-const LIST_GROUPS = ['単著', '共著', '分担執筆'];
+const LIST_GROUPS = ['単著', '共著'];
 
 function BookShelf({ items }: { items: Book[] }) {
   return (
@@ -302,7 +302,7 @@ export default function Home() {
         {/* 著書（data/books.json。押すと Amazon へ） */}
         <section className="sec c-teal" id="books">
           <div className="wrap">
-            <Chapter en="BOOKS" title="著書" lead={`『医療4.0』から『0次予防から始まる健康国家戦略』まで。単著・共著・分担執筆をあわせて ${books.all.length} 冊（版ちがいを含む）。表紙を押すと Amazon のページへ。`} />
+            <Chapter en="BOOKS" title="著書" lead={`『医療4.0』から『0次予防から始まる健康国家戦略』まで。単著と共著をあわせて ${books.all.length} 冊（版ちがいを含む）。表紙を押すと Amazon のページへ。`} />
             {BOOK_GROUPS.map((g) => (
               <div key={g.key} className="bk-group">
                 <h3 className="sub-h">
