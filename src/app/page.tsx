@@ -7,10 +7,10 @@ import { base, byDate, feed, img, LINKS, site, type Item } from '@/lib';
 
 /** 数字で見る加藤浩晃（確定版プロフィールにある数字だけを使う） */
 const NUMBERS = [
-  { n: '1,500', u: '件以上', t: '眼科手術の執刀' },
-  { n: '日本初', u: '', t: 'AI新医療機器「nodoca」の承認・保険適用' },
-  { n: '200', u: '社超', t: '事業戦略・新規事業の支援（相談含む）' },
-  { n: '40', u: '冊以上', t: '著書（監修含む）' },
+  { n: '1,500', u: '件以上', t: '眼科手術の執刀', c: '#1f9ad9' },
+  { n: '日本初', u: '', t: 'AI新医療機器「nodoca」の承認・保険適用', c: '#00a89c' },
+  { n: '200', u: '社超', t: '事業戦略・新規事業の支援（相談含む）', c: '#2fa85a' },
+  { n: '40', u: '冊以上', t: '著書（監修含む）', c: '#f29100' },
 ];
 
 /** 主な実績（確定版プロフィールにある事実だけ。受賞は「共同創業したアイリス株式会社が受賞」の形） */
@@ -28,10 +28,10 @@ const CHANNELS = [{"k": "newsletter", "name": "メルマガ", "sub": "加藤浩�
 
 /** 医療・起業・政策・大学の4つの顔 */
 const ROLES = [
-  { k: '医療', t: '眼科専門医。抗加齢医学・メンズヘルス・健康経営の専門医' },
-  { k: '起業', t: 'アイリス株式会社 共同創業者・取締役副社長CSO' },
-  { k: '政策', t: '元厚生労働省 医系技官。経産省・厚労省のアドバイザー' },
-  { k: '研究・教育', t: '東京科学大学医学部 臨床教授／デジタルハリウッド大学大学院 特任教授' },
+  { k: '医療', t: '眼科専門医。抗加齢医学・メンズヘルス・健康経営の専門医', c: '#1f9ad9' },
+  { k: '起業', t: 'アイリス株式会社 共同創業者・取締役副社長CSO', c: '#00a89c' },
+  { k: '政策', t: '元厚生労働省 医系技官。経産省・厚労省のアドバイザー', c: '#2fa85a' },
+  { k: '研究・教育', t: '東京科学大学医学部 臨床教授／デジタルハリウッド大学大学院 特任教授', c: '#f29100' },
 ];
 
 function Cards({ items, n, sm }: { items: Item[]; n: number; sm?: boolean }) {
@@ -190,7 +190,7 @@ export default function Home() {
         {/* 数字で見る */}
         <section className="wrap numbers" aria-label="数字で見る加藤浩晃">
           {NUMBERS.map((x) => (
-            <div key={x.t}>
+            <div key={x.t} style={{ '--nc': x.c } as React.CSSProperties}>
               <b>
                 {x.n}
                 <small>{x.u}</small>
@@ -201,14 +201,14 @@ export default function Home() {
         </section>
 
         {/* 4つの顔 */}
-        <dl className="wrap hero-roles" aria-label="4つの顔">
+        <section className="wrap hero-roles" aria-label="4つの顔">
           {ROLES.map((r) => (
-            <div key={r.k}>
-              <dt>{r.k}</dt>
-              <dd>{r.t}</dd>
-            </div>
+            <span key={r.k} style={{ '--rc': r.c } as React.CSSProperties}>
+              <b>{r.k}</b>
+              {r.t}
+            </span>
           ))}
-        </dl>
+        </section>
 
         {/* 主宰メディア 医療4.0 */}
         <section className="sec" id="iryo4">
