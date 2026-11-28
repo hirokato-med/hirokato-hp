@@ -140,7 +140,19 @@ const TITLE = [
 ];
 
 /** ドット絵の作品。カラフルなもの（コースター・Tシャツ）を真ん中に。説明は下書き */
-const WORKS = [
+/** 本人の作品の説明（本人の文。手を入れない）。画像が届いたら WORKS の先頭に入れる */
+const SAKURA_SUPPER = {
+  src: '/img/creative/sakura-supper.webp',
+  t: '≪桜の下の晩餐≫',
+  d: [
+    'レオナルド・ダ・ヴィンチ《最後の晩餐》の構図を、青空と桜のもとへ移した。食卓の向こうには、現実にはこのように並ばない富士山と金閣寺が現れる。',
+    '別れを予感させる場面と、再び咲く桜。その二つを同じ風景に置くことで、不確かさの中でも、人々が共に過ごす明日を想像する。',
+    'ドットは、時代や場所を越えたイメージを組み替えるための共通の単位となっている。',
+  ],
+};
+void SAKURA_SUPPER;
+
+const WORKS: { src: string; w: number; h: number; t: string; d: string | string[]; cls: string }[] = [
   { src: '/img/creative/kato-wave-future.webp', w: 1536, h: 1024, t: '大波の向こうの未来', d: '北斎の大波の向こうに、青空と富士山、桜の咲く未来の街。加藤浩晃が描いたドット絵。', cls: 'feature hero4' },
   { src: '/img/creative/coaster.webp', w: 535, h: 520, t: 'コースター', d: 'グラスのマークと「SNACK KATO」を5色のドットで。', cls: 'contain big2' },
   { src: '/img/creative/tshirt.webp', w: 1200, h: 495, t: 'Tシャツ', d: '5色のドットで「SNACKKATO」。', cls: 'contain big2' },
@@ -200,10 +212,24 @@ export default function PlayPage() {
                 <img src={`${base}${w.src}`} alt={`ドット絵の${w.t}`} width={w.w} height={w.h} loading="lazy" />
                 <figcaption>
                   <b>{w.t}</b>
-                  <span>{w.d}</span>
+                  {(Array.isArray(w.d) ? w.d : [w.d]).map((t) => (
+                    <span key={t}>{t}</span>
+                  ))}
                 </figcaption>
               </figure>
             ))}
+          </div>
+        </section>
+
+        {/* 作家ステートメント（本人の文。手を入れない） */}
+        <section className="wrap statement" id="statement" aria-label="STATEMENT">
+          <div className="st-card">
+            <h2>STATEMENT</h2>
+            <p>自分は、受け継いできた世界のイメージを、これから生きたい風景へと組み替えています。</p>
+            <p>名画や都市の風景をドットへと置き換え、明るい空と桜のもとに描き直す。異なる時代や場所の記憶を、同じ画面の中で出会わせるためです。</p>
+            <p>桜は、限りある時間の美しさと、再び咲くことへの期待を重ねる、自分の作品に共通するモチーフです。青空は、その下にいる人々に開かれた場所として描いています。</p>
+            <p>医師として、医療の未来を考える立場として、自分は、人がどのような環境で生きていくのかを問い続けてきました。絵の中でも、その問いを続けています。</p>
+            <p className="st-sign">加藤浩晃（かとう・ひろあき）</p>
           </div>
         </section>
 

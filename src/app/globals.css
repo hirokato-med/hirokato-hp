@@ -389,6 +389,8 @@ img { max-width: 100%; display: block; }
 .g-item figcaption { display: flex; flex-direction: column; padding: 10px 14px 12px; border-top: 3px solid var(--pk); line-height: 1.5; }
 .g-item b { font-family: var(--pix); font-weight: 400; font-size: 17px; }
 .g-item figcaption span { font-size: 12.5px; font-weight: 700; color: #4a5568; }
+.g-item.hero4 figcaption span { font-size: 14px; font-weight: 500; line-height: 1.9; color: #2a3346; }
+.g-item.hero4 figcaption span + span { margin-top: 6px; }
 .island-sec { padding-top: 20px; }
 @media (max-width: 860px) {
   .g-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 220px; }
@@ -406,3 +408,11 @@ img { max-width: 100%; display: block; }
   .g-head h2 { font-size: 28px; }
 }
 @media (max-width: 560px) { .clouds svg:nth-child(n+3) { display: none; } }
+
+/* CREATIVE：作家ステートメント */
+.statement { position: relative; padding-top: 30px; padding-bottom: 40px; }
+.st-card { max-width: 760px; margin: 0 auto; background: #fff; border: 4px solid var(--pk); border-radius: 18px; box-shadow: 0 8px 0 var(--pk); padding: 34px 40px 30px; }
+.st-card h2 { margin: 0 0 18px; text-align: center; font-family: var(--num); font-weight: 700; font-size: 26px; letter-spacing: 0.3em; }
+.st-card p { margin: 0 0 1.1em; font-size: 16px; line-height: 2.1; color: #2a3346; }
+.st-card .st-sign { margin: 22px 0 0; text-align: right; font-weight: 700; }
+@media (max-width: 560px) { .st-card { padding: 26px 20px 22px; } .st-card p { font-size: 15px; line-height: 2; } }
