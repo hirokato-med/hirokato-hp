@@ -11,16 +11,6 @@ const NUMBERS = [
   { n: '40', u: '冊以上', t: '著書（監修含む）', c: '#f29100' },
 ];
 
-/** 6つの輪に込めた意味（案A：innovation の「i」から始まる6つ）。説明文は下書き・本人未確認 */
-const RINGS = [
-  { c: '#ff1a1a', en: 'Innovation', jp: '革新', t: 'これまでにない医療のかたちを生み出す' },
-  { c: '#35b4f4', en: 'Insight', jp: '読み解く', t: '変化の本質を見抜き、意味を捉える' },
-  { c: '#00d6c9', en: 'Information', jp: 'データ', t: 'データとデジタルで、医療をつなぎ直す' },
-  { c: '#5ccc78', en: 'Implementation', jp: '実装', t: '構想を、現場で動くかたちにする' },
-  { c: '#f7ee00', en: 'Interaction', jp: 'つなぐ', t: '医療現場・制度・ビジネス、そして人と人をつなぐ' },
-  { c: '#ffbe00', en: 'Impact', jp: '社会を変える', t: '一人ひとりと社会の健康に、確かに届ける' },
-];
-
 /** 医療・起業・政策・大学の4つの顔 */
 const ROLES = [
   { k: '医療', t: '眼科専門医。抗加齢医学・メンズヘルス・健康経営の専門医', c: '#1f9ad9' },
@@ -308,32 +298,6 @@ export default function Home() {
             <ul className="gyosei">
               {s.gyosei_list.map((g) => (
                 <li key={g}>{g}</li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
-        {/* 6つの輪に込めた意味 */}
-        <section className="sec" id="rings">
-          <div className="wrap rings">
-            <div className="rg-l">
-              <Mark size={150} />
-              <span className="chap-en">SIX RINGS</span>
-              <h2>6つの輪に込めた意味</h2>
-              <p>講演スライドの6色でつくった輪のマーク。医療4.0・加藤浩晃・iEducation に共通のしるしです。innovation の「i」から始まる6つの言葉を、1色ずつに込めました。</p>
-            </div>
-            <ul className="rg-list">
-              {RINGS.map((r) => (
-                <li key={r.en} style={{ '--rc': r.c } as React.CSSProperties}>
-                  <i aria-hidden />
-                  <div>
-                    <b>
-                      {r.en}
-                      <small>{r.jp}</small>
-                    </b>
-                    <span>{r.t}</span>
-                  </div>
-                </li>
               ))}
             </ul>
           </div>
