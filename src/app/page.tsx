@@ -107,7 +107,7 @@ function More({ items, n, sm }: { items: Item[]; n: number; sm?: boolean }) {
   );
 }
 
-type Book = { title: string; role: string; publisher: string; year?: string | null; isbn?: string | null; amazon?: string | null; img?: string | null; url?: string | null; group?: string };
+type Book = { part?: string; title: string; role: string; publisher: string; year?: string | null; isbn?: string | null; amazon?: string | null; img?: string | null; url?: string | null; group?: string };
 const books: { featured: Record<string, Book[]>; all: Book[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'books.json'), 'utf8'));
 /** 著書の分け方（本人の指示：単著と共著を分ける） */
 const BOOK_GROUPS: { key: string; label: string; note?: string }[] = [
@@ -135,6 +135,7 @@ function BookShelf({ items }: { items: Book[] }) {
               </span>
             )}
             <b>{title}</b>
+            {b.part && <em className="bk-part">{b.part}</em>}
             <small>
               {b.year ? `${b.year.slice(0, 4)}　` : ''}
               {b.publisher}

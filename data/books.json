@@ -229,7 +229,8 @@
     "isbn": "9784344041592",
     "amazon": "https://www.amazon.co.jp/dp/4344041593",
     "url": "https://www.amazon.co.jp/dp/4344041593",
-    "img": "/img/books2/chatgpt-taizen.webp"
+    "img": "/img/books2/chatgpt-taizen.webp",
+    "part": "「TECHNIQUE 8 医師×ChatGPT」を担当"
    },
    {
     "title": "歯科オンライン診療の現在：ニューノーマル時代の診療スタイル",
@@ -258,16 +259,18 @@
     "year": "2010",
     "isbn": "9784840431934",
     "amazon": "https://www.amazon.co.jp/dp/4840431930",
-    "img": "/img/books2/tengan100.webp"
+    "img": "/img/books2/tengan100.webp",
+    "part": "「角膜感染症によく使用される点眼薬」を担当"
    },
    {
-    "title": "ES NOW 12 眼科手術のトラブルシューティング（「翼状片手術」を横井則彦と共著）",
+    "title": "ES NOW 12 眼科手術のトラブルシューティング",
     "role": "共著",
     "publisher": "メジカルビュー社",
     "year": "2012",
     "isbn": "9784758310864",
     "amazon": "https://www.amazon.co.jp/dp/4758310866",
-    "img": "/img/books2/esnow12.webp"
+    "img": "/img/books2/esnow12.webp",
+    "part": "「翼状片手術」を担当（横井則彦と）"
    },
    {
     "title": "専門医のための眼科診療クオリファイ ドライアイスペシャリストへの道（横井則彦 編）",
@@ -285,7 +288,8 @@
     "year": "2014",
     "isbn": "9784260020374",
     "amazon": "https://www.amazon.co.jp/dp/4260020374",
-    "img": "/img/books2/expert-refractive.webp"
+    "img": "/img/books2/expert-refractive.webp",
+    "part": "「角膜内リング」を担当"
    }
   ]
  },
