@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { Mark, ModeSwitch } from '@/components/Chrome';
+import { Entrance } from '@/components/Entrance';
+import { Island } from '@/components/Island';
 
 export const metadata: Metadata = { title: 'あそびば' };
 
@@ -122,6 +124,7 @@ const TITLE = [
 export default function PlayPage() {
   return (
     <div className="play">
+      <Entrance />
       <div className="clouds" aria-hidden>
         <Cloud x="6%" y={130} s={9} />
         <Cloud x="78%" y={110} s={7} />
@@ -158,7 +161,10 @@ export default function PlayPage() {
             ))}
           </h1>
           <p className="p-lead">音楽をつくる。ゲームをつくる。これから、ハンカチや服もつくる。医師・医療戦略家の加藤浩晃が、しごとの合間に「つくって遊ぶ」場所です。</p>
-          <p className="bubble">どれから あそぶ？</p>
+          <div className="island-wrap">
+            <Island />
+          </div>
+          <p className="bubble">建物をおすと、そのステージへ。どれから あそぶ？</p>
         </section>
 
         <section className="wrap shelves">
