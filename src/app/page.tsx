@@ -252,7 +252,7 @@ export default function Home() {
         {/* 実績 */}
         <section className="sec c-blue" id="works">
           <div className="wrap">
-            <Chapter en="WORKS" title="実績・活動" lead="医療現場・制度・ビジネスの3つの視点から、日本初となる事業を形にしてきました。" />
+            <Chapter en="WORKS" title="実績・活動" lead="医療の課題を見つけるだけでなく、制度に沿って続けられる事業の形まで考える。医療現場・制度・ビジネスの3つの視点から、日本初となる事業を形にしてきました。" />
             <ol className="hl">
               {HIGHLIGHTS.map((h) => (
                 <li key={h.t}>

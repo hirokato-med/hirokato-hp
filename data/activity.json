@@ -1646,6 +1646,14 @@
    "img": "/img/site/1718604911.jpg",
    "media": "NHK BS",
    "kind": "TV・VIDEO"
+  },
+  {
+   "date": "2015.06.11",
+   "title": "CareNeTV「診療よろず相談TV シーズンII」第11回「知っておきたい眼科診療」に回答者として出演しました。",
+   "url": "https://www.carenet.com/report/yorozu/cg001159_11.html",
+   "img": "/img/books2/dvd-koredake.webp",
+   "media": "ケアネット",
+   "kind": "TV・VIDEO"
   }
  ],
  "web": [
@@ -1743,6 +1751,14 @@
    "url": "https://bookplus.nikkei.com/atcl/column/032900009/052800953/",
    "img": "/img/media/cd3253b0142b.webp",
    "media": "日経BOOKプラス",
+   "kind": "WEB"
+  },
+  {
+   "date": "2025.02.11",
+   "title": "医療スタートアップこそ“儲かる”視点を。医師起業家・加藤浩晃氏が伝えたいこと",
+   "url": "https://beyondnextventures.com/jp/media/interview-hiroaki-kato",
+   "img": "/img/media/bnv-20250211.webp",
+   "media": "Beyond Next Ventures",
    "kind": "WEB"
   },
   {
