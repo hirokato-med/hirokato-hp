@@ -186,14 +186,12 @@ export default function PlayPage() {
               </span>
             ))}
           </h1>
-          <p className="p-lead">医師・医療戦略家の加藤浩晃は、つくるのが好きです。いちばん好きなのはドット絵。目標は、ドット絵アーティストになること。ほかにも曲やゲームをつくり、これからハンカチや服もつくります。仕事のページでは見えない、もうひとつの顔です。</p>
+          <p className="p-lead">医師・医療戦略家の加藤浩晃は、つくるのが好きです。ドット絵を描き、曲やゲームをつくり、これからハンカチや服もつくります。仕事のページでは見えない、もうひとつの顔です。</p>
         </section>
 
-        <section className="wrap gallery" id="dotart-works" aria-label="ドット絵の作品">
+        <section className="wrap gallery" id="dotart-works" aria-label="WORKS">
           <div className="g-head">
-            <span className="g-kick">DOT ART</span>
-            <h2>ドット絵</h2>
-            <p>小さな四角を、すき間をあけて並べる。ピンク・黄・水色・黄緑・オレンジの5色で描くのが、加藤浩晃のドット絵です。『スナック加藤』のロゴから始まり、新作は北斎の大波の向こうに未来の街を描いた一枚。絵には、かならず桜を描きこみます。目標は、ドット絵アーティスト。</p>
+            <h2>WORKS</h2>
           </div>
           <div className="g-grid">
             {WORKS.map((w) => (
