@@ -1,0 +1,50 @@
+{
+ "proposals": [
+  {
+   "date": "2026.06.03",
+   "org": "東京大学応用資本市場研究センター フラッシュレポート第2号",
+   "title": "医療機器・SaMDスタートアップのIPOを阻む構造的課題 ～革新的な医療機器開発スタートアップ企業の上場促進に向けて～",
+   "role": "フェローとしてまとめ、兜倶楽部で報道関係者に説明",
+   "url": "https://utcmr.jp/publications/flashreport-2026-6-3",
+   "img": "/img/policy/utcmr-flash2.webp"
+  },
+  {
+   "date": "2025.12.17",
+   "org": "医師による提言（沖山翔・加藤浩晃）",
+   "title": "生成AIネイティブ時代における「医療DXビジョン2040」の提案",
+   "role": "沖山翔さんと共同で提言し、厚生労働記者クラブで会見",
+   "url": "https://www.m3.com/news/iryoishin/1312063",
+   "img": "/img/media/m3-iryodx2040.webp"
+  },
+  {
+   "date": "2023.11.20",
+   "org": "内閣府 規制改革推進会議 健康・医療・介護WG（日本医療ベンチャー協会 提出資料）",
+   "title": "オンライン診療のさらなる活用に向けて（精神科のオンライン診療の評価など）",
+   "role": "日本医療ベンチャー協会 理事",
+   "url": "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/wg/2310_04medical/231120/medical01_02_04.pdf",
+   "img": "/img/policy/kisei-20231120.webp"
+  },
+  {
+   "date": "2017.10.10",
+   "org": "内閣府 規制改革推進会議 医療・介護WG（日本医療ベンチャー協会 提出資料）",
+   "title": "遠隔診療に関連した制度課題の報告",
+   "role": "日本医療ベンチャー協会 理事として報告",
+   "url": "https://www8.cao.go.jp/kisei-kaikaku/suishin/meeting/wg/iryou/20171010/171010iryou01.pdf",
+   "img": "/img/policy/kisei-20171010.webp"
+  }
+ ],
+ "reports": [
+  {
+   "date": "2024",
+   "title": "厚生労働科学研究「プログラムの医療機器該当性に関するガイドライン改定に向けた研究」総合研究報告書",
+   "role": "研究協力者",
+   "url": "https://mhlw-grants.niph.go.jp/system/files/download_pdf/2023/202324012B.pdf"
+  },
+  {
+   "date": "2022.03",
+   "title": "厚生労働科学研究「国際整合性を踏まえたプログラムの医療機器該当性に係る論点抽出のための研究」総括研究報告書",
+   "role": "研究協力者",
+   "url": "https://mhlw-grants.niph.go.jp/system/files/download_pdf/2021/202106022A.pdf"
+  }
+ ]
+}

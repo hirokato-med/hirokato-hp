@@ -49,4 +49,5 @@
 - data/site.json：今の hiroakikato.jp から写した実績・講演・メディア・公職（講演・メディアは2025年7月まで）
 - data/books.json：著書（featured＝表紙で見せる本、all＝版ちがいを含む一覧）。data/activity.json：講演・動画・Web・連載・雑誌。data/press.json：執筆講演実績一覧PDF（2024-06-18）の「B. 学術誌・メディア」165件の書き起こし
 - 講演は Google ドライブ「講演会・セミナー・講義 開催履歴」（スプレッドシート）とも照らし合わせる。メール・ドライブなど非公開の URL は載せない。
+- data/policy.json：政策提言（proposals：本人が著者・提言者・説明者として名前が出ているもの。表紙つき）と、研究協力者として関わった報告書（reports）。トップの「政策提言・公職」の欄に出す。
 - data/feed.json：ビルドの前に scripts/sync.mjs が取り込む（医療4.0 の「医療DXの最前線」と note の新着）

@@ -155,6 +155,8 @@ function BookShelf({ items }: { items: Book[] }) {
 type Series = { media: string; count?: number; countLabel?: string; from: string; to: string; latest: { date: string; title: string; url: string | null }; img?: string | null };
 type Press = { no: number; authors: string; title: string; source: string; vol: string; year: string; url: string };
 type Ichu = { no: number; title: string; authors: string; source: string; date: string; kind: string };
+type Policy = { proposals: { date: string; org: string; title: string; role: string; url?: string; img?: string }[]; reports: { date: string; title: string; role: string; url?: string }[] };
+const policy: Policy = JSON.parse(readFileSync(join(process.cwd(), 'data', 'policy.json'), 'utf8'));
 const ichushi: Ichu[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'ichushi.json'), 'utf8'));
 const press: Press[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'press.json'), 'utf8'));
 const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[]; articles: { date: string; title: string; media: string; img?: string | null; logo?: boolean }[]; episodes: { series: string; items: { date: string; title: string; url: string }[] }[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
@@ -539,7 +541,39 @@ export default function Home() {
         {/* 公職 */}
         <section className="sec c-red" id="public">
           <div className="wrap">
-            <Chapter en="PUBLIC SERVICE" title="公職・委員" lead="国の研究班や学会、業界団体で、制度づくりと政策提案に関わっています。" />
+            <Chapter en="POLICY" title="政策提言・公職" lead="政策提言をまとめ、国の会議で制度の課題を伝えてきました。国の研究班や学会、業界団体で、制度づくりにも関わっています。" />
+            <h3 className="sub-h">政策提言</h3>
+            <ul className="policy">
+              {policy.proposals.map((x) => {
+                const inner = (
+                  <>
+                    <span className="pl-img">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      {x.img && <img src={img(x.img)!} alt="" loading="lazy" />}
+                    </span>
+                    <span className="pl-body">
+                      <time>{x.date}</time>
+                      <b>{x.title}</b>
+                      <small>{x.org}</small>
+                      <em>{x.role}</em>
+                    </span>
+                  </>
+                );
+                return <li key={x.title}>{x.url ? <a href={x.url}>{inner}</a> : <div>{inner}</div>}</li>;
+              })}
+            </ul>
+            <ul className="policy-reports">
+              {policy.reports.map((x) => (
+                <li key={x.title}>
+                  <time>{x.date}</time>
+                  <span>
+                    {x.url ? <a href={x.url}>{x.title}</a> : x.title}
+                    <small>{x.role}</small>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <h3 className="sub-h">公職・委員</h3>
             <div className="gy-cards">
               {s.gyosei.map((g) => (
                 <div key={g.text}>
