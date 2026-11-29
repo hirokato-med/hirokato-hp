@@ -90,6 +90,7 @@ const GAMES: Work[] = [
     d: '開業の資金を借り、場所と専門を選び、患者さんがなかなか来ない時期を乗り越えながら、クリニックの経営を続けていくゲーム。',
     href: 'https://www.youtube.com/watch?v=Gd2lPEl2BVU',
     hrefLabel: 'YouTube でプレイ動画を見る',
+    blur: true,
   },
   {
     src: '/img/creative/clinic-game-guide.webp',
@@ -99,16 +100,18 @@ const GAMES: Work[] = [
     meta: '遊び方ガイド',
     href: 'https://www.youtube.com/watch?v=mlvyMO4q-8s',
     hrefLabel: 'YouTube で遊び方を見る',
+    blur: true,
   },
   {
     src: '/img/creative/sengoku-chiryaku.webp',
-    w: 1500,
-    h: 1000,
+    w: 793,
+    h: 1910,
     t: '戦国知略',
     meta: '歴史合戦シミュレーション',
     d: '戦国から明治・昭和まで、日本の合戦を知略で戦う歴史シミュレーション。スマホで遊べます。ヘルスケアビジネス研究会の講演にあわせてつくりました。',
     href: 'https://claude.ai/artifact/Rk3sFaN5PZoaVVtn9Xtj8R',
     hrefLabel: '遊んでみる',
+    blur: true,
   },
 ];
 

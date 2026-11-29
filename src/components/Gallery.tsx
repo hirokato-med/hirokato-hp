@@ -16,6 +16,8 @@ export type Work = {
   hrefLabel?: string;
   /** 写真の中身を切らずに見せる（グッズの写真など） */
   contain?: boolean;
+  /** 切らずに全体を見せ、余白は同じ画像をぼかして埋める（ゲームの画面など） */
+  blur?: boolean;
 };
 
 /** 作品を小さめのカードで並べ、押すと大きく見られる */
@@ -46,7 +48,10 @@ export function Gallery({ works, base, cols = 3 }: { works: Work[]; base: string
         {works.map((x, i) => (
           <li key={x.src}>
             <button type="button" className="gl-card" onClick={() => setOpen(i)} aria-label={`${x.t} を大きく見る`}>
-              <span className={`gl-img${x.contain ? ' contain' : ''}`}>
+              <span
+                className={`gl-img${x.contain ? ' contain' : ''}${x.blur ? ' blur' : ''}`}
+                style={x.blur ? ({ '--bg': `url("${base}${x.src}")` } as React.CSSProperties) : undefined}
+              >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={`${base}${x.src}`} alt="" width={x.w} height={x.h} loading="lazy" />
               </span>
