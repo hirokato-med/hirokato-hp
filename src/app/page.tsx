@@ -542,7 +542,7 @@ export default function Home() {
         <section className="sec c-red" id="public">
           <div className="wrap">
             <Chapter en="POLICY" title="政策提言・公職" lead="政策提言をまとめ、国の会議で制度の課題を伝えてきました。国の研究班や学会、業界団体で、制度づくりにも関わっています。" />
-            <h3 className="sub-h">制度につながったこと</h3>
+            <h3 className="sub-h">制度づくりに関わったこと</h3>
             <ol className="outcomes">
               {policy.outcomes.map((x) => (
                 <li key={x.title}>
