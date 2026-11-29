@@ -24,6 +24,10 @@
      "/img/books2/iryo40.webp"
     ],
     [
+     "医療4.0 実践編",
+     "/img/books2/iryo40jissen.webp"
+    ],
+    [
      "0次予防から始まる健康国家戦略",
      "/img/books2/zero.webp"
     ]
@@ -49,8 +53,12 @@
      "/img/books2/dht2023.webp"
     ],
     [
-     "医療4.0 実践編",
-     "/img/books2/iryo40jissen.webp"
+     "デジタルヘルストレンド2022",
+     "/img/books2/dht2022.webp"
+    ],
+    [
+     "デジタルヘルストレンド2021",
+     "/img/books2/dht2021.webp"
     ]
    ]
   },
@@ -71,6 +79,10 @@
     [
      "医療と算盤",
      "/img/books2/soroban.webp"
+    ],
+    [
+     "医療×起業",
+     "/img/books2/kigyo.webp"
     ]
    ]
   },
@@ -115,6 +127,10 @@
     [
      "指導医のための医学教育学（共著）",
      "/img/books2/shidoui-igakukyoiku.webp"
+    ],
+    [
+     "医療者のための情報発信（共著）",
+     "/img/books2/iryosha-hasshin.webp"
     ]
    ]
   }
