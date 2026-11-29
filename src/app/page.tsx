@@ -155,6 +155,8 @@ function BookShelf({ items }: { items: Book[] }) {
 type Series = { media: string; count?: number; countLabel?: string; from: string; to: string; latest: { date: string; title: string; url: string | null }; img?: string | null };
 type Press = { no: number; authors: string; title: string; source: string; vol: string; year: string; url: string };
 type Ichu = { no: number; title: string; authors: string; source: string; date: string; kind: string };
+type Themes = { intro: string; themes: { t: string; sub: string; d: string; talks: string[]; books: string[][] }[] };
+const themes: Themes = JSON.parse(readFileSync(join(process.cwd(), 'data', 'themes.json'), 'utf8'));
 type Policy = { committees: { years: string; org: string; name: string; role: string; out: string; url?: string }[]; outcomes: { year: string; title: string; text: string }[]; proposals: { date: string; org: string; title: string; role: string; url?: string; img?: string }[]; reports: { date: string; title: string; role: string; url?: string }[] };
 const policy: Policy = JSON.parse(readFileSync(join(process.cwd(), 'data', 'policy.json'), 'utf8'));
 const ichushi: Ichu[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'ichushi.json'), 'utf8'));
@@ -351,6 +353,41 @@ export default function Home() {
         <section className="sec c-green" id="media">
           <div className="wrap">
             <Chapter en="LECTURE" title="講演・登壇" lead={`学会・大学・官公庁・企業での講演、モデレーター。${act.lectures.length}件（新しい順）。`} more={{ href: s.profile.pdf, label: '執筆・講演 実績一覧（PDF）' }} />
+            <h3 className="sub-h">講演テーマ</h3>
+            <p className="th-intro">{themes.intro}</p>
+            <ol className="themes">
+              {themes.themes.map((x, i) => (
+                <li key={x.t}>
+                  <div className="th-head">
+                    <span className="th-no">{String(i + 1).padStart(2, '0')}</span>
+                    <h4>
+                      {x.t}
+                      {x.sub && <small>{x.sub}</small>}
+                    </h4>
+                    <p>{x.d}</p>
+                  </div>
+                  <div className="th-body">
+                    <ul className="th-talks">
+                      {x.talks.map((k) => (
+                        <li key={k}>{k}</li>
+                      ))}
+                    </ul>
+                    {x.books.length > 0 && (
+                      <div className="th-books">
+                        {x.books.map(([n, src]) => (
+                          // eslint-disable-next-line @next/next/no-img-element
+                          <img key={n} src={img(src)!} alt={n} title={n} loading="lazy" />
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <p className="th-cta">
+              <a href={`${base}/contact/?type=講演`}>講演のご依頼・ご相談はこちら →</a>
+            </p>
+            <h3 className="sub-h">講演の実績</h3>
             <MoreList items={act.lectures} />
           </div>
         </section>
