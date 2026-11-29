@@ -155,7 +155,7 @@ function BookShelf({ items }: { items: Book[] }) {
 type Series = { media: string; count?: number; countLabel?: string; from: string; to: string; latest: { date: string; title: string; url: string | null }; img?: string | null };
 type Press = { no: number; authors: string; title: string; source: string; vol: string; year: string; url: string };
 type Ichu = { no: number; title: string; authors: string; source: string; date: string; kind: string };
-type Policy = { outcomes: { year: string; title: string; text: string }[]; proposals: { date: string; org: string; title: string; role: string; url?: string; img?: string }[]; reports: { date: string; title: string; role: string; url?: string }[] };
+type Policy = { committees: { years: string; org: string; name: string; role: string; out: string; url?: string }[]; outcomes: { year: string; title: string; text: string }[]; proposals: { date: string; org: string; title: string; role: string; url?: string; img?: string }[]; reports: { date: string; title: string; role: string; url?: string }[] };
 const policy: Policy = JSON.parse(readFileSync(join(process.cwd(), 'data', 'policy.json'), 'utf8'));
 const ichushi: Ichu[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'ichushi.json'), 'utf8'));
 const press: Press[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'press.json'), 'utf8'));
@@ -580,6 +580,20 @@ export default function Home() {
                     {x.url ? <a href={x.url}>{x.title}</a> : x.title}
                     <small>{x.role}</small>
                   </span>
+                </li>
+              ))}
+            </ul>
+            <h3 className="sub-h">主に関わってきた委員会</h3>
+            <ul className="committees">
+              {policy.committees.map((x) => (
+                <li key={x.name}>
+                  <span className="cm-top">
+                    <time>{x.years}</time>
+                    <em>{x.role}</em>
+                  </span>
+                  <small>{x.org}</small>
+                  <b>{x.name}</b>
+                  <p>{x.url ? <a href={x.url}>{x.out} →</a> : x.out}</p>
                 </li>
               ))}
             </ul>
