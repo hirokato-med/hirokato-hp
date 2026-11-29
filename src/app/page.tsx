@@ -51,7 +51,7 @@ function Cards({ items, n, sm }: { items: Item[]; n: number; sm?: boolean }) {
             ) : (
               <span className="mc-img mc-text" aria-hidden>
                 <small>{x.kind ?? ''}</small>
-                <b>{x.media ?? year ?? ''}</b>
+                <b>{x.media ?? (x.date ? x.date.slice(5) : '')}</b>
               </span>
             )}
             <span className="mc-meta">
@@ -69,15 +69,17 @@ function Cards({ items, n, sm }: { items: Item[]; n: number; sm?: boolean }) {
 }
 
 /** 最初の n 件を見せ、残りは「もっと見る」で開く（今のサイトの掲載分はすべて載せる） */
-/** 件数が多い欄（講演）：画像のある新しい n 件をカードで見せ、残りはすべて一覧で開く */
-function MoreList({ items, n }: { items: Item[]; n: number }) {
-  const top = items.filter((x) => x.img || x.kind === '予定').slice(0, n);
+/** 件数が多い欄（講演）：いちばん新しい年はすべてカードで見せ、それより前は一覧で開く */
+function MoreList({ items }: { items: Item[] }) {
+  // いちばん新しい年は、写真のない回もふくめてすべてカードで見せる（飛び飛びにしない）
+  const y = items.find((x) => x.kind !== '予定')?.date?.slice(0, 4) ?? '';
+  const top = items.filter((x) => (x.date ?? '') >= y);
   const rest = items.filter((x) => !top.includes(x));
   return (
     <>
-      <Cards items={top} n={n} sm />
+      <Cards items={top} n={top.length} sm />
       <details className="more">
-        <summary>ほか {rest.length} 件を見る（新しい順）</summary>
+        <summary>{Number(y) - 1}年以前の {rest.length} 件を見る（新しい順）</summary>
         <ol className="press-list">
           {rest.map((x) => (
             <li key={(x.date ?? '') + x.title}>
@@ -347,7 +349,7 @@ export default function Home() {
         <section className="sec c-green" id="media">
           <div className="wrap">
             <Chapter en="LECTURE" title="講演・登壇" lead={`学会・大学・官公庁・企業での講演、モデレーター。${act.lectures.length}件（新しい順）。`} more={{ href: s.profile.pdf, label: '執筆・講演 実績一覧（PDF）' }} />
-            <MoreList items={act.lectures} n={8} />
+            <MoreList items={act.lectures} />
           </div>
         </section>
 
