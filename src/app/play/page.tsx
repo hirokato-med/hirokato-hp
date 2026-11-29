@@ -100,6 +100,16 @@ const GAMES: Work[] = [
     href: 'https://www.youtube.com/watch?v=mlvyMO4q-8s',
     hrefLabel: 'YouTube で遊び方を見る',
   },
+  {
+    src: '/img/creative/sengoku-chiryaku.webp',
+    w: 1280,
+    h: 720,
+    t: '戦国知略',
+    meta: '歴史合戦シミュレーション',
+    d: '戦国から明治・昭和まで、日本の合戦を知略で戦う歴史シミュレーション。スマホで遊べます。ヘルスケアビジネス研究会の講演にあわせてつくりました。',
+    href: 'https://claude.ai/artifact/Rk3sFaN5PZoaVVtn9Xtj8R',
+    hrefLabel: '遊んでみる',
+  },
 ];
 
 const NAV = [
@@ -209,12 +219,6 @@ export default function PlayPage() {
         <section className="wrap c-sec" id="game">
           <SecHead en="GAME" jp="ゲーム" c="#5ccc78" />
           <Gallery works={GAMES} base={base} cols={3} />
-          <ul className="nexts">
-            <li>
-              <b>戦国知略</b>
-              <span>ヘルスケアビジネス研究会の講演にあわせて、つくっています。</span>
-            </li>
-          </ul>
         </section>
 
         {/* 作家ステートメント（本人の文。手を入れない） */}
