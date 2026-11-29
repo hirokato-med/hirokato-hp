@@ -557,9 +557,9 @@ export default function Home() {
               {policy.proposals.map((x) => {
                 const inner = (
                   <>
-                    <span className="pl-img">
+                    <span className={x.img ? 'pl-img' : 'pl-img pl-text'}>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      {x.img && <img src={img(x.img)!} alt="" loading="lazy" />}
+                      {x.img ? <img src={img(x.img)!} alt="" loading="lazy" /> : <b>{x.title}</b>}
                     </span>
                     <span className="pl-body">
                       <time>{x.date}</time>

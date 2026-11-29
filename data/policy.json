@@ -53,6 +53,29 @@
    "img": "/img/policy/kisei-20231120.webp"
   },
   {
+   "date": "2020.08",
+   "org": "医療機器センター（医療機器産業研究所）AI・デジタルヘルス研究会",
+   "title": "デジタルヘルスの進歩を見据えた医療技術の保険償還のあり方に関する研究会からの提言",
+   "role": "研究会委員として提言をまとめる",
+   "url": "https://www.jaame.or.jp/mdsi/pdf/activity/final-report202009.pdf",
+   "img": "/img/policy/jaame-digitalhealth-202008.webp"
+  },
+  {
+   "date": "2018.12",
+   "org": "遠隔精神科医療手引書策定タスクフォース",
+   "title": "精神科領域における遠隔（オンライン）診療のための手引書",
+   "role": "法律・運営ワーキンググループ委員として作成に参加",
+   "url": "https://www.m3.com/news/open/iryoishin/650148"
+  },
+  {
+   "date": "2018.03.27",
+   "org": "日本医療ベンチャー協会",
+   "title": "オンライン診療の実態に関するアンケート結果",
+   "role": "理事として調査結果をまとめ、説明",
+   "url": "https://www8.cao.go.jp/kisei-kaikaku/suishin/meeting/discussion/180327/180327discussion05.pdf",
+   "img": "/img/policy/jmva-survey-20180327.webp"
+  },
+  {
    "date": "2017.10.10",
    "org": "日本医療ベンチャー協会",
    "title": "遠隔診療に関連した制度課題の報告",
@@ -73,6 +96,12 @@
    "title": "厚生労働科学研究「国際整合性を踏まえたプログラムの医療機器該当性に係る論点抽出のための研究」総括研究報告書",
    "role": "研究協力者",
    "url": "https://mhlw-grants.niph.go.jp/system/files/download_pdf/2021/202106022A.pdf"
+  },
+  {
+   "date": "2018.04",
+   "title": "厚生労働科学特別研究事業「情報通信機器を用いた診療についてのルール整備に向けた研究」総括研究報告書",
+   "role": "研究協力者",
+   "url": "https://mhlw-grants.niph.go.jp/system/files/download_pdf/2017/201706034A.pdf"
   }
  ],
  "outcomes": [
