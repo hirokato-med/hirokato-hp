@@ -31,7 +31,7 @@
    "date": "2026.11.20",
    "title": "東京科学大学 医学科1年生「医学導入」で講義しました。",
    "url": null,
-   "img": null,
+   "img": "/img/lectures/20261120-3.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -40,7 +40,7 @@
    "date": "2026.11.15",
    "title": "一橋大学 社会連携プログラム 第9回医療経済短期集中コース 特別講義2「医療AI・DXの社会実装とスタートアップ― 医療経済・制度・現場をつなぐ実践知 ―」を実施しました。",
    "url": null,
-   "img": null,
+   "img": "/img/lectures/20261115-4.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -49,7 +49,7 @@
    "date": "2026.11.05",
    "title": "PwC コンサルティング合同会社 主催セミナー スマートウェルネスをテーマとしたセミナーに登壇しました。",
    "url": null,
-   "img": null,
+   "img": "/img/lectures/20261105-5.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -58,7 +58,7 @@
    "date": "2026.11.02",
    "title": "東京科学大学大学院 MMA「医工連携政策論」で「SaMD（プログラム医療機器）開発の実践〜インフルエンザAI検査機器の開発〜」を講義しました。",
    "url": null,
-   "img": null,
+   "img": "/img/lectures/20261102-6.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -67,7 +67,7 @@
    "date": "2026.10.29",
    "title": "第15回 日本精神科医学会学術 シンポジウム１ 改定が描く精神科病院の “未来予想図 AIと制度が可能にする新しい病院モデル に登壇に登壇しました。",
    "url": "https://www.niicon.jp/japh15/pg866.html",
-   "img": null,
+   "img": "/img/lectures/20261029-7.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -76,7 +76,7 @@
    "date": "2026.09.26",
    "title": "第26回日本メンズヘルス医学会（山口）のシンポジウム「メンズヘルスアップデート2026」で、「テクノロジーと制度からみたメンズヘルス医学アップデート2026」というテーマで講演しました。",
    "url": "https://www.c-linkage.co.jp/menshealth26/doc/program.pdf",
-   "img": null,
+   "img": "/img/lectures/20260926-8.webp",
    "media": "日本メンズヘルス医学会（第26回、会長 白石晃司）",
    "kind": "LECTURE",
    "plan": false
@@ -94,7 +94,7 @@
    "date": "2026.09.02",
    "title": "日本経営学会 第100回大会（早稲田大学）で、「イノベーションの40年の長期停滞と解消の動的プロセス：日本におけるピル承認過程の分析」という研究報告をしました。",
    "url": "https://keiei-gakkai.jp/wp-content/uploads/2026/07/2608program100_260818.pdf",
-   "img": null,
+   "img": "/img/lectures/20260902-10.webp",
    "media": "日本経営学会",
    "kind": "LECTURE",
    "plan": false
@@ -103,7 +103,7 @@
    "date": "2026.08.03",
    "title": "名古屋工業大学 講義 医学工学デザイン特論を実施しました。",
    "url": null,
-   "img": null,
+   "img": "/img/lectures/20260803-11.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -112,7 +112,7 @@
    "date": "2026.07.15",
    "title": "横浜市立大学大学院 医学研究科「臨床研究入門２」を実施しました。",
    "url": null,
-   "img": null,
+   "img": "/img/lectures/20260715-12.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -121,17 +121,8 @@
    "date": "2026.06.27",
    "title": "第26回日本抗加齢医学会総会で、会長企画シンポジウムのAIプログラムを企画し、座長を務めました。",
    "url": "https://hiroakikato.substack.com/p/628oura-ring-5",
-   "img": null,
+   "img": "/img/lectures/20260627-13.webp",
    "media": "日本抗加齢医学会（第26回総会、パシフィコ横浜ノース）",
-   "kind": "LECTURE",
-   "plan": false
-  },
-  {
-   "date": "2026.06.24",
-   "title": "万博 JMVA 講演 基調講演＆モデレーターとして登壇しました。",
-   "url": null,
-   "img": null,
-   "media": null,
    "kind": "LECTURE",
    "plan": false
   },
@@ -139,7 +130,7 @@
    "date": "2026.06.05",
    "title": "母校の浜松医科大学で、学生向けに「2040年における医療の未来予想図」というテーマで講義をしました。",
    "url": "https://hiroakikato.substack.com/p/65",
-   "img": null,
+   "img": "/img/lectures/20260605-15.webp",
    "media": "浜松医科大学",
    "kind": "LECTURE",
    "plan": false
@@ -148,7 +139,7 @@
    "date": "2026.06.04",
    "title": "公立小松大学 「人類の持続的発展の科学」 題目「 持続的社会と医療DX」を実施しました。",
    "url": null,
-   "img": null,
+   "img": "/img/lectures/20260604-16.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -166,7 +157,7 @@
    "date": "2026.05.18",
    "title": "東京慈恵医科大学 講義（第1回）題目：「情報社会における医学・医療」ユニット（第1回）Society5.0時代の医療DXの取り組みを実施しました。",
    "url": null,
-   "img": null,
+   "img": "/img/lectures/20260518-18.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -184,7 +175,7 @@
    "date": "2026.03.15",
    "title": "日本ヘルスケアイノベーション学会を設立し、第1回学術大会を開催しました。",
    "url": "https://x.com/HiroakiKato/status/2033008659979186372",
-   "img": null,
+   "img": "/img/lectures/20260315-20.webp",
    "media": "日本ヘルスケアイノベーション学会",
    "kind": "LECTURE",
    "plan": false
@@ -202,7 +193,7 @@
    "date": "2026.02.28",
    "title": "静岡社会健康医学大学院大学の社会人専門講座「SWING2026」（医療・ヘルスケア・介護の産官学連携）に登壇しました。",
    "url": "https://s-sph.ac.jp/news/sph-474.html",
-   "img": null,
+   "img": "/img/lectures/20260228-22.webp",
    "media": "静岡社会健康医学大学院大学",
    "kind": "LECTURE",
    "plan": false
@@ -211,7 +202,7 @@
    "date": "2026.02.19",
    "title": "財務省 財務総合政策研究所のランチミーティングで、「医療2040：『0次予防』〜2040年の医療・ヘルスケア市場の展望と戦略的アプローチ〜」というテーマで講演しました。",
    "url": "https://www.mof.go.jp/pri/research/seminar/fy2025/lm20260219.pdf",
-   "img": null,
+   "img": "/img/lectures/20260219-23.webp",
    "media": "財務省 財務総合政策研究所",
    "kind": "LECTURE",
    "plan": false
@@ -220,7 +211,7 @@
    "date": "2026.02.01",
    "title": "健康経営専門医機構 新春研究会 「職域医療と健康経営」 に登壇しました。",
    "url": "https://www.link-j.org/member_event/article-50430.html",
-   "img": null,
+   "img": "/img/lectures/20260201-24.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
@@ -229,7 +220,7 @@
    "date": "2026.01.16",
    "title": "UBS（ユニバーサル・ビジネス・ソリューションズ株式会社） 講演 「医療DXビジョン2040～健保組合の役割はどう変わるのか～」 に登壇しました。",
    "url": null,
-   "img": null,
+   "img": "/img/lectures/20260116-25.webp",
    "media": null,
    "kind": "LECTURE",
    "plan": false
