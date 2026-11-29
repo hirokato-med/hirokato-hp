@@ -296,12 +296,6 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <h3 className="sub-h">そのほかの実績</h3>
-            <ul className="more-list">
-              {s.result_more.map((r) => (
-                <li key={r.text}>{r.url ? <a href={r.url}>{r.text}</a> : r.text}</li>
-              ))}
-            </ul>
             <a className="pdf-link" href={img(s.profile.pdf)!}>
               執筆・講演 実績一覧（PDF）→
             </a>
@@ -311,7 +305,7 @@ export default function Home() {
         {/* 著書（data/books.json。押すと Amazon へ） */}
         <section className="sec c-teal" id="books">
           <div className="wrap">
-            <Chapter en="BOOKS" title="著書" lead={`『医療4.0』から『0次予防から始まる健康国家戦略』まで。単著と共著をあわせて ${books.all.length} 冊（版ちがいを含む）。表紙を押すと Amazon のページへ。`} />
+            <Chapter en="BOOKS" title="著書" lead={`『医療4.0』から『0次予防から始まる健康国家戦略』まで。単著と共著をあわせて ${books.all.length} 冊（版ちがいを含む）。`} />
             {BOOK_GROUPS.map((g) => (
               <div key={g.key} className="bk-group">
                 <h3 className="sub-h">
