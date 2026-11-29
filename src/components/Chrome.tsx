@@ -98,6 +98,9 @@ export function Footer() {
             <li><a href={LINKS.note}>note</a></li>
             <li><a href={LINKS.youtube}>YouTube 医療ビジネスチャンネル</a></li>
             <li><a href={LINKS.x}>X</a></li>
+            <li><a href={LINKS.voicy}>Voicy</a></li>
+            <li><a href={LINKS.hatena}>はてなブログ</a></li>
+            <li><a href={LINKS.facebook}>Facebook</a></li>
           </ul>
         </div>
       </div>

@@ -807,7 +807,7 @@
   "source": "家庭画報.com",
   "vol": "",
   "year": "2018.9.14",
-  "url": "https://www.kateigaho.com/migaku/31162/"
+  "url": null
  },
  {
   "no": 91,
@@ -834,7 +834,7 @@
   "source": "m3.com",
   "vol": "",
   "year": "2018.11.11",
-  "url": "https://www.m3.com/open/iryoIshin/article/637867/ ; https://www.m3.com/open/iryoIshin/article/638082/?category="
+  "url": "https://www.m3.com/open/iryoIshin/article/637867/"
  },
  {
   "no": 94,
@@ -866,7 +866,7 @@
  {
   "no": 97,
   "authors": "加藤浩晃",
-  "title": "「人生の師との出会い」　加藤浩晃先生　/未来を描く30人の医師のライフストーリー",
+  "title": "「人生の師との出会い」　加藤浩晃先生",
   "source": "医師ラボ",
   "vol": "",
   "year": "2019.02.16",
@@ -879,7 +879,7 @@
   "source": "DMM オンラインサロン",
   "vol": "",
   "year": "2019.04.01",
-  "url": "https://mimir-inc.biz/media/expert/interview_telemedicine1/ ; https://mimir-inc.biz/media/expert/interview_telemedicine2/ ; https://mimir-inc.biz/media/expert/interview_telemedicine3/ ; https://mimir-inc.biz/media/expert/interview_telemedicine4/"
+  "url": "https://mimir-inc.biz/media/expert/interview_telemedicine1/"
  },
  {
   "no": 99,
@@ -915,7 +915,7 @@
   "source": "MOOC – NewsPicksアカデミア☆動画",
   "vol": "",
   "year": "2019.09.05",
-  "url": "https://newspicks.com/academia/moocs/65"
+  "url": null
  },
  {
   "no": 103,
@@ -951,7 +951,7 @@
   "source": "",
   "vol": "",
   "year": "2020.04.03",
-  "url": "https://news.yahoo.co.jp/byline/nakayamayujiro/20200403-00170305/"
+  "url": null
  },
  {
   "no": 107,
@@ -960,7 +960,7 @@
   "source": "内閣府国家戦略特区",
   "vol": "",
   "year": "2020.04.10",
-  "url": "https://www.kantei.go.jp/jp/singi/tiiki/kokusentoc/topic02_2.html"
+  "url": null
  },
  {
   "no": 108,
@@ -987,7 +987,7 @@
   "source": "",
   "vol": "",
   "year": "2020.6.4",
-  "url": "https://news.yahoo.co.jp/articles/014ef90b03f8d2b3386c146798dbed12f3a33dc9"
+  "url": null
  },
  {
   "no": 111,
@@ -1257,7 +1257,7 @@
   "source": "GENOVA",
   "vol": "",
   "year": "2021.08.04",
-  "url": "https://nomoca.net/blog/14720/"
+  "url": null
  },
  {
   "no": 141,
@@ -1320,7 +1320,7 @@
   "source": "アステラス製薬 医療従事者向け情報サイト 医療関連情報 Astellas Square",
   "vol": "",
   "year": "",
-  "url": "https://amn.astellas.jp/medical-information/hcp-square/dx/page04"
+  "url": null
  },
  {
   "no": 148,
@@ -1329,7 +1329,7 @@
   "source": "",
   "vol": "",
   "year": "",
-  "url": "https://www.minnanokaigo.com/news/special/hiroakikato1/ ; https://www.minnanokaigo.com/news/special/hiroakikato2/ ; https://www.minnanokaigo.com/news/special/hiroakikato3/"
+  "url": "https://www.minnanokaigo.com/news/special/hiroakikato1/"
  },
  {
   "no": 149,
@@ -1464,7 +1464,7 @@
   "source": "日経新聞",
   "vol": "",
   "year": "2024.04.06",
-  "url": "https://www.nikkei.com/article/DGXZQOUD261300W4A320C2000000/"
+  "url": null
  },
  {
   "no": 164,
@@ -1482,6 +1482,6 @@
   "source": "日経新聞",
   "vol": "",
   "year": "2024.05.27",
-  "url": "https://www.nikkei.com/article/DGXZQOUD261300W4A320C2000000/"
+  "url": null
  }
 ]
