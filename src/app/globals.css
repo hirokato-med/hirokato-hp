@@ -176,11 +176,13 @@ img { max-width: 100%; display: block; }
 .committees p { margin: auto 0 0; padding-top: 4px; font-size: 12px; line-height: 1.6; color: var(--sub); }
 .committees a { color: inherit; }
 .committees a:hover { color: var(--cc); }
-.th-intro { margin: 0 0 6px; font-size: 15px; font-weight: 700; line-height: 1.9; }
-.themes { list-style: none; margin: 4px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid var(--ink); }
-.themes > li { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px 18px; border-right: 1px solid var(--line); }
+.th-intro { margin: 0 0 2px; font-size: 15px; font-weight: 700; line-height: 1.9; }
+.themes { list-style: none; margin: 4px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 2px solid var(--ink); }
+.themes > li { display: flex; flex-direction: column; gap: 8px; padding: 16px 14px 18px; border-right: 1px solid var(--line); }
 .themes > li:first-child { padding-left: 0; }
 .themes > li:last-child { border-right: 0; padding-right: 0; }
+.th-lead { margin: 0 0 10px; font-size: 13.5px; color: var(--sub); }
+.themes .th-no { font-family: var(--num); font-size: 11px; font-weight: 800; letter-spacing: 0.16em; color: var(--cc); }
 .themes h4 { margin: 0; font-size: 16.5px; font-weight: 900; line-height: 1.45; }
 .th-d { margin: 0; font-size: 12.5px; line-height: 1.75; color: var(--sub); }
 .th-tags { margin: 0; display: flex; flex-wrap: wrap; gap: 4px; }
