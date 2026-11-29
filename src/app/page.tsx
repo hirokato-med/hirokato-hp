@@ -155,6 +155,8 @@ function BookShelf({ items }: { items: Book[] }) {
 type Series = { media: string; count?: number; countLabel?: string; from: string; to: string; latest: { date: string; title: string; url: string | null }; img?: string | null };
 type Press = { no: number; authors: string; title: string; source: string; vol: string; year: string; url: string };
 type Ichu = { no: number; title: string; authors: string; source: string; date: string; kind: string };
+type Salon = { name: string; since: string; lead: string; what: string[][]; for: string[]; facts: string[][]; voices: string[][]; cta: string };
+const salon: Salon = JSON.parse(readFileSync(join(process.cwd(), 'data', 'salon.json'), 'utf8'));
 type Themes = { intro: string; lead: string; groups: { t: string; d: string; tags: string[]; talks: string[]; books: string[][] }[] };
 const themes: Themes = JSON.parse(readFileSync(join(process.cwd(), 'data', 'themes.json'), 'utf8'));
 type Policy = { committees: { years: string; org: string; name: string; role: string; out: string; url?: string }[]; outcomes: { year: string; title: string; text: string }[]; proposals: { date: string; org: string; title: string; role: string; url?: string; img?: string }[]; reports: { date: string; title: string; role: string; url?: string }[] };
@@ -194,6 +196,10 @@ export default function Home() {
                 </span>
                 <i>読む →</i>
               </Link>
+              <p className="hero-cta">
+                <Link href="/contact/?type=講演">講演・取材のご依頼 →</Link>
+                <a href="#salon">ヘルスケアビジネス研究会 →</a>
+              </p>
             </div>
           </div>
         </section>
@@ -219,6 +225,48 @@ export default function Home() {
               {r.t}
             </span>
           ))}
+        </section>
+
+        {/* ヘルスケアビジネス研究会（data/salon.json。文は入会ページの本人の文から） */}
+        <section className="sec salon" id="salon">
+          <div className="wrap">
+            <div className="sl-box">
+              <div className="sl-main">
+                <p className="sl-kicker">主宰する会員制の研究会 ── {salon.since}</p>
+                <h2>{salon.name}</h2>
+                <p className="sl-lead">{salon.lead}</p>
+                <ul className="sl-what">
+                  {salon.what.map(([t, d]) => (
+                    <li key={t}>
+                      <b>{t}</b>
+                      <span>{d}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="sl-for">
+                  <b>こんな方が集まっています</b>
+                  {salon.for.join('／')}
+                </p>
+                <a className="sl-btn" href={LINKS.salon}>
+                  {salon.cta} →
+                </a>
+              </div>
+              <div className="sl-side">
+                {salon.facts.map(([n, t]) => (
+                  <p key={n} className="sl-fact">
+                    <b>{n}</b>
+                    <span>{t}</span>
+                  </p>
+                ))}
+                {salon.voices.map(([v, w]) => (
+                  <blockquote key={v}>
+                    <p>「{v}」</p>
+                    <cite>{w}</cite>
+                  </blockquote>
+                ))}
+              </div>
+            </div>
+          </div>
         </section>
 
         {/* 主宰メディア 医療4.0 */}

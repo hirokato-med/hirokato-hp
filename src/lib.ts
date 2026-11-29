@@ -49,6 +49,7 @@ export const LINKS = {
   newsletter: 'https://hiroakikato.substack.com/',
   note: 'https://note.com/hiroakikato',
   youtube: 'https://www.youtube.com/@digitalhealthch',
+  salon: 'https://lounge.dmm.com/detail/504/',
   voicy: 'https://voicy.jp/channel/1603',
   hatena: 'https://hiroakikato.hatenablog.jp/',
   facebook: 'https://www.facebook.com/hiroaki.kato.161009',
@@ -62,6 +63,6 @@ export const NAV = [
   { href: '/#books', label: '著書' },
   { href: '/#media', label: '講演' },
   { href: '/#press', label: 'メディア' },
+  { href: '/#salon', label: '研究会' },
   { href: '/profile/', label: 'プロフィール' },
-  { href: '/contact/', label: 'お問い合わせ' },
 ];
