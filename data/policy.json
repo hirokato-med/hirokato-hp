@@ -59,6 +59,22 @@
    "img": "/img/policy/kisei-20231120.webp"
   },
   {
+   "date": "2023.03",
+   "org": "経済産業省・AMED 医療機器等開発ガイドライン",
+   "title": "医療・健康分野における行動変容を促す医療機器プログラムに関する開発ガイドライン2023（手引き）",
+   "role": "開発WG委員として作成に参加",
+   "url": "https://www.meti.go.jp/policy/mono_info_service/healthcare/202303.55.pdf",
+   "img": "/img/policy/koudouhenyou-guideline-2023.webp"
+  },
+  {
+   "date": "2021.03",
+   "org": "経済産業省・AMED 医療機器等開発ガイドラインBOOKS #2",
+   "title": "セルフケアを支える機器・ソフトウェア開発の基礎知識（令和2年度版）",
+   "role": "検討委員会委員として作成に参加",
+   "url": "https://md-guidelines.pj.aist.go.jp/wp-content/uploads/2021/03/book02_selfcare_software.pdf",
+   "img": "/img/policy/selfcare-guidebook-2021.webp"
+  },
+  {
    "date": "2020.08",
    "org": "医療機器センター（医療機器産業研究所）AI・デジタルヘルス研究会",
    "title": "デジタルヘルスの進歩を見据えた医療技術の保険償還のあり方に関する研究会からの提言",
@@ -106,7 +122,7 @@
   },
   {
    "date": "2022.03",
-   "title": "厚生労働科学研究「国際整合性を踏まえたプログラムの医療機器該当性に係る論点抽出のための研究」総括研究報告書",
+   "title": "厚生労働科学特別研究事業「国際整合性を踏まえたプログラムの医療機器該当性に係る論点抽出のための研究」総括研究報告書",
    "role": "研究協力者",
    "url": "https://mhlw-grants.niph.go.jp/system/files/download_pdf/2021/202106022A.pdf"
   },
