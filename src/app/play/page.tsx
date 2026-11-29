@@ -74,7 +74,7 @@ const MUSIC = [
 /** グッズ（YouTube番組『スナック加藤』のドット絵） */
 const GOODS: Work[] = [
   { src: '/img/creative/coaster.webp', w: 535, h: 520, t: 'コースター', d: 'グラスのマークと「SNACK KATO」を5色のドットで。', contain: true },
-  { src: '/img/creative/tshirt.webp', w: 1120, h: 810, t: 'Tシャツ', d: '5色のドットで「SNACKKATO」。', contain: true },
+  { src: '/img/creative/tshirt.webp', w: 1400, h: 723, t: 'Tシャツ', d: '5色のドットで「SNACKKATO」。', contain: true },
   { src: '/img/creative/phonecase-iphone.webp', w: 844, h: 1125, t: 'スマホケース', d: '「SNACK KATO」とグラスを、金色のドットで。' },
   { src: '/img/creative/phonecase-hand.webp', w: 900, h: 1318, t: 'スマホケース（できあがり）', d: '透明なケースに、ドットだけが浮かぶように。' },
 ];
