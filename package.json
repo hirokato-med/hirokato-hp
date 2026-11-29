@@ -8,8 +8,18 @@
     "dev": "next dev",
     "prebuild": "node scripts/sync.mjs",
     "build": "next build",
-    "start": "npx serve out"
+    "start": "npx serve out",
+    "jisseki": "node scripts/jisseki.mjs"
   },
-  "dependencies": { "next": "15.5.28", "react": "19.1.1", "react-dom": "19.1.1" },
-  "devDependencies": { "@types/node": "22.15.3", "@types/react": "19.1.8", "@types/react-dom": "19.1.6", "typescript": "5.8.3" }
+  "dependencies": {
+    "next": "15.5.28",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.3",
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "typescript": "5.8.3"
+  }
 }

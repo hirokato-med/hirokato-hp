@@ -302,7 +302,7 @@ export default function Home() {
                 <li key={r.text}>{r.url ? <a href={r.url}>{r.text}</a> : r.text}</li>
               ))}
             </ul>
-            <a className="pdf-link" href={s.profile.pdf}>
+            <a className="pdf-link" href={img(s.profile.pdf)!}>
               執筆・講演 実績一覧（PDF）→
             </a>
           </div>
@@ -352,7 +352,7 @@ export default function Home() {
         {/* 講演（data/activity.json。新しい順） */}
         <section className="sec c-green" id="media">
           <div className="wrap">
-            <Chapter en="LECTURE" title="講演・登壇" lead="学会・大学・官公庁・企業での講演、モデレーター。" more={{ href: s.profile.pdf, label: '執筆・講演 実績一覧（PDF）' }} />
+            <Chapter en="LECTURE" title="講演・登壇" lead="学会・大学・官公庁・企業での講演、モデレーター。" more={{ href: img(s.profile.pdf)!, label: '執筆・講演 実績一覧（PDF）' }} />
             <h3 className="sub-h">講演テーマ</h3>
             <p className="th-intro">{themes.intro}</p>
             <p className="th-lead">{themes.lead}</p>
