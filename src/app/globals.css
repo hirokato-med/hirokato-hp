@@ -160,11 +160,12 @@ img { max-width: 100%; display: block; }
 .sns b { font-size: 11.5px; line-height: 1.5; font-weight: 800; }
 .sns a:hover b { color: var(--cc); }
 .committees + .sub-h, .outcomes + .sub-h { margin-top: 30px; }
-.outcomes { list-style: none; margin: 0 0 8px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.outcomes li { position: relative; padding: 16px 18px 16px 18px; border-radius: 16px; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--cc); }
-.outcomes time { display: block; font-family: var(--num); font-size: 13px; font-weight: 800; color: var(--cc); }
-.outcomes b { display: block; margin: 4px 0 6px; font-size: 15px; line-height: 1.5; font-weight: 900; }
-.outcomes p { margin: 0; font-size: 13px; line-height: 1.75; color: var(--sub); }
+.outcomes { list-style: none; margin: 4px 0 8px; padding: 0; border-left: 2px solid var(--line); }
+.outcomes li { position: relative; display: grid; grid-template-columns: 150px 1fr; column-gap: 24px; padding: 0 0 22px 22px; }
+.outcomes li::before { content: ''; position: absolute; left: -6px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: var(--cc); }
+.outcomes time { grid-row: span 2; font-family: var(--num); font-size: 15px; font-weight: 800; color: var(--ink); line-height: 1.4; }
+.outcomes b { font-size: 15px; line-height: 1.5; font-weight: 900; }
+.outcomes p { margin: 4px 0 0; font-size: 13.5px; line-height: 1.85; color: var(--sub); max-width: 760px; }
 .committees { list-style: none; margin: 0 0 8px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .committees li { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 14px; background: var(--paper); }
 .cm-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
@@ -364,7 +365,8 @@ img { max-width: 100%; display: block; }
   .mags { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .gy-cards { grid-template-columns: 1fr; }
   .policy { grid-template-columns: 1fr; }
-  .outcomes { grid-template-columns: 1fr; }
+  .outcomes li { grid-template-columns: 1fr; padding-left: 18px; }
+  .outcomes time { grid-row: auto; font-size: 13px; }
   .committees { grid-template-columns: 1fr; }
   .policy a, .policy li > div { grid-template-columns: 96px 1fr; gap: 12px; padding: 12px; }
   .sns { grid-template-columns: repeat(3, minmax(0, 1fr)); }
