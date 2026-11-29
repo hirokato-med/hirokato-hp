@@ -155,7 +155,7 @@ function BookShelf({ items }: { items: Book[] }) {
 type Series = { media: string; count?: number; countLabel?: string; from: string; to: string; latest: { date: string; title: string; url: string | null }; img?: string | null };
 type Press = { no: number; authors: string; title: string; source: string; vol: string; year: string; url: string };
 type Ichu = { no: number; title: string; authors: string; source: string; date: string; kind: string };
-type Policy = { proposals: { date: string; org: string; title: string; role: string; url?: string; img?: string }[]; reports: { date: string; title: string; role: string; url?: string }[] };
+type Policy = { outcomes: { year: string; title: string; text: string }[]; proposals: { date: string; org: string; title: string; role: string; url?: string; img?: string }[]; reports: { date: string; title: string; role: string; url?: string }[] };
 const policy: Policy = JSON.parse(readFileSync(join(process.cwd(), 'data', 'policy.json'), 'utf8'));
 const ichushi: Ichu[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'ichushi.json'), 'utf8'));
 const press: Press[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'press.json'), 'utf8'));
@@ -542,6 +542,16 @@ export default function Home() {
         <section className="sec c-red" id="public">
           <div className="wrap">
             <Chapter en="POLICY" title="政策提言・公職" lead="政策提言をまとめ、国の会議で制度の課題を伝えてきました。国の研究班や学会、業界団体で、制度づくりにも関わっています。" />
+            <h3 className="sub-h">制度につながったこと</h3>
+            <ol className="outcomes">
+              {policy.outcomes.map((x) => (
+                <li key={x.title}>
+                  <time>{x.year}</time>
+                  <b>{x.title}</b>
+                  <p>{x.text}</p>
+                </li>
+              ))}
+            </ol>
             <h3 className="sub-h">政策提言</h3>
             <ul className="policy">
               {policy.proposals.map((x) => {
