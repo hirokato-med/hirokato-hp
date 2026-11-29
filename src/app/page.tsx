@@ -583,20 +583,6 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <h3 className="sub-h">主に関わってきた委員会</h3>
-            <ul className="committees">
-              {policy.committees.map((x) => (
-                <li key={x.name}>
-                  <span className="cm-top">
-                    <time>{x.years}</time>
-                    <em>{x.role}</em>
-                  </span>
-                  <small>{x.org}</small>
-                  <b>{x.name}</b>
-                  <p>{x.url ? <a href={x.url}>{x.out} →</a> : x.out}</p>
-                </li>
-              ))}
-            </ul>
             <h3 className="sub-h">公職・委員</h3>
             <div className="gy-cards">
               {s.gyosei.map((g) => (
