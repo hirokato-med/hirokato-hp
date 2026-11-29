@@ -263,7 +263,7 @@
   },
   {
    "date": "2025.11.18",
-   "title": "デンカで、「医療・ヘルスケア領域の事業開発トレンド――次世代の医療・ヘルスケアの事業開発に関する潮流、及び材料メーカーへの期待」をテーマに講演しました。",
+   "title": "企業向けに、「医療・ヘルスケア領域の事業開発トレンド――次世代の医療・ヘルスケアの事業開発に関する潮流、及び材料メーカーへの期待」をテーマに講演しました。",
    "url": null,
    "img": null,
    "media": null,
@@ -3417,6 +3417,14 @@
    "kind": "WEB"
   },
   {
+   "date": "2020.05",
+   "title": "患者さんから選ばれるクリニックへ～治療や指導に、スマホのアプリを役立てる（インタビュー）",
+   "url": "https://www.mitsuihome.co.jp/withdoctors/takarabako/054/",
+   "img": "/img/media/w-takarabako54.webp",
+   "media": "三井ホーム「DOCTOR'S 宝箱」No.54",
+   "kind": "WEB"
+  },
+  {
    "date": "2020.03.05",
    "title": "「進化する医療ICT」をメインテーマに開催（日本医師会 医療情報システム協議会の報道）",
    "url": "https://www.med.or.jp/nichiionline/article/009154.html",
@@ -4360,12 +4368,6 @@
    "title": "特集（オンライン診療関連）取材（インタビュー）",
    "img": "/img/mags/visionsenryaku_logo.webp",
    "logo": true
-  },
-  {
-   "date": "2020.05",
-   "media": "ドクター宝箱 No.54",
-   "title": "インタビュー",
-   "img": null
   },
   {
    "date": "2019.07",
