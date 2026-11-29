@@ -69,6 +69,9 @@ export function Header() {
           ))}
         </nav>
         <ModeSwitch side="official" />
+        <a className="hd-mail" href={LINKS.newsletter}>
+          メルマガ
+        </a>
         <Link className="hd-contact" href="/contact/">
           お問い合わせ
         </Link>
@@ -107,7 +110,8 @@ export function Footer() {
       {/* スマホ：下に固定する2つのボタン（問い合わせと研究会） */}
       <div className="sp-cta">
         <Link href="/contact/">お問い合わせ</Link>
-        <a href={LINKS.salon}>研究会に入る</a>
+        <a href={LINKS.salon}>研究会</a>
+        <a href={LINKS.newsletter}>メルマガ</a>
       </div>
       <footer className="site-footer">
         <div className="wrap fgrid">

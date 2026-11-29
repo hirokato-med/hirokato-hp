@@ -155,7 +155,7 @@ function BookShelf({ items }: { items: Book[] }) {
 type Series = { media: string; count?: number; countLabel?: string; from: string; to: string; latest: { date: string; title: string; url: string | null }; img?: string | null };
 type Press = { no: number; authors: string; title: string; source: string; vol: string; year: string; url: string };
 type Ichu = { no: number; title: string; authors: string; source: string; date: string; kind: string };
-type Salon = { name: string; since: string; lead: string; what: string[][]; for: string[]; facts: string[][]; voices: string[][]; cta: string };
+type Salon = { short: string; name: string; since: string; lead: string; what: string[][]; for: string[]; facts: string[][]; voices: string[][]; cta: string };
 const salon: Salon = JSON.parse(readFileSync(join(process.cwd(), 'data', 'salon.json'), 'utf8'));
 type Themes = { intro: string; lead: string; groups: { t: string; d: string; tags: string[]; talks: string[]; books: string[][] }[] };
 const themes: Themes = JSON.parse(readFileSync(join(process.cwd(), 'data', 'themes.json'), 'utf8'));
@@ -227,29 +227,14 @@ export default function Home() {
           ))}
         </section>
 
-        {/* ヘルスケアビジネス研究会（data/salon.json。文は入会ページの本人の文から） */}
+        {/* ヘルスケアビジネス研究会とメルマガ（くわしい説明は入会ページにまかせ、ここは短く） */}
         <section className="sec salon" id="salon">
           <div className="wrap">
             <div className="sl-box">
-              <div className="sl-main">
+              <div>
                 <p className="sl-kicker">主宰する会員制の研究会 ── {salon.since}</p>
                 <h2>{salon.name}</h2>
-                <p className="sl-lead">{salon.lead}</p>
-                <ul className="sl-what">
-                  {salon.what.map(([t, d]) => (
-                    <li key={t}>
-                      <b>{t}</b>
-                      <span>{d}</span>
-                    </li>
-                  ))}
-                </ul>
-                <p className="sl-for">
-                  <b>こんな方が集まっています</b>
-                  {salon.for.join('／')}
-                </p>
-                <a className="sl-btn" href={LINKS.salon}>
-                  {salon.cta} →
-                </a>
+                <p className="sl-lead">{salon.short}</p>
               </div>
               <div className="sl-side">
                 {salon.facts.map(([n, t]) => (
@@ -258,13 +243,17 @@ export default function Home() {
                     <span>{t}</span>
                   </p>
                 ))}
-                {salon.voices.map(([v, w]) => (
-                  <blockquote key={v}>
-                    <p>「{v}」</p>
-                    <cite>{w}</cite>
-                  </blockquote>
-                ))}
+                <a className="sl-btn" href={LINKS.salon}>
+                  入会のご案内を見る →
+                </a>
               </div>
+            </div>
+            <div className="nl-box">
+              <p>
+                <b>メルマガ「加藤浩晃のヘルスケアイノベーション通信」</b>
+                <span>毎朝、海外と国内の医療DXをひとつ読み解いてお届けします。無料で登録できます。</span>
+              </p>
+              <a href={LINKS.newsletter}>メルマガに登録する →</a>
             </div>
           </div>
         </section>
