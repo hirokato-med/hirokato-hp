@@ -129,7 +129,7 @@ function BookShelf({ items }: { items: Book[] }) {
             {cover ? (
               <span className="bk-cov">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={cover} alt={`『${title}』`} loading="lazy" />
+                <img src={cover} alt={`『${title}』`} decoding="async" fetchPriority="low" />
               </span>
             ) : (
               <span className="bk-text" aria-hidden>
@@ -176,7 +176,7 @@ export default function Home() {
         <section className="wrap hero-wrap">
           <div className="hero">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="hero-motif" src={`${base}/img/motif/hero.webp`} alt="" />
+            <img className="hero-motif" src={`${base}/img/motif/hero.webp`} srcSet={`${base}/img/motif/hero-sp.webp 900w, ${base}/img/motif/hero.webp 1600w`} sizes="(max-width: 860px) 100vw, 1120px" alt="" fetchPriority="high" />
             <div className="hero-copy">
               <p className="kicker">{PROFILE_TITLE}　加藤浩晃 オフィシャルサイト</p>
               <h1>
@@ -400,7 +400,7 @@ export default function Home() {
                   <>
                     {r.img ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={img(r.img)!} alt="" loading="lazy" className={r.img.includes('/mags/') ? 'port' : undefined} />
+                      <img src={img(r.img)!} alt="" decoding="async" fetchPriority="low" className={r.img.includes('/mags/') ? 'port' : undefined} />
                     ) : (
                       <span className="se-mag" aria-hidden>
                         連載
@@ -453,7 +453,7 @@ export default function Home() {
                 <li key={m.media + m.date}>
                   {m.img ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={img(m.img)!} alt={m.media} loading="lazy" className={m.logo ? 'mag-logo' : undefined} />
+                    <img src={img(m.img)!} alt={m.media} decoding="async" fetchPriority="low" className={m.logo ? 'mag-logo' : undefined} />
                   ) : (
                     <span className="mag-text" aria-hidden>
                       {m.media.replace(/\s?\d{4}年.*$|\s?(Vol\.|\d+巻).*$/, '')}

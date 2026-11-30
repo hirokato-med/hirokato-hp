@@ -146,6 +146,8 @@ function SecHead({ en, jp, c }: { en: string; jp: string; c: string }) {
 export default function PlayPage() {
   return (
     <div className="play">
+      {/* ドットのフォントは CREATIVE だけで読み込む */}
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" precedence="default" />
       <header className="p-header">
         <div className="wrap">
           <div className="p-bar">
