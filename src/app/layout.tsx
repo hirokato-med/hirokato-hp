@@ -14,7 +14,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+        {/* フォントの読み込みを待たずに画面を先に描く（届いたら差し替わる）。見出しは globals.css に埋め込んだ字で最初から出る */}
+        <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Outfit:wght@500;600;700&display=swap" />
+        <script dangerouslySetInnerHTML={{ __html: "(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Outfit:wght@500;600;700&display=swap';document.head.appendChild(l)})();" }} />
+        <noscript>
+          <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+        </noscript>
       </head>
       <body>{children}</body>
     </html>
