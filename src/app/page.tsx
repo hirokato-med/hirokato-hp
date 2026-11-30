@@ -517,6 +517,37 @@ export default function Home() {
           </div>
         </section>
 
+        {/* ヘルスケアビジネス研究会とメルマガ（くわしい説明は入会ページにまかせ、ここは短く） */}
+        <section className="sec salon" id="salon">
+          <div className="wrap">
+            <div className="sl-box">
+              <div>
+                <p className="sl-kicker">主宰する会員制の研究会 ── {salon.since}</p>
+                <h2>{salon.name}</h2>
+                <p className="sl-lead">{salon.short}</p>
+              </div>
+              <div className="sl-side">
+                {salon.facts.map(([n, t]) => (
+                  <p key={n} className="sl-fact">
+                    <b>{n}</b>
+                    <span>{t}</span>
+                  </p>
+                ))}
+                <a className="sl-btn" href={LINKS.salon}>
+                  入会のご案内を見る →
+                </a>
+              </div>
+            </div>
+            <div className="nl-box">
+              <p>
+                <b>メルマガ「加藤浩晃のヘルスケアイノベーション通信」</b>
+                <span>毎朝、海外と国内の医療DXをひとつ読み解いてお届けします。無料で登録できます。</span>
+              </p>
+              <a href={LINKS.newsletter}>メルマガに登録する →</a>
+            </div>
+          </div>
+        </section>
+
         {/* 発信 */}
         <section className="sec c-orange" id="channels">
           <div className="wrap">
@@ -661,37 +692,6 @@ export default function Home() {
               <Link className="btn" href="/profile/">
                 プロフィール・略歴をすべて見る →
               </Link>
-            </div>
-          </div>
-        </section>
-
-        {/* ヘルスケアビジネス研究会とメルマガ（くわしい説明は入会ページにまかせ、ここは短く） */}
-        <section className="sec salon" id="salon">
-          <div className="wrap">
-            <div className="sl-box">
-              <div>
-                <p className="sl-kicker">主宰する会員制の研究会 ── {salon.since}</p>
-                <h2>{salon.name}</h2>
-                <p className="sl-lead">{salon.short}</p>
-              </div>
-              <div className="sl-side">
-                {salon.facts.map(([n, t]) => (
-                  <p key={n} className="sl-fact">
-                    <b>{n}</b>
-                    <span>{t}</span>
-                  </p>
-                ))}
-                <a className="sl-btn" href={LINKS.salon}>
-                  入会のご案内を見る →
-                </a>
-              </div>
-            </div>
-            <div className="nl-box">
-              <p>
-                <b>メルマガ「加藤浩晃のヘルスケアイノベーション通信」</b>
-                <span>毎朝、海外と国内の医療DXをひとつ読み解いてお届けします。無料で登録できます。</span>
-              </p>
-              <a href={LINKS.newsletter}>メルマガに登録する →</a>
             </div>
           </div>
         </section>
