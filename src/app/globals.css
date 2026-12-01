@@ -44,7 +44,12 @@ img { max-width: 100%; display: block; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0; }
 .hero-cta a { font-size: 13.5px; font-weight: 800; padding: 10px 18px; border-radius: 999px; text-decoration: none; background: #fff; color: var(--ink); border: 1.5px solid var(--ink); }
 .hero-cta a:first-child { background: var(--ink); color: #fff; }
-.salon .sl-box { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 36px; align-items: center; padding: 28px 36px; border-radius: 24px; background: linear-gradient(135deg, #f1f8fd, #f3faf4 55%, #fff8ea); border: 1px solid var(--line); }
+.salon .sl-box { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 32px; align-items: center; padding: 28px 32px; border-radius: 24px; background: linear-gradient(135deg, #f1f8fd, #f3faf4 55%, #fff8ea); border: 1px solid var(--line); }
+.sl-img { display: block; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(20,40,80,.12); }
+.sl-img img { display: block; width: 100%; height: auto; }
+.sl-main { display: grid; gap: 18px; }
+.sl-main .sl-side { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 22px; }
+.sl-main .sl-side .sl-btn { flex-basis: 100%; max-width: max-content; }
 .sl-kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--teal); letter-spacing: 0.04em; }
 .salon h2 { margin: 4px 0 12px; font-size: 30px; font-weight: 900; }
 .sl-lead { margin: 0; font-size: 14.5px; line-height: 1.95; }

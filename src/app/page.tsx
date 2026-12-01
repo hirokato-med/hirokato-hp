@@ -384,7 +384,7 @@ export default function Home() {
             <p className="th-cta">
               <a href={`${base}/contact/?type=講演`}>講演のご依頼・ご相談はこちら →</a>
             </p>
-            <h3 className="sub-h">講演の実績</h3>
+            <h3 className="sub-h">講演の実績（主なもの）</h3>
             <MoreList items={act.lectures} />
           </div>
         </section>
@@ -521,6 +521,10 @@ export default function Home() {
         <section className="sec salon" id="salon">
           <div className="wrap">
             <div className="sl-box">
+              <a className="sl-img" href={LINKS.salon}>
+                <img src={`${base}/img/salon/salon.webp`} alt="ヘルスケアビジネス研究会（Since 2017）" width={960} height={541} loading="lazy" decoding="async" />
+              </a>
+              <div className="sl-main">
               <div>
                 <p className="sl-kicker">主宰する会員制の研究会 ── {salon.since}</p>
                 <h2>{salon.name}</h2>
@@ -536,6 +540,7 @@ export default function Home() {
                 <a className="sl-btn" href={LINKS.salon}>
                   入会のご案内を見る →
                 </a>
+              </div>
               </div>
             </div>
             <div className="nl-box">
