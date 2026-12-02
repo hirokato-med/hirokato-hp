@@ -582,7 +582,7 @@ img { max-width: 100%; display: block; }
 .gl-card b { font-family: var(--pix); font-weight: 400; font-size: 15px; line-height: 1.4; padding: 4px 4px 0; }
 .gl-card small { font-size: 11.5px; color: #5d6573; padding: 0 4px; }
 /* 拡大表示 */
-.lb { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: rgba(15, 22, 35, 0.82); padding: 20px; }
+.lb { position: fixed; inset: 0; z-index: 120; display: grid; place-items: center; background: rgba(15, 22, 35, 0.82); padding: 20px; }
 .lb figure { position: relative; margin: 0; max-width: min(1100px, 100%); max-height: 100%; overflow: auto; background: #fff; border-radius: 14px; }
 .lb img { display: block; width: 100%; height: auto; max-height: 72vh; object-fit: contain; background: #0f1623; }
 .lb figcaption { display: flex; flex-direction: column; gap: 6px; padding: 14px 20px 18px; color: #23324a; }
@@ -720,3 +720,87 @@ img { max-width: 100%; display: block; }
   .ms-fixed .mode-switch { margin-right: 8px; }
   .ms-slot { width: 146px; }
 }
+
+/* CREATIVE をもっと遊べる感じに（2026-12）：空のドット、はじけるドット、EXP、STAGE、？ブロック、歩くロボット */
+.sky { position: absolute; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+.play main, .play .ground { position: relative; }
+.px-sun { position: absolute; top: 96px; right: 6%; width: 70px; animation: sunspin 12s steps(8) infinite; }
+@keyframes sunspin { 50% { transform: translateY(-6px) scale(1.06); } }
+.px-cloud { position: absolute; animation: cloudmove linear infinite; opacity: 0.95; }
+@keyframes cloudmove { from { transform: translateX(-30vw); } to { transform: translateX(110vw); } }
+.bit { position: absolute; border-radius: 2px; opacity: 0.55; animation: bitbob ease-in-out infinite alternate; }
+@keyframes bitbob { from { transform: translateY(0) rotate(0); } to { transform: translateY(-14px) rotate(20deg); } }
+
+.fx-layer { position: fixed; inset: 0; pointer-events: none; z-index: 200; }
+.fx-layer i { position: absolute; width: 9px; height: 9px; border-radius: 1px; margin: -4px 0 0 -4px; animation: burst 0.7s cubic-bezier(.2,.8,.3,1) forwards; }
+@keyframes burst { to { transform: translate(var(--dx), var(--dy)) rotate(180deg); opacity: 0; } }
+
+.exp { position: fixed; left: 16px; bottom: 16px; z-index: 40; display: flex; align-items: center; gap: 8px; padding: 6px 10px; background: #fff; border: 3px solid var(--pk); border-radius: 10px; box-shadow: 0 4px 0 var(--pk); font-family: var(--pix); font-size: 13px; }
+.exp b { font-weight: 400; color: #f06ba8; }
+.exp span { display: block; width: 120px; height: 10px; border: 2px solid var(--pk); border-radius: 3px; background: #eef1f5; overflow: hidden; }
+.exp i { display: block; height: 100%; background: repeating-linear-gradient(90deg, #f06ba8 0 8px, #ffc400 8px 16px, #00a8e8 16px 24px, #9bd94a 24px 32px, #f5a000 32px 40px); transition: width 0.15s; }
+.exp em { font-style: normal; min-width: 5.5em; }
+
+.c-head { position: relative; }
+.c-head .c-stage { color: #fff; background: var(--hc); border-color: var(--pk); }
+.c-gem { margin-left: auto; width: 18px; height: 18px; background: var(--hc); border: 3px solid var(--pk); transform: rotate(45deg); animation: gem 1.6s ease-in-out infinite; align-self: center; }
+@keyframes gem { 50% { transform: rotate(45deg) translateY(-6px); } }
+.gl-card { transition: transform 0.15s, box-shadow 0.15s; }
+.gl li:nth-child(odd) .gl-card:hover { transform: translateY(-5px) rotate(-1.5deg); }
+.gl li:nth-child(even) .gl-card:hover { transform: translateY(-5px) rotate(1.5deg); }
+.gl-card:active { transform: translateY(2px) !important; box-shadow: 0 2px 0 var(--pk); }
+.songs a { transition: transform 0.15s; }
+.songs a:hover { transform: translateY(-5px) rotate(-1deg); }
+.tiles span { cursor: pointer; }
+.tiles span:hover { animation: boing 0.5s ease; }
+@keyframes boing { 0% { transform: translateY(0) scale(1); } 30% { transform: translateY(-22px) scale(1.08, 0.94); } 60% { transform: translateY(0) scale(1.1, 0.9); } 100% { transform: translateY(0) scale(1); } }
+.blink { animation: blink 1s steps(2) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.map-hint .blink { color: #f06ba8; }
+
+/* ステートメントは RPG の会話の窓のように（文は本人のまま） */
+.st-card { position: relative; }
+.st-name { position: absolute; top: -18px; left: 24px; padding: 3px 14px; background: #23324a; color: #fff; border-radius: 8px; font-family: var(--pix); font-size: 14px; }
+.st-next { position: absolute; right: 22px; bottom: 10px; color: #f06ba8; font-size: 14px; }
+
+/* 地面：？ブロックと歩くロボット */
+.qblock-wrap { position: absolute; right: 12%; bottom: 150px; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.qblock { position: relative; width: 52px; height: 52px; border: 3px solid var(--pk); border-radius: 6px; background: #ffc400; color: #fff; font-family: var(--pix); font-size: 30px; line-height: 1; text-shadow: 2px 2px 0 rgba(0,0,0,.25); box-shadow: inset -5px -5px 0 rgba(0,0,0,.15), inset 5px 5px 0 rgba(255,255,255,.4), 0 4px 0 var(--pk); cursor: pointer; animation: qbob 1.2s ease-in-out infinite; }
+.qblock:active { transform: translateY(-8px); }
+@keyframes qbob { 50% { transform: translateY(-4px); } }
+.qpop { position: absolute; left: 50%; top: -6px; color: #ffc400; font-size: 26px; text-shadow: 0 0 0 #23324a, 2px 2px 0 #23324a; animation: qpop 0.8s ease-out forwards; pointer-events: none; }
+@keyframes qpop { from { transform: translate(-50%, 0); opacity: 1; } to { transform: translate(-50%, -60px); opacity: 0; } }
+.qcount { font-family: var(--pix); font-size: 13px; background: #fff; border: 2px solid var(--pk); border-radius: 8px; padding: 1px 8px; }
+.ground { overflow: hidden; }
+.bot { position: absolute; bottom: 98px; left: -60px; width: 40px; animation: walk 22s linear infinite, step 0.4s steps(2) infinite; }
+@keyframes walk { from { left: -60px; } to { left: 105%; } }
+@keyframes step { 50% { transform: translateY(-3px); } }
+
+@media (max-width: 560px) {
+  .exp { left: 10px; bottom: 10px; font-size: 11px; padding: 4px 8px; }
+  .exp span { width: 70px; }
+  .px-sun { width: 44px; top: 80px; }
+  .qblock-wrap { right: 8%; bottom: 140px; }
+  .c-head { flex-wrap: wrap; gap: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .px-cloud, .bit, .px-sun, .c-gem, .bot, .qblock, .blink { animation: none; }
+}
+/* ガチャと電光掲示板 */
+.gacha { display: inline-flex; align-items: center; gap: 10px; margin: 18px 0 6px; padding: 10px 20px 10px 12px; border: 3px solid var(--pk); border-radius: 999px; background: #fff; box-shadow: 0 5px 0 var(--pk); font-family: var(--pix); font-size: 17px; color: var(--pk); cursor: pointer; transition: transform 0.1s; }
+.gacha:hover { transform: translateY(-2px); }
+.gacha:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--pk); }
+.g-ball { width: 26px; height: 26px; border-radius: 50%; border: 3px solid var(--pk); background: linear-gradient(#f06ba8 0 50%, #fff 50%); }
+.gacha.is-spin .g-ball { animation: gspin 0.25s linear infinite; }
+@keyframes gspin { to { transform: rotate(360deg); } }
+.picked { outline: 5px solid #ffc400; outline-offset: 4px; animation: pickflash 0.3s steps(2) 3; }
+@keyframes pickflash { 50% { outline-color: #f06ba8; } }
+.marquee { position: relative; z-index: 1; margin: 18px 0 8px; background: #23324a; border-top: 4px solid #ffc400; border-bottom: 4px solid #ffc400; overflow: hidden; white-space: nowrap; }
+.marquee div { display: inline-flex; animation: marq 28s linear infinite; }
+.marquee span { padding: 9px 0; font-family: var(--pix); font-size: 16px; color: #ffe36e; text-shadow: 0 0 6px rgba(255, 210, 60, 0.6); letter-spacing: 0.06em; }
+@keyframes marq { to { transform: translateX(-50%); } }
+.island .pin { transition: transform 0.15s; transform-box: fill-box; }
+.island .pin:hover { transform: translateY(-6px); }
+.p-hero { text-align: left; }
+@media (max-width: 860px) { .p-hero { text-align: center; } }
+@media (prefers-reduced-motion: reduce) { .marquee div { animation: none; } }

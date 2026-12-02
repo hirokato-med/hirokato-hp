@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { ModeSwitchFixed } from '@/components/Chrome';
 import { Gallery, type Work } from '@/components/Gallery';
 import { Island } from '@/components/Island';
+import { Gacha, PlayFx } from '@/components/PlayFx';
 import { base } from '@/lib';
 
 export const metadata: Metadata = { title: 'CREATIVE' };
@@ -134,12 +135,44 @@ const TITLE = [
   ['ブ', '#00a8e8'],
 ];
 
-function SecHead({ en, jp, c }: { en: string; jp: string; c: string }) {
+function SecHead({ en, jp, c, n }: { en: string; jp: string; c: string; n: number }) {
   return (
     <div className="c-head" style={{ '--hc': c } as React.CSSProperties}>
+      <span className="c-stage">STAGE {n}</span>
       <span>{en}</span>
       <h2>{jp}</h2>
+      <i className="c-gem" aria-hidden />
     </div>
+  );
+}
+
+/** ドットの雲（すき間のある四角で描く） */
+const CLOUD = ['..XXX....', '.XXXXX.XX', 'XXXXXXXXX', '.XXXXXXX.'];
+function Cloud({ x, y, s, d }: { x: string; y: number; s: number; d: number }) {
+  return (
+    <svg className="px-cloud" style={{ left: x, top: y, width: s * 9, animationDuration: `${d}s` } as React.CSSProperties} viewBox="0 0 9 4" shapeRendering="crispEdges" aria-hidden>
+      {CLOUD.flatMap((r, yy) => r.split('').map((ch, xx) => (ch === 'X' ? <rect key={`${xx}-${yy}`} x={xx + 0.06} y={yy + 0.06} width="0.88" height="0.88" fill="#fff" /> : null)))}
+    </svg>
+  );
+}
+
+/** 空に浮かぶ5色の小さな四角（位置は決めうち） */
+const BITS = Array.from({ length: 26 }, (_, i) => ({
+  l: (i * 37 + 11) % 97,
+  t: (i * 53 + 7) % 100,
+  c: ['#f06ba8', '#ffc400', '#00a8e8', '#9bd94a', '#f5a000'][i % 5],
+  s: 8 + ((i * 7) % 4) * 4,
+  d: 3 + (i % 5) * 0.7,
+}));
+
+/** 地面を歩くドットのロボット */
+const BOT = ['..XXXX..', '.XWXXWX.', '.XXXXXX.', '..XXXX..', '.PPPPPP.', 'PPPPPPPP', '.P.PP.P.', '.K....K.'];
+function Bot() {
+  const col: Record<string, string> = { X: '#35b4f4', W: '#fff', P: '#f06ba8', K: '#23324a' };
+  return (
+    <svg className="bot" viewBox="0 0 8 8" shapeRendering="crispEdges" aria-hidden>
+      {BOT.flatMap((r, y) => r.split('').map((ch, x) => (col[ch] ? <rect key={`${x}-${y}`} x={x + 0.05} y={y + 0.05} width="0.9" height="0.9" fill={col[ch]} /> : null)))}
+    </svg>
   );
 }
 
@@ -170,6 +203,21 @@ export default function PlayPage() {
         <ModeSwitchFixed side="play" />
       </header>
 
+      <div className="sky" aria-hidden>
+        <svg className="px-sun" viewBox="0 0 7 7" shapeRendering="crispEdges">
+          {['..XXX..', '.XXXXX.', 'XXXXXXX', 'XXXXXXX', 'XXXXXXX', '.XXXXX.', '..XXX..'].flatMap((r, y) =>
+            r.split('').map((ch, x) => (ch === 'X' ? <rect key={`${x}-${y}`} x={x + 0.06} y={y + 0.06} width="0.88" height="0.88" fill="#ffd23f" /> : null)),
+          )}
+        </svg>
+        <Cloud x="4%" y={120} s={14} d={60} />
+        <Cloud x="38%" y={70} s={10} d={80} />
+        <Cloud x="70%" y={150} s={16} d={70} />
+        <Cloud x="18%" y={420} s={9} d={90} />
+        {BITS.map((b, i) => (
+          <i key={i} className="bit" style={{ left: `${b.l}%`, top: `${b.t}%`, width: b.s, height: b.s, background: b.c, animationDuration: `${b.d}s` }} />
+        ))}
+      </div>
+      <PlayFx />
       <main id="top">
         {/* 最初の画面：左にタイトル、右に地図（スクロールしなくても地図が見える） */}
         <section className="wrap p-top">
@@ -182,7 +230,10 @@ export default function PlayPage() {
               ))}
             </h1>
             <p className="p-lead">医師・医療戦略家の加藤浩晃は、つくるのが好きです。ドット絵を描き、曲をつくり、グッズやゲームもつくってきました。仕事のページでは見えない、もうひとつの顔です。</p>
-            <p className="map-hint">建物をおすと、その欄へ。</p>
+            <Gacha />
+            <p className="map-hint">
+              <span className="blink">▶</span> 建物をおすと、その欄へ。どこを押しても、ドットがはじけます。
+            </p>
           </div>
           <div className="map" aria-label="地図">
             <div className="island-wrap">
@@ -191,13 +242,23 @@ export default function PlayPage() {
           </div>
         </section>
 
+        <div className="marquee" aria-hidden>
+          <div>
+            {[0, 1].map((k) => (
+              <span key={k}>
+                ★ NOW PLAYING ♪「誕生日なんていらない」 ◆ NEW ART《桜の下の晩餐》 ▶ GAME「戦国知略」スマホで遊べます ★ GOODS「SNACK KATO」コースター・Tシャツ・スマホケース&nbsp;&nbsp;
+              </span>
+            ))}
+          </div>
+        </div>
+
         <section className="wrap c-sec" id="dotart">
-          <SecHead en="DOT ART" jp="ドット絵" c="#f06ba8" />
+          <SecHead n={1} en="DOT ART" jp="ドット絵" c="#f06ba8" />
           <Gallery works={DOT_ART} base={base} cols={3} />
         </section>
 
         <section className="wrap c-sec" id="music">
-          <SecHead en="MUSIC" jp="音楽" c="#35b4f4" />
+          <SecHead n={2} en="MUSIC" jp="音楽" c="#35b4f4" />
           <ul className="songs">
             {MUSIC.map((m) => (
               <li key={m.t}>
@@ -216,31 +277,34 @@ export default function PlayPage() {
         </section>
 
         <section className="wrap c-sec" id="goods">
-          <SecHead en="GOODS" jp="グッズ" c="#ffbe00" />
+          <SecHead n={3} en="GOODS" jp="グッズ" c="#ffbe00" />
           <p className="c-note">YouTube番組『スナック加藤』のロゴを、ドット絵で描いてグッズにしました。</p>
           <Gallery works={GOODS} base={base} cols={4} />
           <p className="c-note">ハンカチや服も、これからつくります。</p>
         </section>
 
         <section className="wrap c-sec" id="game">
-          <SecHead en="GAME" jp="ゲーム" c="#5ccc78" />
+          <SecHead n={4} en="GAME" jp="ゲーム" c="#5ccc78" />
           <Gallery works={GAMES} base={base} cols={3} />
         </section>
 
         {/* 作家ステートメント（本人の文。手を入れない） */}
         <section className="wrap statement" id="statement" aria-label="STATEMENT">
           <div className="st-card">
+            <span className="st-name">加藤浩晃</span>
             <h2>STATEMENT</h2>
             <p>自分は、受け継いできた世界のイメージを、これから生きたい風景へと組み替えています。</p>
             <p>名画や都市の風景をドットへと置き換え、明るい空と桜のもとに描き直す。異なる時代や場所の記憶を、同じ画面の中で出会わせるためです。</p>
             <p>桜は、限りある時間の美しさと、再び咲くことへの期待を重ねる、自分の作品に共通するモチーフです。青空は、その下にいる人々に開かれた場所として描いています。</p>
             <p>医師として、医療の未来を考える立場として、自分は、人がどのような環境で生きていくのかを問い続けてきました。絵の中でも、その問いを続けています。</p>
             <p className="st-sign">加藤浩晃（かとう・ひろあき）</p>
+            <span className="st-next blink" aria-hidden>▼</span>
           </div>
         </section>
       </main>
 
       <footer className="ground">
+        <Bot />
         <p className="p-foot">© 2026 HIROAKI KATO ─ CREATIVE</p>
       </footer>
     </div>
