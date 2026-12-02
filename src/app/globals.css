@@ -804,3 +804,84 @@ img { max-width: 100%; display: block; }
 .p-hero { text-align: left; }
 @media (max-width: 860px) { .p-hero { text-align: center; } }
 @media (prefers-reduced-motion: reduce) { .marquee div { animation: none; } }
+
+/* ================================================================
+   CREATIVE（2026-12 作り直し・C案）：5色のすき間ドットのポスター
+   ================================================================ */
+.cv { --pk: #1d2433; --pix: 'DotGothic16', var(--font); min-height: 100vh; background: #fffdf7; color: var(--pk); }
+.cv-header { position: sticky; top: 0; z-index: 30; background: rgba(255, 253, 247, 0.94); backdrop-filter: blur(8px); }
+.cv-hbar { display: flex; align-items: center; gap: 24px; height: 80px; }
+.cv-logo { display: flex; align-items: center; gap: 10px; }
+.cv-logo span { display: flex; align-items: baseline; gap: 10px; font-size: 20px; font-weight: 900; letter-spacing: 0.06em; }
+.cv-logo small { font-family: var(--num); font-size: 12px; font-weight: 700; letter-spacing: 0.24em; color: #6b7487; }
+.cv-nav { display: flex; gap: 22px; margin-left: auto; font-size: 13.5px; font-weight: 800; }
+.cv-nav a { position: relative; padding: 4px 0; }
+.cv-nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -2px; height: 4px; background: repeating-linear-gradient(90deg, #f06ba8 0 6px, transparent 6px 8px, #ffc400 8px 14px, transparent 14px 16px, #00a8e8 16px 22px, transparent 22px 24px); transform: scaleX(0); transform-origin: left; transition: transform 0.2s; }
+.cv-nav a:hover::after { transform: scaleX(1); }
+.cv .mode-switch.is-play { border: 2px solid var(--pk); box-shadow: none; }
+
+.cv-hero { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 48px; align-items: end; padding-top: 48px; padding-bottom: 30px; }
+.cv-hero h1 { margin: 0; }
+.cv-word { display: block; width: 100%; height: auto; overflow: visible; }
+.cv-word .px { transform-box: fill-box; transform-origin: center; animation: pxpop 0.5s cubic-bezier(.3,1.6,.5,1) both; }
+.cv-word .px:hover { animation: pxjump 0.4s ease; }
+@keyframes pxpop { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes pxjump { 40% { transform: translateY(-0.5px) scale(1.25); } }
+.cv-h1 { display: block; margin-top: 18px; font-family: var(--pix); font-weight: 400; font-size: 22px; letter-spacing: 0.3em; color: #6b7487; }
+.cv-catch { margin: 0 0 10px; font-size: 26px; font-weight: 900; }
+.cv-lead { margin: 0; font-size: 15px; line-height: 2.05; }
+.cv .gacha { margin-top: 20px; border-width: 2px; box-shadow: 0 4px 0 var(--pk); font-size: 16px; }
+.cv-bar { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; height: 12px; }
+.cv-bar i { display: block; }
+
+.cv-sec { padding-top: 64px; scroll-margin-top: 84px; }
+.cv-head { display: flex; align-items: center; gap: 18px; margin-bottom: 22px; }
+.cv-num { font-family: var(--pix); font-size: 44px; line-height: 1; color: var(--hc); }
+.cv-head h2 { margin: 0; display: flex; align-items: baseline; gap: 14px; font-size: 28px; font-weight: 900; }
+.cv-head h2 small { font-family: var(--num); font-size: 12px; font-weight: 700; letter-spacing: 0.28em; color: #6b7487; }
+.cv-head > i { margin-left: auto; display: flex; gap: 4px; }
+.cv-head > i b { width: 12px; height: 12px; display: block; }
+
+/* 作品：白い台紙にのせ、番号をつける */
+.cv .gl-card { position: relative; background: transparent; border: 0; box-shadow: none; padding: 0; gap: 8px; }
+.cv .gl-card:hover { transform: translateY(-4px); }
+.cv .gl-img { border-radius: 4px; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 10px 24px -14px rgba(29,36,51,.45); }
+.cv .gl-card b { font-family: var(--font); font-weight: 800; font-size: 14px; padding: 2px 0 0; }
+.cv .gl-card small { padding: 0; }
+.gl-n { position: absolute; left: 10px; top: 10px; z-index: 2; font-style: normal; font-family: var(--pix); font-size: 18px; color: #fff; background: var(--pk); padding: 2px 9px; }
+/* どの作品も切らず、同じ行は同じ高さに */
+.gl-justify { display: flex; flex-wrap: wrap; gap: 26px 22px; }
+.gl-justify li { flex: var(--ar) 1 calc(var(--ar) * 300px); min-width: 0; }
+.gl-justify .gl-img { aspect-ratio: var(--ar); }
+.gl-justify .gl-img img { object-fit: cover; }
+
+.cv .songs a { border: 0; box-shadow: none; background: #fff; border-radius: 6px; box-shadow: 0 10px 24px -14px rgba(29,36,51,.45); }
+.cv .songs b { font-family: var(--font); font-weight: 900; font-size: 18px; }
+.cv .songs i { color: #f06ba8; }
+.cv .c-note { font-weight: 700; color: #3b4456; }
+
+.cv .st-card { max-width: none; border: 0; box-shadow: none; border-radius: 0; background: transparent; padding: 0 0 0 26px; border-left: 6px solid transparent; border-image: linear-gradient(#f06ba8 0 20%, #ffc400 20% 40%, #00a8e8 40% 60%, #9bd94a 60% 80%, #f5a000 80%) 1; }
+.cv .st-card p { max-width: 46em; font-size: 16.5px; line-height: 2.2; }
+.cv .st-sign { text-align: left; }
+.cv-foot { padding: 70px 0 34px; }
+.cv-foot p { margin: 16px 0 0; text-align: center; font-family: var(--pix); font-size: 13px; color: #6b7487; }
+
+@media (max-width: 860px) {
+  .cv-nav { display: none; }
+  .cv-hero { grid-template-columns: 1fr; gap: 24px; padding-top: 28px; }
+  .gl-justify li { flex-basis: calc(var(--ar) * 180px); }
+}
+@media (max-width: 560px) {
+  .cv-hbar { height: 64px; }
+  .cv-logo span { font-size: 16px; }
+  .cv-logo small { display: none; }
+  .cv-h1 { font-size: 16px; margin-top: 12px; }
+  .cv-catch { font-size: 21px; }
+  .cv-num { font-size: 34px; }
+  .cv-head h2 { font-size: 22px; }
+  .cv-head > i { display: none; }
+  .gl-justify { gap: 18px 12px; }
+  .gl-justify li { flex-basis: calc(var(--ar) * 140px); }
+  .cv-sec { padding-top: 48px; }
+}
+@media (prefers-reduced-motion: reduce) { .cv-word .px { animation: none; } }

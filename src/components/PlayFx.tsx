@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-/** CREATIVE の遊び心：押すとはじける5色のドット、スクロールでたまる EXP、地面の「？」ブロック、歩くドットのロボット */
+/** CREATIVE の遊び心：押すとはじける5色のドットと、作品ガチャ */
 const C5 = ['#f06ba8', '#ffc400', '#00a8e8', '#9bd94a', '#f5a000'];
 
 /** ガチャ：作品をひとつ選んで、大きく開く */
@@ -33,21 +33,7 @@ export function Gacha() {
 }
 
 export function PlayFx() {
-  const [exp, setExp] = useState(0);
-  const [coins, setCoins] = useState(0);
-  const [pop, setPop] = useState<number[]>([]);
   const layer = useRef<HTMLDivElement>(null);
-
-  // スクロールで EXP がたまる
-  useEffect(() => {
-    const on = () => {
-      const h = document.documentElement.scrollHeight - innerHeight;
-      setExp(h > 0 ? Math.min(1, scrollY / h) : 0);
-    };
-    on();
-    addEventListener('scroll', on, { passive: true });
-    return () => removeEventListener('scroll', on);
-  }, []);
 
   // どこを押しても、5色のドットがはじける
   useEffect(() => {
@@ -72,34 +58,5 @@ export function PlayFx() {
     return () => removeEventListener('pointerdown', on);
   }, []);
 
-  const hit = () => {
-    setCoins((c) => c + 1);
-    const id = Date.now();
-    setPop((p) => [...p, id]);
-    setTimeout(() => setPop((p) => p.filter((x) => x !== id)), 800);
-  };
-
-  return (
-    <>
-      <div className="fx-layer" ref={layer} aria-hidden />
-      <div className="exp" aria-hidden>
-        <b>EXP</b>
-        <span>
-          <i style={{ width: `${Math.round(exp * 100)}%` }} />
-        </span>
-        <em>{exp >= 0.99 ? 'LEVEL UP!' : `${Math.round(exp * 100)}%`}</em>
-      </div>
-      <div className="qblock-wrap">
-        <button type="button" className="qblock" onClick={hit} aria-label="？ブロックをたたく">
-          ?
-          {pop.map((id) => (
-            <span key={id} className="qpop" aria-hidden>
-              ★
-            </span>
-          ))}
-        </button>
-        {coins > 0 && <span className="qcount">★ × {coins}</span>}
-      </div>
-    </>
-  );
+  return <div className="fx-layer" ref={layer} aria-hidden />;
 }

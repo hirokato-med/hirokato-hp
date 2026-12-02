@@ -21,7 +21,8 @@ export type Work = {
 };
 
 /** 作品を小さめのカードで並べ、押すと大きく見られる */
-export function Gallery({ works, base, cols = 3 }: { works: Work[]; base: string; cols?: number }) {
+/** justify：どの作品も切らずに、同じ行では同じ高さにそろえて並べる */
+export function Gallery({ works, base, cols = 3, justify = false, num = false }: { works: Work[]; base: string; cols?: number; justify?: boolean; num?: boolean }) {
   const [open, setOpen] = useState<number | null>(null);
 
   useEffect(() => {
@@ -44,9 +45,9 @@ export function Gallery({ works, base, cols = 3 }: { works: Work[]; base: string
 
   return (
     <>
-      <ul className="gl" style={{ '--cols': cols } as React.CSSProperties}>
+      <ul className={`gl${justify ? ' gl-justify' : ''}`} style={{ '--cols': cols } as React.CSSProperties}>
         {works.map((x, i) => (
-          <li key={x.src}>
+          <li key={x.src} style={justify ? ({ '--ar': x.w / x.h } as React.CSSProperties) : undefined}>
             <button type="button" className="gl-card" onClick={() => setOpen(i)} aria-label={`${x.t} を大きく見る`}>
               <span
                 className={`gl-img${x.contain ? ' contain' : ''}${x.blur ? ' blur' : ''}`}
@@ -55,6 +56,7 @@ export function Gallery({ works, base, cols = 3 }: { works: Work[]; base: string
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={`${base}${x.src}`} alt="" width={x.w} height={x.h} loading="lazy" />
               </span>
+              {num && <em className="gl-n">{String(i + 1).padStart(2, '0')}</em>}
               <b>{x.t}</b>
               {x.meta && <small>{x.meta}</small>}
             </button>
