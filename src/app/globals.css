@@ -771,8 +771,8 @@ img { max-width: 100%; display: block; }
 .qpop { position: absolute; left: 50%; top: -6px; color: #ffc400; font-size: 26px; text-shadow: 0 0 0 #23324a, 2px 2px 0 #23324a; animation: qpop 0.8s ease-out forwards; pointer-events: none; }
 @keyframes qpop { from { transform: translate(-50%, 0); opacity: 1; } to { transform: translate(-50%, -60px); opacity: 0; } }
 .qcount { font-family: var(--pix); font-size: 13px; background: #fff; border: 2px solid var(--pk); border-radius: 8px; padding: 1px 8px; }
-.ground { overflow: hidden; }
-.bot { position: absolute; bottom: 98px; left: -60px; width: 40px; animation: walk 22s linear infinite, step 0.4s steps(2) infinite; }
+.ground { overflow: visible; }
+.bot { position: absolute; bottom: 118px; z-index: 2; left: -60px; width: 40px; animation: walk 22s linear infinite, step 0.4s steps(2) infinite; }
 @keyframes walk { from { left: -60px; } to { left: 105%; } }
 @keyframes step { 50% { transform: translateY(-3px); } }
 
