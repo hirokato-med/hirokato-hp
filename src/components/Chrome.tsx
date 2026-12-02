@@ -68,7 +68,6 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <ModeSwitch side="official" />
         <a className="hd-mail" href={LINKS.newsletter}>
           メルマガ
         </a>
@@ -99,7 +98,9 @@ export function Header() {
             <a href={LINKS.newsletter}>メルマガ</a>
           </nav>
         </details>
+        <span className="ms-slot" aria-hidden />
       </div>
+      <ModeSwitchFixed side="official" />
     </header>
   );
 }
@@ -171,6 +172,17 @@ export function Footer() {
  * 「OFFICIAL」（医師・医療戦略家としての顔）と「CREATIVE」（つくるのが好きな、人としての顔）を切り替えるスイッチ。
  * いまいる側が点いている。押すと反対側へ。
  */
+/** 切り替えボタンは、OFFICIAL と CREATIVE のどちらでも画面の同じ位置に固定する（本人：位置が動かないように） */
+export function ModeSwitchFixed({ side }: { side: "official" | "play" }) {
+  return (
+    <div className="ms-fixed">
+      <div className="wrap">
+        <ModeSwitch side={side} />
+      </div>
+    </div>
+  );
+}
+
 export function ModeSwitch({ side }: { side: "official" | "play" }) {
   const toPlay = side === "official";
   return (

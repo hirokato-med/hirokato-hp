@@ -702,3 +702,21 @@ img { max-width: 100%; display: block; }
 
 .mags img.mag-logo { object-fit: contain; background: #fff; padding: 14px; border: 1px solid var(--line); box-shadow: none; }
 #goods .gl + .c-note { margin-top: 22px; }
+
+/* 切り替えボタンは OFFICIAL・CREATIVE のどちらでも画面の同じ位置に固定（本人：位置が動かないように） */
+.ms-fixed { position: fixed; top: 0; left: 0; right: 0; z-index: 60; pointer-events: none; }
+.ms-fixed .wrap { display: flex; justify-content: flex-end; align-items: center; height: 80px; }
+.ms-fixed .mode-switch { pointer-events: auto; margin: 0 14px 0 0; box-sizing: border-box; height: 38px; }
+.ms-slot { flex: none; width: 178px; height: 38px; }
+.p-bar { min-height: 56px; box-sizing: border-box; }
+.mode-switch.is-play { height: 38px; }
+@media (max-width: 860px) {
+  .site-header .menu { margin-left: auto; }
+}
+@media (max-width: 560px) {
+  .ms-fixed .wrap { height: 64px; }
+  .p-header { padding: 8px 0; }
+  .p-bar { min-height: 48px; }
+  .ms-fixed .mode-switch { margin-right: 8px; }
+  .ms-slot { width: 146px; }
+}

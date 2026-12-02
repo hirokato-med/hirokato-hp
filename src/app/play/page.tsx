@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { ModeSwitch } from '@/components/Chrome';
+import { ModeSwitchFixed } from '@/components/Chrome';
 import { Gallery, type Work } from '@/components/Gallery';
 import { Island } from '@/components/Island';
 import { base } from '@/lib';
@@ -164,9 +164,10 @@ export default function PlayPage() {
                 </a>
               ))}
             </nav>
-            <ModeSwitch side="play" />
+            <span className="ms-slot" aria-hidden />
           </div>
         </div>
+        <ModeSwitchFixed side="play" />
       </header>
 
       <main id="top">
