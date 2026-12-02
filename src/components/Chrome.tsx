@@ -68,12 +68,7 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <a className="hd-mail" href={LINKS.newsletter}>
-          メルマガ
-        </a>
-        <Link className="hd-contact" href="/contact/">
-          お問い合わせ
-        </Link>
+        <RightGroup side="official" ghost />
         <details className="menu">
           <summary aria-label="メニュー">
             <svg
@@ -98,7 +93,6 @@ export function Header() {
             <a href={LINKS.newsletter}>メルマガ</a>
           </nav>
         </details>
-        <span className="ms-slot" aria-hidden />
       </div>
       <ModeSwitchFixed side="official" />
     </header>
@@ -172,15 +166,41 @@ export function Footer() {
  * 「OFFICIAL」（医師・医療戦略家としての顔）と「CREATIVE」（つくるのが好きな、人としての顔）を切り替えるスイッチ。
  * いまいる側が点いている。押すと反対側へ。
  */
-/** 切り替えボタンは、OFFICIAL と CREATIVE のどちらでも画面の同じ位置に固定する（本人：位置が動かないように） */
-export function ModeSwitchFixed({ side }: { side: "official" | "play" }) {
+/**
+ * 右上の並び「切り替え → メルマガ → お問い合わせ」（本人：この並び）。
+ * 切り替えボタンは OFFICIAL と CREATIVE のどちらでも画面の同じ位置に出るように、画面に固定した層に置く。
+ * ヘッダーの中には、同じ幅の見えない写し（ghost）を置いて場所をあける。
+ */
+function RightGroup({ side, ghost = false }: { side: "official" | "play"; ghost?: boolean }) {
   return (
-    <div className="ms-fixed">
-      <div className="wrap">
-        <ModeSwitch side={side} />
-      </div>
+    <div className={`ms-group${ghost ? " ms-ghost" : ""}`} aria-hidden={ghost || undefined} inert={ghost || undefined}>
+      <ModeSwitch side={side} />
+      <a className="hd-mail" href={LINKS.newsletter}>
+        メルマガ
+      </a>
+      <Link className="hd-contact" href="/contact/">
+        お問い合わせ
+      </Link>
+      {!ghost && <span className="ms-menu" aria-hidden />}
     </div>
   );
+}
+
+export function ModeSwitchFixed({ side }: { side: "official" | "play" }) {
+  return (
+    <>
+      <div className="ms-fixed">
+        <div className="wrap">
+          <RightGroup side={side} />
+        </div>
+      </div>
+    </>
+  );
+}
+
+/** ヘッダーの中に置く、見えない写し（CREATIVE 用） */
+export function RightGhost({ side }: { side: "official" | "play" }) {
+  return <RightGroup side={side} ghost />;
 }
 
 export function ModeSwitch({ side }: { side: "official" | "play" }) {

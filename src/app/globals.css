@@ -406,7 +406,6 @@ img { max-width: 100%; display: block; }
   .salon .sl-box { grid-template-columns: 1fr; padding: 26px 20px; gap: 22px; }
   .salon h2 { font-size: 24px; }
   .sl-what li { grid-template-columns: 1fr; gap: 0; }
-  .site-header .mode-switch { margin-left: auto; }
   .menu { display: block; }
   .books { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
@@ -703,22 +702,24 @@ img { max-width: 100%; display: block; }
 .mags img.mag-logo { object-fit: contain; background: #fff; padding: 14px; border: 1px solid var(--line); box-shadow: none; }
 #goods .gl + .c-note { margin-top: 22px; }
 
-/* 切り替えボタンは OFFICIAL・CREATIVE のどちらでも画面の同じ位置に固定（本人：位置が動かないように） */
+/* 右上の並び「切り替え → メルマガ → お問い合わせ」。切り替えは OFFICIAL・CREATIVE のどちらでも画面の同じ位置に固定（本人） */
 .ms-fixed { position: fixed; top: 0; left: 0; right: 0; z-index: 60; pointer-events: none; }
 .ms-fixed .wrap { display: flex; justify-content: flex-end; align-items: center; height: 80px; }
-.ms-fixed .mode-switch { pointer-events: auto; margin: 0 14px 0 0; box-sizing: border-box; height: 38px; }
-.ms-slot { flex: none; width: 178px; height: 38px; }
-.p-bar { min-height: 56px; box-sizing: border-box; }
+.ms-group { display: flex; align-items: center; gap: 14px; flex: none; }
+.ms-fixed .ms-group > * { pointer-events: auto; }
+.ms-group .mode-switch { box-sizing: border-box; height: 38px; }
+.ms-ghost { visibility: hidden; }
+.ms-menu { display: none; width: 36px; height: 36px; pointer-events: none !important; }
 .mode-switch.is-play { height: 38px; }
 @media (max-width: 860px) {
-  .site-header .menu { margin-left: auto; }
+  .ms-menu { display: block; }
+  .site-header .ms-ghost { margin-left: auto; }
+  .cv-hbar .ms-ghost { margin-left: auto; margin-right: 50px; }
 }
 @media (max-width: 560px) {
   .ms-fixed .wrap { height: 64px; }
-  .p-header { padding: 8px 0; }
-  .p-bar { min-height: 48px; }
-  .ms-fixed .mode-switch { margin-right: 8px; }
-  .ms-slot { width: 146px; }
+  .ms-group { gap: 12px; }
+  .cv-hbar .ms-ghost { margin-right: 48px; }
 }
 
 /* CREATIVE をもっと遊べる感じに（2026-12）：空のドット、はじけるドット、EXP、STAGE、？ブロック、歩くロボット */

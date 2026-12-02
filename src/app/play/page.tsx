@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { ModeSwitchFixed } from '@/components/Chrome';
+import { ModeSwitchFixed, RightGhost } from '@/components/Chrome';
 import { Gallery, type Work } from '@/components/Gallery';
 import { Gacha, PlayFx } from '@/components/PlayFx';
 import { base } from '@/lib';
@@ -205,7 +205,7 @@ export default function PlayPage() {
               </a>
             ))}
           </nav>
-          <span className="ms-slot" aria-hidden />
+          <RightGhost side="play" />
         </div>
         <ModeSwitchFixed side="play" />
       </header>
