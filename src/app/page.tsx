@@ -113,7 +113,7 @@ type Book = { part?: string; title: string; role: string; publisher: string; yea
 const books: { featured: Record<string, Book[]>; all: Book[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'books.json'), 'utf8'));
 /** 著書の分け方（本人の指示：単著と共著を分ける） */
 const BOOK_GROUPS: { key: string; label: string; note?: string }[] = [
-  { key: '単著', label: '単著', note: '編著をふくみます。数学の本は、医学部時代に予備校で教えていたころのものです。' },
+  { key: '単著', label: '単著・編著', note: '数学の本は、医学部時代に予備校で教えていたころのものです。' },
   { key: '共著', label: '共著' },
 ];
 const LIST_GROUPS = ['単著', '共著'];
@@ -185,7 +185,7 @@ export default function Home() {
                 <em>つくるのか。</em>
               </h1>
               <p className="hero-lead">
-                「失明をなくしたい」と眼科医になり、厚生労働省で制度づくりに携わり、アイリスを共同創業して日本初のAI医療機器を世に出した。いまの軸は「2100年まで続く、あたらしい医療のモデルをつくる」こと。人と企業をつなぎ、次の世代が生きる社会から逆算して動く。
+                「失明をなくしたい」と眼科医になり、厚生労働省で制度づくりに携わり、アイリスを共同創業して日本初のAI新医療機器を世に出した。いまの軸は「2100年まで続く、あたらしい医療のモデルをつくる」こと。人と企業をつなぎ、次の世代が生きる社会から逆算して動く。
               </p>
               <Link className="omoi" href="/profile/">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -311,7 +311,7 @@ export default function Home() {
         {/* 著書（data/books.json。押すと Amazon へ） */}
         <section className="sec c-teal" id="books">
           <div className="wrap">
-            <Chapter en="BOOKS" title="著書" lead={`『医療4.0』から『0次予防から始まる健康国家戦略』まで。単著と共著をあわせて ${books.all.length} 冊（版ちがいを含む）。`} />
+            <Chapter en="BOOKS" title="著書" lead="『医療4.0』から『0次予防から始まる健康国家戦略』まで。共著を含め50冊以上。" />
             {BOOK_GROUPS.map((g) => (
               <div key={g.key} className="bk-group">
                 <h3 className="sub-h">
