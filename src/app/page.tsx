@@ -17,6 +17,8 @@ const NUMBERS = [
 /** 主な実績（年の順） */
 const HIGHLIGHTS = [
   { y: '2016', t: '厚生労働省 医系技官', s: '医療ベンチャー政策・法律制定に従事' },
+  { y: '2017', t: 'オンライン診療の保険点数化を提言', s: '国の会議で、遠隔診療の制度課題を報告' },
+  { y: '2018', t: '著書『医療4.0』刊行', s: '日経BP' },
   { y: '2022', t: '日本初のAI新医療機器「nodoca」', s: 'アイリスで薬事承認・保険適用を実現' },
   { y: '2023', t: 'Startup World Cup 2023 世界大会 優勝', s: 'アイリス株式会社' },
   { y: '2025', t: '第7回 日本医療研究開発大賞 スタートアップ奨励賞', s: 'アイリス株式会社' },
@@ -178,7 +180,7 @@ export default function Home() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img className="hero-motif" src={`${base}/img/motif/hero.webp`} srcSet={`${base}/img/motif/hero-sp.webp 900w, ${base}/img/motif/hero.webp 1600w`} sizes="(max-width: 860px) 100vw, 1120px" alt="" fetchPriority="high" />
             <div className="hero-copy">
-              <p className="kicker">{PROFILE_TITLE}　加藤浩晃 オフィシャルサイト</p>
+              <p className="kicker">「医療4.0」提唱者　{PROFILE_TITLE} 加藤浩晃</p>
               <h1>
                 どんな未来を、
                 <br />
@@ -232,7 +234,7 @@ export default function Home() {
           <div className="wrap">
             <div className="iryo4">
               <div className="i4-l">
-                <span className="i4-k">主宰メディア</span>
+                <span className="i4-k">提唱者として主宰するメディア</span>
                 <a className="i4-logo" href={LINKS.iryo4}>
                   <Mark size={58} />
                   <span>
@@ -305,6 +307,79 @@ export default function Home() {
             <a className="pdf-link" href={img(s.profile.pdf)!}>
               執筆・講演 実績一覧（PDF）→
             </a>
+          </div>
+        </section>
+
+        {/* 公職 */}
+        <section className="sec c-red" id="public">
+          <div className="wrap">
+            <Chapter en="POLICY" title="政策提言・公職" lead="政策提言をまとめ、国の会議で制度の課題を伝えてきました。国の研究班や学会、業界団体で、制度づくりにも関わっています。" />
+            <h3 className="sub-h">制度づくりに関わったこと</h3>
+            <ol className="outcomes">
+              {policy.outcomes.map((x) => (
+                <li key={x.title}>
+                  <time>{x.year}</time>
+                  <b>{x.title}</b>
+                  <p>{x.text}</p>
+                </li>
+              ))}
+            </ol>
+            <h3 className="sub-h">政策提言</h3>
+            <ul className="policy">
+              {policy.proposals.map((x) => {
+                const inner = (
+                  <>
+                    <span className={x.img ? 'pl-img' : 'pl-img pl-text'}>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      {x.img ? <img src={img(x.img)!} alt="" loading="lazy" /> : <b>{x.title}</b>}
+                    </span>
+                    <span className="pl-body">
+                      <time>{x.date}</time>
+                      <b>{x.title}</b>
+                      <small>{x.org}</small>
+                      <em>{x.role}</em>
+                    </span>
+                  </>
+                );
+                return <li key={x.title}>{x.url ? <a href={x.url}>{inner}</a> : <div>{inner}</div>}</li>;
+              })}
+            </ul>
+            <ul className="policy-reports">
+              {policy.reports.map((x) => (
+                <li key={x.title}>
+                  <time>{x.date}</time>
+                  <span>
+                    {x.url ? <a href={x.url}>{x.title}</a> : x.title}
+                    <small>{x.role}</small>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <h3 className="sub-h">公職・委員</h3>
+            <div className="gy-cards">
+              {s.gyosei.map((g) => (
+                <div key={g.text}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={img(g.img)!} alt="" loading="lazy" />
+                  <p>{g.text}</p>
+                </div>
+              ))}
+            </div>
+            <ul className="gyosei">
+              {s.gyosei_list.slice(0, 12).map((g) => (
+                <li key={g}>{g}</li>
+              ))}
+            </ul>
+            {s.gyosei_list.length > 12 && (
+              <details className="more">
+                <summary>ほか {s.gyosei_list.length - 12} 件を見る</summary>
+                <ul className="gyosei">
+                  {s.gyosei_list.slice(12).map((g) => (
+                    <li key={g}>{g}</li>
+                  ))}
+                </ul>
+              </details>
+            )}
           </div>
         </section>
 
@@ -604,79 +679,6 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-            )}
-          </div>
-        </section>
-
-        {/* 公職 */}
-        <section className="sec c-red" id="public">
-          <div className="wrap">
-            <Chapter en="POLICY" title="政策提言・公職" lead="政策提言をまとめ、国の会議で制度の課題を伝えてきました。国の研究班や学会、業界団体で、制度づくりにも関わっています。" />
-            <h3 className="sub-h">制度づくりに関わったこと</h3>
-            <ol className="outcomes">
-              {policy.outcomes.map((x) => (
-                <li key={x.title}>
-                  <time>{x.year}</time>
-                  <b>{x.title}</b>
-                  <p>{x.text}</p>
-                </li>
-              ))}
-            </ol>
-            <h3 className="sub-h">政策提言</h3>
-            <ul className="policy">
-              {policy.proposals.map((x) => {
-                const inner = (
-                  <>
-                    <span className={x.img ? 'pl-img' : 'pl-img pl-text'}>
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      {x.img ? <img src={img(x.img)!} alt="" loading="lazy" /> : <b>{x.title}</b>}
-                    </span>
-                    <span className="pl-body">
-                      <time>{x.date}</time>
-                      <b>{x.title}</b>
-                      <small>{x.org}</small>
-                      <em>{x.role}</em>
-                    </span>
-                  </>
-                );
-                return <li key={x.title}>{x.url ? <a href={x.url}>{inner}</a> : <div>{inner}</div>}</li>;
-              })}
-            </ul>
-            <ul className="policy-reports">
-              {policy.reports.map((x) => (
-                <li key={x.title}>
-                  <time>{x.date}</time>
-                  <span>
-                    {x.url ? <a href={x.url}>{x.title}</a> : x.title}
-                    <small>{x.role}</small>
-                  </span>
-                </li>
-              ))}
-            </ul>
-            <h3 className="sub-h">公職・委員</h3>
-            <div className="gy-cards">
-              {s.gyosei.map((g) => (
-                <div key={g.text}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={img(g.img)!} alt="" loading="lazy" />
-                  <p>{g.text}</p>
-                </div>
-              ))}
-            </div>
-            <ul className="gyosei">
-              {s.gyosei_list.slice(0, 12).map((g) => (
-                <li key={g}>{g}</li>
-              ))}
-            </ul>
-            {s.gyosei_list.length > 12 && (
-              <details className="more">
-                <summary>ほか {s.gyosei_list.length - 12} 件を見る</summary>
-                <ul className="gyosei">
-                  {s.gyosei_list.slice(12).map((g) => (
-                    <li key={g}>{g}</li>
-                  ))}
-                </ul>
-              </details>
             )}
           </div>
         </section>
