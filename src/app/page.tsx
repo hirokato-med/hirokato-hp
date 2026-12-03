@@ -13,6 +13,21 @@ const NUMBERS = [
   { n: '50', u: '冊以上', t: '著書（共著を含む）', c: '#f29100' },
 ];
 
+/** 代表実績（構想・制度・実装・伴走）。nodoca は「日本で初めて『新医療機器』として承認されたAI搭載医療機器」の条件を省かない。制度は「一助」の書き方 */
+const PROOFS = [
+  { k: '構想', t: '「医療4.0」を提唱', s: '2017年から、医療の変化を「多角化・個別化・主体化」で読み解く。著書『医療4.0』（日経BP、2018年）。', more: '医療4.0とは', href: '#iryo4', c: '#1f9ad9' },
+  { k: '制度', t: '元 厚生労働省', s: '医療ベンチャー政策に携わり、MEDISO の立ち上げや「オンライン診療料」の新設などの一助に。', more: '制度づくりに関わったこと', href: '#public', c: '#2fa85a' },
+  { k: '実装', t: 'アイリスを共同創業', s: 'AI医療機器「nodoca」は、日本で初めて「新医療機器」として承認されたAI搭載医療機器。チームで承認・保険適用を実現。', more: '主な実績', href: '#works', c: '#00a89c' },
+  { k: '伴走', t: '200事業以上', s: '大企業・自治体・スタートアップ100社以上の新規事業に伴走。講演・顧問・事業の相談を受けています。', more: '相談する', href: `${base}/contact/`, c: '#f29100' },
+];
+/** 厚みを補う数字 */
+const FACTS: [string, string][] = [
+  ['1,500件以上', '眼科手術の執刀'],
+  ['50冊以上', '著書（共著を含む）'],
+  ['2017年〜', 'ヘルスケアビジネス研究会を主宰'],
+  ['臨床教授', '東京科学大学医学部'],
+];
+
 /** 主な実績（確定版プロフィールにある事実だけ。受賞は「共同創業したアイリス株式会社が受賞」の形） */
 /** 主な実績（年の順） */
 const HIGHLIGHTS = [
@@ -113,7 +128,7 @@ type Book = { part?: string; title: string; role: string; publisher: string; yea
 const books: { featured: Record<string, Book[]>; all: Book[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'books.json'), 'utf8'));
 /** 著書の分け方（本人の指示：単著と共著を分ける） */
 const BOOK_GROUPS: { key: string; label: string; note?: string }[] = [
-  { key: '単著', label: '単著', note: '編著をふくみます。数学の本は、医学部時代に予備校で教えていたころのものです。' },
+  { key: '単著', label: '単著・編著', note: '数学の本は、医学部時代に予備校で教えていたころのものです。' },
   { key: '共著', label: '共著' },
 ];
 const LIST_GROUPS = ['単著', '共著'];
@@ -178,15 +193,17 @@ export default function Home() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img className="hero-motif" src={`${base}/img/motif/hero.webp`} srcSet={`${base}/img/motif/hero-sp.webp 900w, ${base}/img/motif/hero.webp 1600w`} sizes="(max-width: 860px) 100vw, 1120px" alt="" fetchPriority="high" />
             <div className="hero-copy">
-              <p className="kicker">{PROFILE_TITLE}　加藤浩晃 オフィシャルサイト</p>
+              <p className="kicker">「医療4.0」の提唱者</p>
               <h1>
                 どんな未来を、
                 <br />
                 <em>つくるのか。</em>
               </h1>
-              <p className="hero-lead">
-                「失明をなくしたい」と眼科医になり、厚生労働省で制度づくりに携わり、アイリスを共同創業して日本初のAI医療機器を世に出した。いまの軸は「2100年まで続く、あたらしい医療のモデルをつくる」こと。人と企業をつなぎ、次の世代が生きる社会から逆算して動く。
+              <p className="hero-sub">医療の未来を、構想から実装まで。</p>
+              <p className="hero-name">
+                加藤浩晃<span>{PROFILE_TITLE}</span>
               </p>
+              <p className="hero-lead">眼科医として現場を知り、厚生労働省で制度づくりに携わり、アイリスを共同創業してAI医療機器を社会に届けた。臨床・政策・事業をつなぎ、医療の未来を構想し、実装する。</p>
               <Link className="omoi" href="/profile/">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={`${base}/img/kato-2026.webp`} alt="" />
@@ -204,25 +221,22 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 数字で見る */}
-        <section className="wrap numbers" aria-label="数字で見る加藤浩晃">
-          {NUMBERS.map((x) => (
-            <div key={x.t} style={{ '--nc': x.c } as React.CSSProperties}>
-              <b>
-                {x.n}
-                <small>{x.u}</small>
-              </b>
-              <span>{x.t}</span>
-            </div>
+        {/* 代表実績：構想・制度・実装・伴走（初めて来た人に「何の人か」が一目でわかるように） */}
+        <section className="wrap proofs" aria-label="代表実績">
+          {PROOFS.map((x) => (
+            <a key={x.k} href={x.href} style={{ '--pc': x.c } as React.CSSProperties}>
+              <span className="pf-k">{x.k}</span>
+              <b>{x.t}</b>
+              <small>{x.s}</small>
+              <i>{x.more} →</i>
+            </a>
           ))}
         </section>
-
-        {/* 4つの顔 */}
-        <section className="wrap hero-roles" aria-label="4つの顔">
-          {ROLES.map((r) => (
-            <span key={r.k} style={{ '--rc': r.c } as React.CSSProperties}>
-              <b>{r.k}</b>
-              {r.t}
+        <section className="wrap facts" aria-label="数字で見る加藤浩晃">
+          {FACTS.map(([n, t]) => (
+            <span key={t}>
+              <b>{n}</b>
+              {t}
             </span>
           ))}
         </section>
@@ -311,7 +325,7 @@ export default function Home() {
         {/* 著書（data/books.json。押すと Amazon へ） */}
         <section className="sec c-teal" id="books">
           <div className="wrap">
-            <Chapter en="BOOKS" title="著書" lead={`『医療4.0』から『0次予防から始まる健康国家戦略』まで。単著と共著をあわせて ${books.all.length} 冊（版ちがいを含む）。`} />
+            <Chapter en="BOOKS" title="著書" lead="『医療4.0』から『0次予防から始まる健康国家戦略』まで。共著を含め50冊以上。" />
             {BOOK_GROUPS.map((g) => (
               <div key={g.key} className="bk-group">
                 <h3 className="sub-h">
