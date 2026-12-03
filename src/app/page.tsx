@@ -20,18 +20,6 @@ const PROOFS = [
   { k: '実装', t: 'アイリスを共同創業', s: 'AI医療機器「nodoca」は、日本で初めて「新医療機器」として承認されたAI搭載医療機器。チームで承認・保険適用を実現。', more: '主な実績', href: '#works', c: '#00a89c' },
   { k: '伴走', t: '200事業以上', s: '大企業・自治体・スタートアップ100社以上の新規事業に伴走。講演・顧問・事業の相談を受けています。', more: '相談する', href: `${base}/contact/`, c: '#f29100' },
 ];
-/** 医療4.0 の3つの変化（医療4.0「なぜ医療4.0を提唱したのか」の言葉） */
-const CONCEPT = [
-  { k: '多角化', t: '医療との接点が、病院の外へ広がる。', c: '#1f9ad9' },
-  { k: '個別化', t: '一人ひとりに合った医療が届く。', c: '#00a89c' },
-  { k: '主体化', t: '患者・生活者自身が、健康に主体的に関わる。', c: '#2fa85a' },
-];
-/** 代表実績に出す3つ（data/policy.json の outcomes から。立場は Claude の下書き） */
-const RECORD = [
-  { k: '制度', title: 'MEDISO', role: '厚生労働省 医系技官として', c: '#2fa85a' },
-  { k: '制度', title: 'オンライン診療料', role: '日本医療ベンチャー協会 理事として', c: '#2fa85a' },
-  { k: '実装', title: 'AI医療機器で診療報酬', role: 'アイリス共同創業者として', c: '#00a89c' },
-];
 /** 厚みを補う数字 */
 const FACTS: [string, string][] = [
   ['1,500件以上', '眼科手術の執刀'],
@@ -253,27 +241,12 @@ export default function Home() {
           ))}
         </section>
 
-        {/* 「医療4.0」という考え方を先に。メディアはそのあと（医療4.0 の「なぜ医療4.0を提唱したのか」の言葉から） */}
-        <section className="sec c-blue" id="iryo4">
+        {/* 主宰メディア 医療4.0 */}
+        <section className="sec" id="iryo4">
           <div className="wrap">
-            <Chapter en="CONCEPT" title="「医療4.0」とは" lead="日本の医療は、およそ20年ごとに形を変えてきました。2020年からの20年を、デジタルで医療のあり方そのものが変わる「医療4.0」と呼び、2018年の著書『医療4.0』から提唱しています。" />
-            <ol className="concept">
-              {CONCEPT.map((x, i) => (
-                <li key={x.k} style={{ '--cc2': x.c } as React.CSSProperties}>
-                  <span>{String(i + 1).padStart(2, '0')}</span>
-                  <b>{x.k}</b>
-                  <p>{x.t}</p>
-                </li>
-              ))}
-              <li className="cc-zero">
-                <span>→</span>
-                <b>0次予防</b>
-                <p>3つが重なったとき、病気になりにくい構造を社会の側で設計する「0次予防」が始まる。</p>
-              </li>
-            </ol>
             <div className="iryo4">
               <div className="i4-l">
-                <span className="i4-k">この視点で読み解く、主宰メディア</span>
+                <span className="i4-k">主宰メディア</span>
                 <a className="i4-logo" href={LINKS.iryo4}>
                   <Mark size={58} />
                   <span>
@@ -302,60 +275,6 @@ export default function Home() {
                 </ul>
               </div>
             </div>
-          </div>
-        </section>
-
-        {/* 代表実績：どんな課題に、どの立場で関わり、何につながったか（文は data/policy.json の本人確認ずみの文） */}
-        <section className="sec c-green" id="record">
-          <div className="wrap">
-            <Chapter en="TRACK RECORD" title="代表実績" lead="どんな課題に、どの立場で関わり、何につながったか。" more={{ href: '#public', label: '制度づくりに関わったことをすべて見る' }} />
-            <ul className="record">
-              {RECORD.map((r) => {
-                const o = policy.outcomes.find((x) => x.title.startsWith(r.title))!;
-                return (
-                  <li key={r.title} style={{ '--rc2': r.c } as React.CSSProperties}>
-                    <span className="rc-k">{r.k}</span>
-                    <time>{o.year}</time>
-                    <b>{o.title}</b>
-                    <em>{r.role}</em>
-                    <p>{o.text}</p>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-        </section>
-
-        {/* ご相談いただけること（問い合わせ・研究会への入口） */}
-        <section className="sec c-orange" id="consult">
-          <div className="wrap">
-            <Chapter en="SERVICES" title="ご相談いただけること" lead="医療の未来を見据えた構想づくりから、制度を踏まえた事業化まで。" />
-            <ul className="consult">
-              <li>
-                <span>01</span>
-                <b>講演</b>
-                <p>{themes.groups.map((g) => g.t).join('／')}</p>
-                <Link href="/contact/?type=講演">講演を依頼する →</Link>
-              </li>
-              <li>
-                <span>02</span>
-                <b>事業・顧問の相談</b>
-                <p>事業戦略・新規事業・投資の相談。大企業・自治体・スタートアップ100社以上、200事業以上に伴走してきました。</p>
-                <Link href="/contact/?type=顧問">相談する →</Link>
-              </li>
-              <li>
-                <span>03</span>
-                <b>取材・執筆</b>
-                <p>医療DX・AI・ヘルスケアビジネス・医療政策について、取材や寄稿をお受けしています。</p>
-                <Link href="/contact/?type=取材">取材を依頼する →</Link>
-              </li>
-              <li className="cs-salon">
-                <span>04</span>
-                <b>ヘルスケアビジネス研究会</b>
-                <p>医療・ヘルスケアで事業をする人が集まる会員制の研究会。2017年から主宰しています。</p>
-                <a href="#salon">研究会を見る →</a>
-              </li>
-            </ul>
           </div>
         </section>
 
