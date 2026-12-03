@@ -910,3 +910,35 @@ img { max-width: 100%; display: block; }
   .hero-name { font-size: 20px; }
   .facts { gap: 6px 18px; padding: 10px 14px; }
 }
+/* 医療4.0の考え方・代表実績・ご相談いただけること（2026-12 第2段階） */
+.concept { list-style: none; margin: 0 0 26px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.concept li { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; border-radius: 16px; background: #fff; border: 1px solid var(--line); border-left: 5px solid var(--cc2); }
+.concept span { font-family: var(--num); font-size: 13px; font-weight: 700; color: var(--cc2); }
+.concept b { font-size: 22px; font-weight: 900; }
+.concept p { margin: 0; font-size: 13.5px; line-height: 1.75; color: #3b4250; }
+.concept .cc-zero { --cc2: #f29100; background: linear-gradient(135deg, #fff8ea, #fff); }
+.record { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.record li { display: flex; flex-direction: column; gap: 4px; padding: 20px 22px; border-radius: 16px; background: var(--paper); border-top: 5px solid var(--rc2); }
+.rc-k { align-self: flex-start; font-size: 11.5px; font-weight: 900; letter-spacing: 0.2em; color: #fff; background: var(--rc2); border-radius: 6px; padding: 2px 9px; margin-bottom: 4px; }
+.record time { font-family: var(--num); font-size: 13px; font-weight: 700; color: var(--sub); }
+.record b { font-size: 18px; font-weight: 900; line-height: 1.45; }
+.record em { font-style: normal; font-size: 12.5px; font-weight: 800; color: var(--rc2); }
+.record p { margin: 4px 0 0; font-size: 13.5px; line-height: 1.85; color: #3b4250; }
+.consult { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.consult li { display: flex; flex-direction: column; gap: 6px; padding: 20px; border-radius: 16px; background: #fff; border: 1px solid var(--line); }
+.consult span { font-family: var(--num); font-size: 26px; font-weight: 600; color: #f29100; line-height: 1; }
+.consult b { font-size: 18px; font-weight: 900; }
+.consult p { margin: 0; flex: 1; font-size: 13px; line-height: 1.8; color: #3b4250; }
+.consult a { align-self: flex-start; margin-top: 8px; padding: 8px 16px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 13px; font-weight: 800; text-decoration: none; }
+.consult .cs-salon { background: linear-gradient(135deg, #f1f8fd, #f3faf4 55%, #fff8ea); }
+.consult .cs-salon a { background: var(--grad); }
+@media (max-width: 860px) {
+  .concept, .consult { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .record { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .concept { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .concept li { padding: 14px; }
+  .concept b { font-size: 18px; }
+  .consult { grid-template-columns: 1fr; }
+}
