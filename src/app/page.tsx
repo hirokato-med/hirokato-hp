@@ -310,79 +310,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 公職 */}
-        <section className="sec c-red" id="public">
-          <div className="wrap">
-            <Chapter en="POLICY" title="政策提言・公職" lead="政策提言をまとめ、国の会議で制度の課題を伝えてきました。国の研究班や学会、業界団体で、制度づくりにも関わっています。" />
-            <h3 className="sub-h">制度づくりに関わったこと</h3>
-            <ol className="outcomes">
-              {policy.outcomes.map((x) => (
-                <li key={x.title}>
-                  <time>{x.year}</time>
-                  <b>{x.title}</b>
-                  <p>{x.text}</p>
-                </li>
-              ))}
-            </ol>
-            <h3 className="sub-h">政策提言</h3>
-            <ul className="policy">
-              {policy.proposals.map((x) => {
-                const inner = (
-                  <>
-                    <span className={x.img ? 'pl-img' : 'pl-img pl-text'}>
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      {x.img ? <img src={img(x.img)!} alt="" loading="lazy" /> : <b>{x.title}</b>}
-                    </span>
-                    <span className="pl-body">
-                      <time>{x.date}</time>
-                      <b>{x.title}</b>
-                      <small>{x.org}</small>
-                      <em>{x.role}</em>
-                    </span>
-                  </>
-                );
-                return <li key={x.title}>{x.url ? <a href={x.url}>{inner}</a> : <div>{inner}</div>}</li>;
-              })}
-            </ul>
-            <ul className="policy-reports">
-              {policy.reports.map((x) => (
-                <li key={x.title}>
-                  <time>{x.date}</time>
-                  <span>
-                    {x.url ? <a href={x.url}>{x.title}</a> : x.title}
-                    <small>{x.role}</small>
-                  </span>
-                </li>
-              ))}
-            </ul>
-            <h3 className="sub-h">公職・委員</h3>
-            <div className="gy-cards">
-              {s.gyosei.map((g) => (
-                <div key={g.text}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={img(g.img)!} alt="" loading="lazy" />
-                  <p>{g.text}</p>
-                </div>
-              ))}
-            </div>
-            <ul className="gyosei">
-              {s.gyosei_list.slice(0, 12).map((g) => (
-                <li key={g}>{g}</li>
-              ))}
-            </ul>
-            {s.gyosei_list.length > 12 && (
-              <details className="more">
-                <summary>ほか {s.gyosei_list.length - 12} 件を見る</summary>
-                <ul className="gyosei">
-                  {s.gyosei_list.slice(12).map((g) => (
-                    <li key={g}>{g}</li>
-                  ))}
-                </ul>
-              </details>
-            )}
-          </div>
-        </section>
-
         {/* 著書（data/books.json。押すと Amazon へ） */}
         <section className="sec c-teal" id="books">
           <div className="wrap">
@@ -679,6 +606,79 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
+            )}
+          </div>
+        </section>
+
+        {/* 公職 */}
+        <section className="sec c-red" id="public">
+          <div className="wrap">
+            <Chapter en="POLICY" title="政策提言・公職" lead="政策提言をまとめ、国の会議で制度の課題を伝えてきました。国の研究班や学会、業界団体で、制度づくりにも関わっています。" />
+            <h3 className="sub-h">制度づくりに関わったこと</h3>
+            <ol className="outcomes">
+              {policy.outcomes.map((x) => (
+                <li key={x.title}>
+                  <time>{x.year}</time>
+                  <b>{x.title}</b>
+                  <p>{x.text}</p>
+                </li>
+              ))}
+            </ol>
+            <h3 className="sub-h">政策提言</h3>
+            <ul className="policy">
+              {policy.proposals.map((x) => {
+                const inner = (
+                  <>
+                    <span className={x.img ? 'pl-img' : 'pl-img pl-text'}>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      {x.img ? <img src={img(x.img)!} alt="" loading="lazy" /> : <b>{x.title}</b>}
+                    </span>
+                    <span className="pl-body">
+                      <time>{x.date}</time>
+                      <b>{x.title}</b>
+                      <small>{x.org}</small>
+                      <em>{x.role}</em>
+                    </span>
+                  </>
+                );
+                return <li key={x.title}>{x.url ? <a href={x.url}>{inner}</a> : <div>{inner}</div>}</li>;
+              })}
+            </ul>
+            <ul className="policy-reports">
+              {policy.reports.map((x) => (
+                <li key={x.title}>
+                  <time>{x.date}</time>
+                  <span>
+                    {x.url ? <a href={x.url}>{x.title}</a> : x.title}
+                    <small>{x.role}</small>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <h3 className="sub-h">公職・委員</h3>
+            <div className="gy-cards">
+              {s.gyosei.map((g) => (
+                <div key={g.text}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={img(g.img)!} alt="" loading="lazy" />
+                  <p>{g.text}</p>
+                </div>
+              ))}
+            </div>
+            <ul className="gyosei">
+              {s.gyosei_list.slice(0, 12).map((g) => (
+                <li key={g}>{g}</li>
+              ))}
+            </ul>
+            {s.gyosei_list.length > 12 && (
+              <details className="more">
+                <summary>ほか {s.gyosei_list.length - 12} 件を見る</summary>
+                <ul className="gyosei">
+                  {s.gyosei_list.slice(12).map((g) => (
+                    <li key={g}>{g}</li>
+                  ))}
+                </ul>
+              </details>
             )}
           </div>
         </section>
