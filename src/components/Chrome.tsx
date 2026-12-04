@@ -174,7 +174,8 @@ export function Footer() {
 function RightGroup({ side, ghost = false }: { side: "official" | "play"; ghost?: boolean }) {
   return (
     <div className={`ms-group${ghost ? " ms-ghost" : ""}`} aria-hidden={ghost || undefined} inert={ghost || undefined}>
-      <ModeSwitch side={side} />
+      {/* OFFICIAL 側の切り替えは、本人の指示でいったん外している（2026年12月） */}
+      {side === "play" && <ModeSwitch side={side} />}
       <a className="hd-mail" href={LINKS.newsletter}>
         メルマガ
       </a>
