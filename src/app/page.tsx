@@ -410,7 +410,8 @@ export default function Home() {
                     )}
                     <span>
                       <em>
-                        <strong className="se-n">{r.countLabel ?? (r.count && r.count > 1 ? `全${r.count}回` : '連載')}</strong>
+                        {(r.countLabel ?? '').includes('連載中') && <span className="se-live">連載中</span>}
+                        <strong className="se-n">{(r.countLabel ?? (r.count && r.count > 1 ? `全${r.count}回` : '連載')).replace('・連載中', '')}</strong>
                         <span className="se-p">
                           {r.from.slice(0, 7)}〜{r.to && !(r.countLabel ?? '').includes('連載中') ? r.to.slice(0, 7) : ''}
                         </span>
@@ -420,7 +421,7 @@ export default function Home() {
                     </span>
                   </>
                 );
-                return <li key={r.media}>{r.latest.url ? <a href={r.latest.url}>{inner}</a> : <div>{inner}</div>}</li>;
+                return <li key={r.media} className={(r.countLabel ?? '').includes('連載中') ? 'is-live' : undefined}>{r.latest.url ? <a href={r.latest.url}>{inner}</a> : <div>{inner}</div>}</li>;
               })}
             </ul>
             <details className="more">
