@@ -286,18 +286,7 @@ export default function Home() {
                   <img src={img(p.img)!} alt="" loading="lazy" />
                   <span className="pk-k">{p.label}</span>
                   <b>{p.title}</b>
-                  {p.steps ? (
-                    <dl className="pk-steps">
-                      {p.steps.map(([k, v]) => (
-                        <div key={k}>
-                          <dt>{k}</dt>
-                          <dd>{v}</dd>
-                        </div>
-                      ))}
-                    </dl>
-                  ) : (
-                    <p>{p.text.join('')}</p>
-                  )}
+                  <p>{p.text.join('')}</p>
                 </a>
               ))}
             </div>

@@ -12,7 +12,7 @@ export type Item = { date?: string; title: string; img?: string | null; url?: st
 export const byDate = <T extends { date?: string | null }>(a: T[]) =>
   [...a].sort((x, y) => (y.date ?? '').localeCompare(x.date ?? ''));
 export type Site = {
-  pick: { label: string; img: string; title: string; text: string[]; url?: string; steps?: [string, string][] }[];
+  pick: { label: string; img: string; title: string; text: string[]; url?: string }[];
   result: Item[];
   result_more: { text: string; url: string | null }[];
   snsmedia: { caption: string; url: string; img: string }[];
