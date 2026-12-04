@@ -889,7 +889,3 @@ img { max-width: 100%; display: block; }
 /* 連載中だけ目立たせる */
 .series em .se-live { display: inline-block; align-self: center; font-size: 11.5px; font-weight: 900; color: #fff; background: var(--red); border-radius: 999px; padding: 1px 10px; letter-spacing: 0.06em; }
 .series li.is-live .se-n { color: var(--red); }
-/* 雑誌：記事の種類（表紙・巻頭・特集は目立つ色） */
-.mags time { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
-.mg-t { font-family: var(--font); font-size: 10.5px; font-weight: 800; color: var(--sub); background: #eef1f5; border-radius: 4px; padding: 0 6px; line-height: 1.7; }
-.mg-t.big { color: #fff; background: var(--red); }
