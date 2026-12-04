@@ -165,7 +165,7 @@ type Policy = { committees: { years: string; org: string; name: string; role: st
 const policy: Policy = JSON.parse(readFileSync(join(process.cwd(), 'data', 'policy.json'), 'utf8'));
 const ichushi: Ichu[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'ichushi.json'), 'utf8'));
 const press: Press[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'press.json'), 'utf8'));
-const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[]; articles: { date: string; title: string; media: string; img?: string | null; logo?: boolean }[]; episodes: { series: string; items: { date: string; title: string; url: string }[] }[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
+const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[]; articles: { date: string; title: string; media: string; img?: string | null; logo?: boolean; type?: string }[]; episodes: { series: string; items: { date: string; title: string; url: string }[] }[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
 
 export default function Home() {
   const s = site();
@@ -462,7 +462,10 @@ export default function Home() {
                       {m.media.replace(/\s?\d{4}年.*$|\s?(Vol\.|\d+巻).*$/, '')}
                     </span>
                   )}
-                  <time>{m.date}</time>
+                  <time>
+                    {m.date}
+                    {m.type && <span className={`mg-t${/表紙|巻頭|特集インタビュー/.test(m.type) ? ' big' : ''}`}>{m.type}</span>}
+                  </time>
                   <b>{m.media}</b>
                   {m.title && <small>{m.title}</small>}
                 </li>

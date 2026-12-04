@@ -4402,317 +4402,368 @@
    "date": "2026.12",
    "media": "QOL VIEW 2026年12月号",
    "title": "Changer「臨床から行政、事業へと活動を広げ 未来の医療をつくる人を全力支援」（インタビュー）",
-   "img": "/img/mags/qolview202612.webp"
+   "img": "/img/mags/qolview202612.webp",
+   "type": "表紙・インタビュー"
   },
   {
    "date": "2026.11",
    "media": "社会保険旬報 No.3018",
    "title": "市販後に明らかになる医療機器の価値を、保険はどう再評価するのか",
-   "img": "/img/mags/junpo3018.webp"
+   "img": "/img/mags/junpo3018.webp",
+   "type": "寄稿"
   },
   {
    "date": "2026.09",
    "title": "災害時の遠隔医療・モバイル診療の活用と今後の展望",
    "media": "あたらしい眼科 2026年9月号",
-   "img": "/img/mags/atarashi202609.webp"
+   "img": "/img/mags/atarashi202609.webp",
+   "type": "寄稿"
   },
   {
    "date": "2026.08",
    "title": "見えない不調が組織のリスクに 企業が進める男性更年期支援策",
    "media": "月刊総務 2026年8月号",
-   "img": "/img/mags/somu202608.webp"
+   "img": "/img/mags/somu202608.webp",
+   "type": "寄稿"
   },
   {
    "date": "2026.08",
    "title": "NEJM/JAMA 出典付きAIの到来と外来診療のパラダイム変化：OpenEvidenceが何を変えるか",
    "media": "医学教育 57巻4号",
-   "img": "/img/mags/igakukyoiku5704.webp"
+   "img": "/img/mags/igakukyoiku5704.webp",
+   "type": "寄稿"
   },
   {
    "date": "2026.04",
    "title": "炎症プロファイルから生物学的年齢を推定するAIモデル",
    "media": "アンチ・エイジング医学 Vol.22 No.2",
-   "img": "/img/mags/antiaging2202.webp"
+   "img": "/img/mags/antiaging2202.webp",
+   "type": "寄稿"
   },
   {
    "date": "2026.04",
    "media": "TKC医業経営情報 2026年4月号",
    "title": "巻頭インタビュー",
    "img": "/img/mags/tkc_igyou_logo.webp",
-   "logo": true
+   "logo": true,
+   "type": "巻頭インタビュー"
   },
   {
    "date": "2026.01",
    "title": "感染症検査における機械学習技術の適用（沖山翔と共著）",
    "media": "インフルエンザ 26巻4号",
-   "img": "/img/mags/influenza2604.webp"
+   "img": "/img/mags/influenza2604.webp",
+   "type": "寄稿"
   },
   {
    "date": "2025.12",
    "media": "Flying Star（アステラス製薬）",
    "title": "表紙・インタビュー",
    "img": "/img/mags/astellas_logo.webp",
-   "logo": true
+   "logo": true,
+   "type": "表紙・インタビュー"
   },
   {
    "date": "2025.09",
    "media": "QOL VIEW 2025年9月号",
    "title": "表紙・インタビュー",
-   "img": "/img/mags/qolview202509.webp"
+   "img": "/img/mags/qolview202509.webp",
+   "type": "表紙・インタビュー"
   },
   {
    "date": "2025.09",
    "media": "女性セブン（2025年9月4日発売号）",
    "title": "休養・運動に関する記事（インタビュー）",
-   "img": "/img/mags/josei7_20250918.webp"
+   "img": "/img/mags/josei7_20250918.webp",
+   "type": "インタビュー"
   },
   {
    "date": "2025.07",
    "media": "JAMTマガジン 2025年7月号",
    "title": "講演・対談（日臨技理事長との対談企画）",
    "img": "/img/mags/jamt_logo.webp",
-   "logo": true
+   "logo": true,
+   "type": "対談・座談会"
   },
   {
    "date": "2025.06",
    "title": "この人に注目",
    "media": "IOL&RS 2025年6月号",
    "img": "/img/mags/jscrs_logo.webp",
-   "logo": true
+   "logo": true,
+   "type": "インタビュー"
   },
   {
    "date": "2025.06",
    "media": "日経ヘルス 2025年夏号",
    "title": "『休養ベスト100』を取り上げた休養の特集記事（インタビュー）",
-   "img": "/img/mags/nikkeihealth2025summer.webp"
+   "img": "/img/mags/nikkeihealth2025summer.webp",
+   "type": "特集インタビュー"
   },
   {
    "date": "2024.05",
    "media": "『クリニックばんぶう』2024年5月号",
    "title": "",
-   "img": "/img/site/1717669997.jpg"
+   "img": "/img/site/1717669997.jpg",
+   "type": "掲載"
   },
   {
    "date": "2023.12",
    "title": "「どこでも」「データにより受けられる」医療への変革を（インタビュー）",
    "media": "健康保険（健保連）2023年12月号",
-   "img": "/img/mags/kenpo202312.webp"
+   "img": "/img/mags/kenpo202312.webp",
+   "type": "インタビュー"
   },
   {
    "date": "2023.11",
    "media": "We Believe 2023年11月号",
    "title": "デジタルヘルス・健康状態の見える化（「医療はフルコースからコンビニまで選べる時代へ」）（インタビュー）",
    "img": "/img/mags/jcijapan_logo.webp",
-   "logo": true
+   "logo": true,
+   "type": "インタビュー"
   },
   {
    "date": "2023.11",
    "media": "ITvision No.49ヘルステック特集",
    "title": "ヘルステック特集インタビュー",
-   "img": "/img/mags/itvision49.webp"
+   "img": "/img/mags/itvision49.webp",
+   "type": "特集インタビュー"
   },
   {
    "date": "2023.09",
    "title": "DXで10年後の医療は全く新しいかたちに（インタビュー）",
    "media": "月刊保険診療 2023年9月号",
-   "img": "/img/mags/hoken202309.webp"
+   "img": "/img/mags/hoken202309.webp",
+   "type": "インタビュー"
   },
   {
    "date": "2022.12",
    "media": "週刊ダイヤモンド 2023総予測",
    "title": "",
-   "img": "/img/site/61MyXVkMoXL._SY445_SX342_.jpg"
+   "img": "/img/site/61MyXVkMoXL._SY445_SX342_.jpg",
+   "type": "掲載"
   },
   {
    "date": "2022.10",
    "media": "Journal of Internet of Medical Things 2022年10月号（Vol.5 No.1）",
    "title": "",
-   "img": "/img/site/1718697125.jpg"
+   "img": "/img/site/1718697125.jpg",
+   "type": "掲載"
   },
   {
    "date": "2022.09",
    "title": "デジタルヘルス時代の医療の変化とAI",
    "media": "日本内科学会雑誌 111巻9号",
    "img": "/img/mags/naika_logo.webp",
-   "logo": true
+   "logo": true,
+   "type": "寄稿"
   },
   {
    "date": "2022.04",
    "media": "週刊東洋経済",
    "title": "",
-   "img": "/img/site/81yCFNOFChL._SY342_.jpg"
+   "img": "/img/site/81yCFNOFChL._SY342_.jpg",
+   "type": "掲載"
   },
   {
    "date": "2022.04",
    "media": "眼科医マルチファインダー誌 2022年春",
    "title": "知っておくべき医療界のできごと",
    "img": "/img/mags/santen_logo.webp",
-   "logo": true
+   "logo": true,
+   "type": "寄稿"
   },
   {
    "date": "2022.02",
    "media": "日本内科学会雑誌 111巻 臨時増刊号",
    "title": "シンポジウム講演要旨",
    "img": "/img/mags/naika_logo.webp",
-   "logo": true
+   "logo": true,
+   "type": "寄稿"
   },
   {
    "date": "2021.12",
    "title": "オンラインをいかに最大活用するか（鼎談：黒木春郎・三島千明と）",
    "media": "月刊保険診療 2021年12月号",
-   "img": "/img/mags/hoken202112.webp"
+   "img": "/img/mags/hoken202112.webp",
+   "type": "対談・座談会"
   },
   {
    "date": "2021.10",
    "title": "オンライン診療（遠隔診療）について",
    "media": "Journal of Internet of Medical Things Vol.4 No.1",
-   "img": "/img/mags/jiomt_4_1.webp"
+   "img": "/img/mags/jiomt_4_1.webp",
+   "type": "寄稿"
   },
   {
    "date": "2021.10",
    "media": "日経新聞社 医学部受験を考えたらまず読む本",
    "title": "",
-   "img": "/img/site/1718684014.jpg"
+   "img": "/img/site/1718684014.jpg",
+   "type": "掲載"
   },
   {
    "date": "2021.06",
    "media": "ITvision No.44",
    "title": "インタビュー",
-   "img": "/img/mags/itvision44.webp"
+   "img": "/img/mags/itvision44.webp",
+   "type": "インタビュー"
   },
   {
    "date": "2021.05",
    "title": "日本におけるオンライン診療の変遷と向かうべき未来",
    "media": "medicina 58巻6号",
-   "img": "/img/mags/medicina5806.webp"
+   "img": "/img/mags/medicina5806.webp",
+   "type": "寄稿"
   },
   {
    "date": "2020.10",
    "media": "PRESIDENT 2020年10月9日発売号",
    "title": "特集「気になる健康診断」（おうちでドック・超聴診器・オンライン診療など）（インタビュー）",
-   "img": "/img/mags/president20201030.webp"
+   "img": "/img/mags/president20201030.webp",
+   "type": "特集インタビュー"
   },
   {
    "date": "2020.10",
    "media": "週刊 医学のあゆみ 2020年秋",
    "title": "特集「5G（第5世代移動通信システム）と医療」企画・序文・特集原稿",
-   "img": "/img/mags/ayumi275_7.webp"
+   "img": "/img/mags/ayumi275_7.webp",
+   "type": "特集の編集"
   },
   {
    "date": "2020.08",
    "media": "Visionと戦略 2020年8月号",
    "title": "特集（オンライン診療関連）取材（インタビュー）",
    "img": "/img/mags/visionsenryaku_logo.webp",
-   "logo": true
+   "logo": true,
+   "type": "特集インタビュー"
   },
   {
    "date": "2019.07",
    "media": "ITvision No.40",
    "title": "インタビュー",
-   "img": "/img/mags/itvision40.webp"
+   "img": "/img/mags/itvision40.webp",
+   "type": "インタビュー"
   },
   {
    "date": "2019.01",
    "media": "Forbes JAPAN",
    "title": "",
-   "img": "/img/site/1718683888.jpg"
+   "img": "/img/site/1718683888.jpg",
+   "type": "掲載"
   },
   {
    "date": "2018.12",
    "media": "MB OCULISTA No.69 特集「IT・AI未来眼科学」",
    "title": "NDBオープンデータを用いた…（共著、筆頭は吉村先生）",
-   "img": "/img/mags/oculista69.webp"
+   "img": "/img/mags/oculista69.webp",
+   "type": "寄稿"
   },
   {
    "date": "2018.12",
    "media": "カレントテラピー Vol.36 No.12特集「遠隔医療の現況と展望」",
    "title": "特集「遠隔医療の現況と展望」の一項目",
-   "img": "/img/mags/currenttherapy-2018-12.webp"
+   "img": "/img/mags/currenttherapy-2018-12.webp",
+   "type": "寄稿"
   },
   {
    "date": "2018.11",
    "title": "「今は異端、次世代は主流」となる変革者の条件",
    "media": "Forbes JAPAN 2018年11月号",
-   "img": "/img/mags/forbes201811.webp"
+   "img": "/img/mags/forbes201811.webp",
+   "type": "寄稿"
   },
   {
    "date": "2018.10",
    "title": "オンライン診療＆連携の「教室」（黒田知宏と）",
    "media": "月刊保険診療 2018年10月号",
-   "img": "/img/mags/hoken201810.webp"
+   "img": "/img/mags/hoken201810.webp",
+   "type": "対談・座談会"
   },
   {
    "date": "2018.09",
    "title": "医師本音座談会 2050年 栄える診療科、衰退する診療科はここだ！",
    "media": "週刊東洋経済 2018年9月8日号",
-   "img": "/img/mags/toyo20180908.webp"
+   "img": "/img/mags/toyo20180908.webp",
+   "type": "対談・座談会"
   },
   {
    "date": "2018.05",
    "title": "遠隔診療と法律・行政",
    "media": "Journal of Internet of Medical Things Vol.1 No.1",
-   "img": "/img/mags/jiomt_1_1.webp"
+   "img": "/img/mags/jiomt_1_1.webp",
+   "type": "寄稿"
   },
   {
    "date": "2018.03",
    "title": "医療における診断へのICT技術活用の取組と展望（共著）",
    "media": "道路 2018年3月号",
    "img": "/img/mags/douro_logo.webp",
-   "logo": true
+   "logo": true,
+   "type": "寄稿"
   },
   {
    "date": "2018",
    "title": "特別座談会「IoT・AI時代の医療：遠隔診療を中心に」（髙尾洋之と）",
    "media": "眼科グラフィック 2018年4号",
-   "img": "/img/mags/gankagra201804.webp"
+   "img": "/img/mags/gankagra201804.webp",
+   "type": "対談・座談会"
   },
   {
    "date": "2017.12",
    "title": "Q&A 第一人者が遠隔診療の疑問すべてに応える",
    "media": "CLINICばんぶう 2017年12月号",
-   "img": "/img/mags/bamboo201712.webp"
+   "img": "/img/mags/bamboo201712.webp",
+   "type": "寄稿"
   },
   {
    "date": "2017.11",
    "title": "特集「眼科医に必要な医療制度の知識」の編集（三宅正裕と）。「遠隔診療に関する制度」「臨床研究法の法制化」を執筆",
    "media": "あたらしい眼科 2017年11月号",
-   "img": "/img/mags/atarashi201711.webp"
+   "img": "/img/mags/atarashi201711.webp",
+   "type": "特集の編集"
   },
   {
    "date": "2017.11",
    "title": "外科診療へのAIの応用（中山俊と共著）",
    "media": "外科 2017年11月号",
-   "img": "/img/mags/geka201711.webp"
+   "img": "/img/mags/geka201711.webp",
+   "type": "寄稿"
   },
   {
    "date": "2017.10",
    "media": "集中 2017年10月号",
    "title": "メドピアアカデミー（遠隔医療）講演の掲載記事（インタビュー）",
-   "img": "/img/mags/shuchu201710.webp"
+   "img": "/img/mags/shuchu201710.webp",
+   "type": "インタビュー"
   },
   {
    "date": "2015.09",
    "media": "治療 97巻9号（南山堂、2015）",
    "title": "特集「総合診療医も出会うよくある眼科疾患を知ろう！」の編集（茂木恒俊と）。「総合診療医に対する眼科診療教育の取り組み」ほかを執筆",
-   "img": "/img/mags/chiryo-2015-09.webp"
+   "img": "/img/mags/chiryo-2015-09.webp",
+   "type": "特集の編集"
   },
   {
    "date": "2014.02",
    "media": "健康教室 2014年",
    "title": "「インフォメーション・プラザ」欄の原稿",
-   "img": "/img/mags/kenkokyoshitsu201411.webp"
+   "img": "/img/mags/kenkokyoshitsu201411.webp",
+   "type": "寄稿"
   },
   {
    "date": "2014.01",
    "media": "元気読本 2014年1月号",
    "title": "眼科医としての出演・寄稿（50〜60代向け）",
-   "img": null
+   "img": null,
+   "type": "インタビュー"
   },
   {
    "date": "2013",
    "media": "眼科グラフィック 2巻6号（2013）",
    "title": "バルベルト緑内障インプラント（前房挿入タイプ）の手順（森和彦と共著）／Advanced surgical skills 緑内障チューブシャント手術",
-   "img": "/img/mags/gankagra201306.webp"
+   "img": "/img/mags/gankagra201306.webp",
+   "type": "寄稿"
   }
  ],
  "episodes": [
