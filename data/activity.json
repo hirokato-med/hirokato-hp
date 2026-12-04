@@ -82,6 +82,15 @@
    "plan": false
   },
   {
+   "date": "2026.10.29",
+   "title": "第80回日本臨床眼科学会で、「これからの『眼科×未来』の話をしよう Episode 10 眼科医とキャリア」に登壇しました。",
+   "url": null,
+   "img": "/img/lectures/20261029-d.webp",
+   "media": "日本臨床眼科学会（第80回）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2026.09.26",
    "title": "第26回日本メンズヘルス医学会（山口）のシンポジウム「メンズヘルスアップデート2026」で、「テクノロジーと制度からみたメンズヘルス医学アップデート2026」というテーマで講演しました。",
    "url": "https://www.c-linkage.co.jp/menshealth26/doc/program.pdf",
@@ -123,6 +132,15 @@
    "url": null,
    "img": "/img/lectures/20260715-12.webp",
    "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2026.07.03",
+   "title": "デジタルハリウッド大学大学院の「Healthcare Playground」で、「病気になる前に、社会をデザインする ～医療AIの『次』の話～」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20260703-d.webp",
+   "media": "デジタルハリウッド大学大学院",
    "kind": "LECTURE",
    "plan": false
   },
@@ -235,6 +253,15 @@
    "plan": false
   },
   {
+   "date": "2026.01.25",
+   "title": "RWD学会で、SaMD（プログラム医療機器）をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20260125-d.webp",
+   "media": "RWD学会",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2026.01.16",
    "title": "UBS（ユニバーサル・ビジネス・ソリューションズ）健保システムユーザ会の新年講習会で、「医療DXビジョン2040～健保組合の役割はどう変わるのか～」を講演しました。",
    "url": null,
@@ -289,11 +316,38 @@
    "plan": false
   },
   {
+   "date": "2025.11.16",
+   "title": "日本抗加齢医学会の研修用講習会で、「デジタルヘルスによる未病・予防戦略」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20251116-d.webp",
+   "media": "日本抗加齢医学会",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2025.10.23",
    "title": "ストックマーク株式会社＜セミナータイトル＞次世代ヘルステックの最前線 ― 技術革新と事業化戦略の交差点を探るに登壇しました。",
    "url": "https://youtu.be/F9RN-jSvD1E",
    "img": null,
    "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.10.16",
+   "title": "医療機器メーカーの社内向けに「医療DX・AIの最新トレンド」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20251016-d.webp",
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.10.09",
+   "title": "第79回日本臨床眼科学会で、「2026年4月診療報酬改定に向けた オンライン診療アップデート2025」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20251009-d.webp",
+   "media": "日本臨床眼科学会（第79回）",
    "kind": "LECTURE",
    "plan": false
   },
@@ -307,11 +361,29 @@
    "plan": false
   },
   {
+   "date": "2025.09.07",
+   "title": "静岡で開かれたリハライフサポートの読書会で、「誰もが知っておきたい！『休養』戦略」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20250907-d.webp",
+   "media": "リハライフサポート（読書会＠静岡）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2025.08.23",
    "title": "日本健康経営専門医機構の「健康経営フォーラム2025」で、顧問として「健康経営専門医の名称の使い方・気をつけること」というテーマで講演しました。",
    "url": "https://www.link-j.org/bulletinboard/article-48360.html",
    "img": "/img/media/1a7de254d371.webp",
    "media": "日本健康経営専門医機構",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.08.03",
+   "title": "「医療×Vision×Innovation」に登壇しました。",
+   "url": null,
+   "img": "/img/lectures/20250803-d.webp",
+   "media": "医療×Vision×Innovation",
    "kind": "LECTURE",
    "plan": false
   },
@@ -330,6 +402,15 @@
    "url": null,
    "img": null,
    "media": "横浜市立大学",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.07.16",
+   "title": "製薬企業の社内向けに「2030年から始まる医療の大変革 ～2040年までの変化を見据える～」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20250716-d.webp",
+   "media": null,
    "kind": "LECTURE",
    "plan": false
   },
@@ -514,6 +595,24 @@
    "plan": false
   },
   {
+   "date": "2025.02.27",
+   "title": "製薬企業の社内向けに「SaMD開発の勘所・注意点 ～3つの保険適用の新医療機器の開発経験から～」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20250227-d.webp",
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2025.02.21",
+   "title": "製薬企業の社内向けに「SaMD/DTx開発の秘訣 ～保険適用の新医療機器の開発経験から～」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20250221-d.webp",
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2025.02.17",
    "title": "林眼科病院 Web講演 「2030年に向けた医療の展望～AI時代の眼科と眼科医の可能性～」に登壇しました。",
    "url": "https://www.str.hub.hit-u.ac.jp/healthcare/past/medseminar2/",
@@ -541,6 +640,15 @@
    "plan": false
   },
   {
+   "date": "2024.12.17",
+   "title": "製薬企業の社内向けに「2030年に向けた医療データ活用と営業戦略」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20241217-d.webp",
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2024.12.12",
    "title": "Healthtech Summit 2024 の「A Decade Fighters 10年の進歩を支えたスタープレイヤーたち」というセッションに登壇しました。",
    "url": "https://2024.healthtechsummit.jp/program_day1.html",
@@ -559,11 +667,29 @@
    "plan": false
   },
   {
+   "date": "2024.12.06",
+   "title": "静岡社会健康医学大学院大学「ヘルスケアビジネス論」で、「事業立ち上げの失敗事例」をテーマに講義しました。",
+   "url": null,
+   "img": "/img/lectures/20241206-d.webp",
+   "media": "静岡社会健康医学大学院大学",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2024.12.01",
    "title": "日本眼科AI学会で特別講演「2030年に向けた医療の展望～AIの進化と医師の新たな役割～」を行いました。",
    "url": null,
    "img": null,
    "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.11.25",
+   "title": "東京大学応用資本市場研究センター（UTCMR）のヘルスケア＆ライフサイエンス研究会で、「ライフサイエンス＆ヘルスケアスタートアップの論点整理」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20241125-d.webp",
+   "media": "東京大学応用資本市場研究センター",
    "kind": "LECTURE",
    "plan": false
   },
@@ -631,11 +757,47 @@
    "plan": false
   },
   {
+   "date": "2024.08.18",
+   "title": "船井総研の経営研究会全国大会 第97回経営戦略セミナーの分科会で、「クリニックにおけるこれからのデジタル・DX戦略」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20240818-d.webp",
+   "media": "船井総合研究所（経営研究会全国大会）",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.08.08",
+   "title": "AgeTech Xで、「2030年に向けたヘルスケア新規事業戦略」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20240808-d.webp",
+   "media": "AgeTech X",
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.07.19",
+   "title": "製薬企業の社内向けに「2030年に向けた医療の大変革 ～AIの進化と医師の新たな役割～」をテーマに講演しました。",
+   "url": null,
+   "img": "/img/lectures/20240719-d.webp",
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2024.07.17",
    "title": "富士通「利用の達人」総会 基調講演「生成AI：医療の未来を創造するパートナー」に登壇しました。",
    "url": null,
    "img": null,
    "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.07.17",
+   "title": "横浜市立大学大学院で、「臨床研究におけるビッグデータの応用(2) ～臨床研究とビジネスがつながる方法～」を講義しました。",
+   "url": null,
+   "img": "/img/lectures/20240717-d.webp",
+   "media": "横浜市立大学",
    "kind": "LECTURE",
    "plan": false
   },
@@ -672,6 +834,15 @@
    "url": null,
    "img": null,
    "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
+   "date": "2024.05.13",
+   "title": "母校の浜松医科大学で、医学科・看護学科の1年生向けに、起業をテーマに講義しました。",
+   "url": null,
+   "img": "/img/lectures/20240513-d.webp",
+   "media": "浜松医科大学",
    "kind": "LECTURE",
    "plan": false
   },
@@ -2206,6 +2377,15 @@
    "plan": false
   },
   {
+   "date": "2019.10",
+   "title": "日経クロスヘルスEXPO2019 の「医療×AI 2020」セッションでモデレーターを務めました。",
+   "url": "https://hiroakikato.hatenablog.jp/entry/2019/10/11/150000",
+   "img": "/img/media/0f0ce3412154.webp",
+   "media": "日経BP（日経クロスヘルスEXPO2019）",
+   "kind": "MODERATOR",
+   "plan": false
+  },
+  {
    "date": "2019.10.24",
    "title": "日本臨床眼科学会のインストラクションコースで講演しました。",
    "url": null,
@@ -2275,15 +2455,6 @@
    "img": null,
    "media": null,
    "kind": "LECTURE",
-   "plan": false
-  },
-  {
-   "date": "2019.10",
-   "title": "日経クロスヘルスEXPO2019 の「医療×AI 2020」セッションでモデレーターを務めました。",
-   "url": "https://hiroakikato.hatenablog.jp/entry/2019/10/11/150000",
-   "img": "/img/media/0f0ce3412154.webp",
-   "media": "日経BP（日経クロスヘルスEXPO2019）",
-   "kind": "MODERATOR",
    "plan": false
   },
   {
@@ -2476,6 +2647,15 @@
    "plan": false
   },
   {
+   "date": "2018.10",
+   "title": "日経 xTECH EXPO 2018「デジタルヘルスDAYS」シアターで講演しました。",
+   "url": null,
+   "img": null,
+   "media": null,
+   "kind": "LECTURE",
+   "plan": false
+  },
+  {
    "date": "2018.10.13",
    "title": "第72回日本臨床眼科学会のインストラクションコースで講演しました。",
    "url": null,
@@ -2503,8 +2683,8 @@
    "plan": false
   },
   {
-   "date": "2018.10",
-   "title": "日経 xTECH EXPO 2018「デジタルヘルスDAYS」シアターで講演しました。",
+   "date": "2018.09",
+   "title": "医療と介護の総合展［東京］病院イノベーション展 専門セミナー（HOS-15）／臨床工学フォーラムで講演しました。",
    "url": null,
    "img": null,
    "media": null,
@@ -2532,15 +2712,6 @@
   {
    "date": "2018.09.08",
    "title": "第10回鴨川眼科研究会（京都）でトピック講演「どうなる??これからの眼科医療」を行いました。",
-   "url": null,
-   "img": null,
-   "media": null,
-   "kind": "LECTURE",
-   "plan": false
-  },
-  {
-   "date": "2018.09",
-   "title": "医療と介護の総合展［東京］病院イノベーション展 専門セミナー（HOS-15）／臨床工学フォーラムで講演しました。",
    "url": null,
    "img": null,
    "media": null,
