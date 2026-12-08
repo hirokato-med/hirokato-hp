@@ -333,13 +333,14 @@
     "img": "/img/books2/shidoui-igakukyoiku.webp"
    },
    {
-    "title": "クエスチョン・バンク 医師国家試験問題解説 2021 vol.5（眼科ほか）",
+    "title": "クエスチョン・バンク 医師国家試験問題解説（眼科）2015〜2022年版",
     "role": "共著",
     "publisher": "メディックメディア",
-    "year": "2020",
+    "year": "2014〜2021",
     "isbn": "9784896327885",
     "amazon": "https://www.amazon.co.jp/dp/4896327888",
-    "img": "/img/books2/qb-ganka2021.webp"
+    "img": "/img/books2/qb-ganka2021.webp",
+    "part": "2013年（第107回国試の解説）から、眼科の解説の執筆・監修を担当"
    },
    {
     "title": "クエスチョン・バンク Select必修 2021 看護師国家試験問題集",
@@ -609,6 +610,13 @@
    "year": "2021",
    "title": "今日の治療指針 2021年版「オンライン診療の手引き」",
    "publisher": "医学書院",
+   "role": "共著",
+   "group": "共著"
+  },
+  {
+   "year": "2021",
+   "title": "クエスチョン・バンク 医師国家試験問題解説 2022 R 眼科",
+   "publisher": "メディックメディア",
    "role": "共著",
    "group": "共著"
   },

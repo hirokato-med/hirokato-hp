@@ -141,7 +141,7 @@ function BookShelf({ items }: { items: Book[] }) {
             <b>{title}</b>
             {b.part && <em className="bk-part">{b.part}</em>}
             <small>
-              {b.year ? `${b.year.slice(0, 4)}　` : ''}
+              {b.year ? `${b.year.replace(/\.\d+/g, "")}　` : ''}
               {b.publisher}
               {!['著', '共著'].includes(b.role) ? `（${b.role.replace(/（出演）/, '')}）` : ''}
             </small>
