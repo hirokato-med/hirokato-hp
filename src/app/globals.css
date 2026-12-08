@@ -889,3 +889,4 @@ img { max-width: 100%; display: block; }
 /* 連載中だけ目立たせる */
 .series em .se-live { display: inline-block; align-self: center; font-size: 11.5px; font-weight: 900; color: #fff; background: var(--red); border-radius: 999px; padding: 1px 10px; letter-spacing: 0.06em; }
 .series li.is-live .se-n { color: var(--red); }
+.mags img.mag-tile { padding: 0; }

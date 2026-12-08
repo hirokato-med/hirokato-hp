@@ -165,7 +165,7 @@ type Policy = { committees: { years: string; org: string; name: string; role: st
 const policy: Policy = JSON.parse(readFileSync(join(process.cwd(), 'data', 'policy.json'), 'utf8'));
 const ichushi: Ichu[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'ichushi.json'), 'utf8'));
 const press: Press[] = JSON.parse(readFileSync(join(process.cwd(), 'data', 'press.json'), 'utf8'));
-const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[]; articles: { date: string; title: string; media: string; img?: string | null; logo?: boolean }[]; episodes: { series: string; items: { date: string; title: string; url: string }[] }[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
+const act: { lectures: Item[]; video: Item[]; web: Item[]; series: Series[]; magazine: Item[]; articles: { date: string; title: string; media: string; img?: string | null; logo?: boolean | 'tile' }[]; episodes: { series: string; items: { date: string; title: string; url: string }[] }[] } = JSON.parse(readFileSync(join(process.cwd(), 'data', 'activity.json'), 'utf8'));
 
 export default function Home() {
   const s = site();
@@ -456,7 +456,7 @@ export default function Home() {
                 <li key={m.media + m.date}>
                   {m.img ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={img(m.img)!} alt={m.media} decoding="async" fetchPriority="low" className={m.logo ? 'mag-logo' : undefined} />
+                    <img src={img(m.img)!} alt={m.media} decoding="async" fetchPriority="low" className={m.logo === 'tile' ? 'mag-logo mag-tile' : m.logo ? 'mag-logo' : undefined} />
                   ) : (
                     <span className="mag-text" aria-hidden>
                       {m.media.replace(/\s?\d{4}年.*$|\s?(Vol\.|\d+巻).*$/, '')}

@@ -4283,18 +4283,6 @@
    "img": "/img/mags/jcosmo201904.webp"
   },
   {
-   "media": "m3.com AI Lab 轟・加藤の「医療AI トレンドを追う」（アイリス 轟佳大と）",
-   "countLabel": "約11回",
-   "from": "2019.05",
-   "to": "2019.11",
-   "latest": {
-    "date": "2019.05.17",
-    "title": "日本でも遂に始動！ 内視鏡診断支援AIが医療現場に",
-    "url": "https://medicalai.m3.com/news/190517-report-todoroki1"
-   },
-   "img": null
-  },
-  {
    "media": "m3.com「医療維新」インタビュー「眼科医、医系技官、そして医療AIベンチャーへ」",
    "countLabel": "全4回",
    "from": "2018.10",
@@ -4469,8 +4457,8 @@
    "date": "2025.12",
    "media": "Flying Star（アステラス製薬）",
    "title": "表紙・インタビュー",
-   "img": "/img/mags/astellas_logo.webp",
-   "logo": true
+   "img": "/img/mags/astellas_tile.webp",
+   "logo": "tile"
   },
   {
    "date": "2025.09",
@@ -4488,15 +4476,15 @@
    "date": "2025.07",
    "media": "JAMTマガジン 2025年7月号",
    "title": "講演・対談（日臨技理事長との対談企画）",
-   "img": "/img/mags/jamt_logo.webp",
-   "logo": true
+   "img": "/img/mags/jamt_tile.webp",
+   "logo": "tile"
   },
   {
    "date": "2025.06",
    "title": "この人に注目",
    "media": "IOL&RS 2025年6月号",
-   "img": "/img/mags/jscrs_logo.webp",
-   "logo": true
+   "img": "/img/mags/jscrs_tile.webp",
+   "logo": "tile"
   },
   {
    "date": "2025.06",
@@ -4551,8 +4539,8 @@
    "date": "2022.09",
    "title": "デジタルヘルス時代の医療の変化とAI",
    "media": "日本内科学会雑誌 111巻9号",
-   "img": "/img/mags/naika_logo.webp",
-   "logo": true
+   "img": "/img/mags/naika_tile.webp",
+   "logo": "tile"
   },
   {
    "date": "2022.04",
@@ -4571,8 +4559,8 @@
    "date": "2022.02",
    "media": "日本内科学会雑誌 111巻 臨時増刊号",
    "title": "シンポジウム講演要旨",
-   "img": "/img/mags/naika_logo.webp",
-   "logo": true
+   "img": "/img/mags/naika_tile.webp",
+   "logo": "tile"
   },
   {
    "date": "2021.12",
