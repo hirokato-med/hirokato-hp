@@ -230,6 +230,17 @@
   ],
   "共著": [
    {
+    "title": "予防医療How Much？：病気のリスクをお金の価値で考えてみた（堀江貴文 著、予防医療普及協会 監修）",
+    "role": "共著",
+    "publisher": "メディカルレビュー社",
+    "year": "2025.12",
+    "isbn": "9784779228810",
+    "amazon": "https://www.amazon.co.jp/dp/4779228816",
+    "url": "https://med.m-review.co.jp/merebo/products/detail/978-4-7792-2881-0",
+    "img": "/img/books2/yobo-howmuch.webp",
+    "part": "第9章「医療DXと予防医療×お金」を担当"
+   },
+   {
     "title": "医良戦略2040 PART II：熱意を理性でドライブせよ",
     "role": "共著",
     "publisher": "ロギカ書房",
@@ -238,6 +249,17 @@
     "amazon": "https://www.amazon.co.jp/dp/491106417X",
     "url": "https://www.amazon.co.jp/dp/491106417X",
     "img": "/img/books2/iryo-senryaku2040.webp"
+   },
+   {
+    "title": "医師国家試験のためのレビューブック 必修・禁忌（第5版）",
+    "role": "共著",
+    "publisher": "メディックメディア",
+    "year": "2023.09",
+    "isbn": "9784896329148",
+    "amazon": "https://www.amazon.co.jp/dp/4896329147",
+    "url": "https://www.amazon.co.jp/dp/4896329147",
+    "img": "/img/books2/rb-hissu5.webp",
+    "part": "眼科を担当"
    },
    {
     "title": "堀江貴文のChatGPT大全",
@@ -269,6 +291,17 @@
     "isbn": "9784498148123",
     "amazon": "https://www.amazon.co.jp/dp/4498148126",
     "img": "/img/books2/iryosha-hasshin.webp"
+   },
+   {
+    "title": "今日の治療指針 2022年版：私はこう治療している（福井次矢・高木誠・小室一成 総編集）",
+    "role": "共著",
+    "publisher": "医学書院",
+    "year": "2022.01",
+    "isbn": "9784260047760",
+    "amazon": "https://www.amazon.co.jp/dp/4260047760",
+    "url": "https://www.amazon.co.jp/dp/4260047760",
+    "img": "/img/books2/chiryoshishin2022.webp",
+    "part": "付録「オンライン診療の手引き」の「AI・IoTとオンライン診療」を担当（2020〜2022年版）"
    },
    {
     "title": "DXスタートアップ革命",
@@ -325,6 +358,28 @@
     "isbn": "9784896327403",
     "amazon": "https://www.amazon.co.jp/dp/4896327403",
     "img": "/img/books2/qb-select2020.webp"
+   },
+   {
+    "title": "あなたも名医！もう困らない救急・当直 ver.3（jmedmook 51、林寛之 編著）",
+    "role": "共著",
+    "publisher": "日本医事新報社",
+    "year": "2017.08",
+    "isbn": "9784784966516",
+    "amazon": "https://www.amazon.co.jp/dp/478496651X",
+    "url": "https://www.jmedj.co.jp/products/1757",
+    "img": "/img/books2/moukomaranai-ver3.webp",
+    "part": "「眼科救急（目が真っ赤）」を担当"
+   },
+   {
+    "title": "医師国家試験のためのレビューブック 必修・禁忌（第4版）",
+    "role": "共著",
+    "publisher": "メディックメディア",
+    "year": "2017.07",
+    "isbn": "9784896326246",
+    "amazon": "https://www.amazon.co.jp/dp/4896326245",
+    "url": "https://www.amazon.co.jp/dp/4896326245",
+    "img": "/img/books2/rb-hissu4.webp",
+    "part": "眼科を担当"
    },
    {
     "title": "医師国家試験のためのレビューブック マイナー 2017-2018",
@@ -426,6 +481,13 @@
   },
   {
    "year": "2025",
+   "title": "予防医療How Much？（堀江貴文 著）",
+   "publisher": "メディカルレビュー社",
+   "role": "共著",
+   "group": "共著"
+  },
+  {
+   "year": "2025",
    "title": "医良戦略2040 PART II",
    "publisher": "ロギカ書房",
    "role": "共著",
@@ -465,6 +527,13 @@
    "publisher": "メディカ出版",
    "role": "編著",
    "group": "単著"
+  },
+  {
+   "year": "2023",
+   "title": "レビューブック 必修・禁忌 第5版",
+   "publisher": "メディックメディア",
+   "role": "共著",
+   "group": "共著"
   },
   {
    "year": "2023",
@@ -509,6 +578,13 @@
    "group": "共著"
   },
   {
+   "year": "2022",
+   "title": "今日の治療指針 2022年版「オンライン診療の手引き」",
+   "publisher": "医学書院",
+   "role": "共著",
+   "group": "共著"
+  },
+  {
    "year": "2021",
    "title": "デジタルヘルストレンド2021",
    "publisher": "メディカ出版",
@@ -526,6 +602,13 @@
    "year": "2021",
    "title": "DXスタートアップ革命",
    "publisher": "日経BP 日本経済新聞出版",
+   "role": "共著",
+   "group": "共著"
+  },
+  {
+   "year": "2021",
+   "title": "今日の治療指針 2021年版「オンライン診療の手引き」",
+   "publisher": "医学書院",
    "role": "共著",
    "group": "共著"
   },
@@ -561,6 +644,13 @@
    "year": "2020",
    "title": "指導医のための医学教育学：実践と科学の往復（錦織宏・三好沙耶佳 編）",
    "publisher": "京都大学学術出版会",
+   "role": "共著",
+   "group": "共著"
+  },
+  {
+   "year": "2020",
+   "title": "今日の治療指針 2020年版「オンライン診療の手引き」",
+   "publisher": "医学書院",
    "role": "共著",
    "group": "共著"
   },
@@ -666,6 +756,20 @@
    "year": "2017",
    "title": "クエスチョン・バンク CBT 2018 vol.5 最新復元問題",
    "publisher": "メディックメディア",
+   "role": "共著",
+   "group": "共著"
+  },
+  {
+   "year": "2017",
+   "title": "レビューブック 必修・禁忌 第4版",
+   "publisher": "メディックメディア",
+   "role": "共著",
+   "group": "共著"
+  },
+  {
+   "year": "2017",
+   "title": "あなたも名医！もう困らない救急・当直 ver.3（林寛之 編著）",
+   "publisher": "日本医事新報社",
    "role": "共著",
    "group": "共著"
   },

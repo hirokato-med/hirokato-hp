@@ -115,16 +115,40 @@
  ],
  "reports": [
   {
+   "date": "2025.07",
+   "title": "医療機器センター「医療技術フォーサイト2050」",
+   "role": "ワーキンググループ委員（執筆）",
+   "url": "https://www.jaame.or.jp/mdsi/pdf/activity/medical-technology-foresight-2050.pdf"
+  },
+  {
+   "date": "2025.03",
+   "title": "東京都医師会 医療情報検討委員会 答申「医療ICTはいかに実地医家に寄与出来るか」",
+   "role": "委員（分担執筆）",
+   "url": null
+  },
+  {
    "date": "2024",
    "title": "厚生労働科学研究「プログラムの医療機器該当性に関するガイドライン改定に向けた研究」総合研究報告書",
    "role": "研究協力者",
    "url": "https://mhlw-grants.niph.go.jp/system/files/download_pdf/2023/202324012B.pdf"
   },
   {
+   "date": "2023.03",
+   "title": "東京都医師会 医療情報検討委員会 答申「東京都民のための医療連携とは ～EMR・EHR・PHRのあり方～」",
+   "role": "委員（分担執筆）",
+   "url": null
+  },
+  {
    "date": "2022.03",
    "title": "厚生労働科学特別研究事業「国際整合性を踏まえたプログラムの医療機器該当性に係る論点抽出のための研究」総括研究報告書",
    "role": "研究協力者",
    "url": "https://mhlw-grants.niph.go.jp/system/files/download_pdf/2021/202106022A.pdf"
+  },
+  {
+   "date": "2021.03",
+   "title": "東京都医師会 医療情報検討委員会 答申「東京都民のためになる医療連携とは」",
+   "role": "委員（分担執筆）",
+   "url": null
   },
   {
    "date": "2018.04",
