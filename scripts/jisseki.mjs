@@ -24,7 +24,9 @@ for (const g of ['単著', '共著']) {
   h += `<h3>A. 著書（${g}）</h3><ol>${L.map((x, i) => li(i + 1, `加藤浩晃${x.role ? `（${esc(x.role)}）` : ''}：${esc(x.title)}、${esc(x.publisher)}、${esc(x.year)}`)).join('')}</ol>`;
 }
 h += `<h3>B. 連載</h3><ol>${asc(act.series, 'from').map((x, i) => li(i + 1, `${esc(x.media)}、${esc(x.from)}〜${x.to && !(x.countLabel || '').includes('連載中') ? esc(x.to) : ''}（${esc(x.countLabel || (x.count ? `全${x.count}回` : ''))}）`)).join('')}</ol>`;
-h += `<h3>C. 学術誌・メディア（〜2024年6月）</h3><ol>${press.map((x, i) => li(i + 1, `${esc(x.authors || '加藤浩晃')}：${esc(x.title)}、${esc(x.source)}${x.vol ? ` ${esc(x.vol)}` : ''}、${esc(x.year)}`)).join('')}</ol>`;
+// 2024年6月の一覧にない古い雑誌（あとで見つかったもの。activity.json で pdf: true をつけたもの）を足す
+const pressAll = [...press.map((x) => `${esc(x.authors || '加藤浩晃')}：${esc(x.title)}、${esc(x.source)}${x.vol ? ` ${esc(x.vol)}` : ''}、${esc(x.year)}`), ...asc(act.articles.filter((x) => x.pdf), 'date').map((x) => `加藤浩晃：${esc(x.title)}、${esc(x.media)}、${esc(x.date)}`)];
+h += `<h3>C. 学術誌・メディア（〜2024年6月）</h3><ol>${pressAll.map((t, i) => li(i + 1, t)).join('')}</ol>`;
 const after = asc([...act.articles.map((x) => ({ d: x.date, t: x.title, m: x.media })), ...act.web.map((x) => ({ d: x.date, t: x.title, m: x.media })), ...act.video.map((x) => ({ d: x.date, t: x.title, m: x.media }))].filter((x) => x.d >= '2024.06'), 'd');
 h += `<h3>D. 雑誌・Web・新聞・テレビ（2024年6月〜）</h3><ol>${after.map((x, i) => li(i + 1, `加藤浩晃：${esc(x.t)}、${esc(x.m || '')}、${esc(x.d)}`)).join('')}</ol>`;
 const ps = new Set(press.map((x) => norm(x.title)));
