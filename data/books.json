@@ -251,6 +251,17 @@
     "part": "「TECHNIQUE 8 医師×ChatGPT」を担当"
    },
    {
+    "title": "もう困らない 救急・当直 当直をスイスイ乗り切る必殺虎の巻！＜新装改訂版＞（林寛之 編著）",
+    "role": "共著",
+    "publisher": "日本医事新報社",
+    "year": "2023.03",
+    "isbn": "9784784913084",
+    "amazon": "https://www.amazon.co.jp/dp/4784913089",
+    "url": "https://www.jmedj.co.jp/products/2289",
+    "img": "/img/books2/moukomaranai-2023.webp",
+    "part": "「眼科救急（目が真っ赤）」を担当"
+   },
+   {
     "title": "医療者のための情報発信：SNS時代に伝えたいことを伝えたい人に届けるヒント（井上祥 編）",
     "role": "共著",
     "publisher": "中外医学社",
@@ -459,6 +470,13 @@
    "year": "2023",
    "title": "堀江貴文のChatGPT大全",
    "publisher": "幻冬舎",
+   "role": "共著",
+   "group": "共著"
+  },
+  {
+   "year": "2023",
+   "title": "もう困らない 救急・当直＜新装改訂版＞（林寛之 編著）",
+   "publisher": "日本医事新報社",
    "role": "共著",
    "group": "共著"
   },
