@@ -39,7 +39,7 @@ body { font-family: 'Noto Sans CJK JP', sans-serif; font-size: 9.2pt; line-heigh
 .top { font-size: 9pt; } h1 { text-align: center; font-size: 14pt; margin: 4mm 0 1mm; } .who { text-align: center; margin: 0 0 6mm; }
 h2 { font-size: 11pt; margin: 6mm 0 2mm; } h3 { font-size: 10pt; margin: 4mm 0 1.5mm; }
 ol { list-style: none; margin: 0; padding: 0; } li { display: flex; gap: 4px; margin: 0 0 1.2mm; break-inside: avoid; } .n { flex: 0 0 auto; min-width: 2.2em; }
-</style><body><p class="top">${today.replace(/-/g, '')} 更新</p><h1>執筆・講演実績一覧</h1><p class="who">加藤浩晃（医師・医療戦略家）</p>${h}</body></html>`;
+</style><body><p class="top">${today.replace(/-/g, '')} 更新</p><h1>執筆・講演実績一覧</h1><p class="who">加藤浩晃（医師・事業創造家）</p>${h}</body></html>`;
 mkdirSync('public/pdf', { recursive: true });
 const out = `public/pdf/jisseki-${today.replace(/-/g, '')}.pdf`;
 const b = await chromium.launch(); const p = await b.newPage();

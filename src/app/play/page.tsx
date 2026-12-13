@@ -220,7 +220,7 @@ export default function PlayPage() {
           </div>
           <div className="cv-hero-r">
             <p className="cv-catch">つくるのが好きです。</p>
-            <p className="cv-lead">医師・医療戦略家の加藤浩晃が描くドット絵と、曲と、グッズとゲーム。仕事のページでは見えない、もうひとつの顔です。</p>
+            <p className="cv-lead">医師・事業創造家の加藤浩晃が描くドット絵と、曲と、グッズとゲーム。仕事のページでは見えない、もうひとつの顔です。</p>
             <Gacha />
           </div>
         </section>
