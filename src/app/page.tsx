@@ -182,12 +182,12 @@ export default function Home() {
             <div className="hero-copy">
               <p className="kicker">「医療4.0」提唱者　{PROFILE_TITLE} 加藤浩晃</p>
               <h1>
-                どんな未来を、
+                医療の未来を、
                 <br />
-                <em>つくるのか。</em>
+                <em>事業でつくる。</em>
               </h1>
               <p className="hero-lead">
-                「失明をなくしたい」と眼科医になり、厚生労働省で制度づくりに携わり、アイリスを共同創業して日本初のAI新医療機器を世に出した。いまの軸は「2100年まで続く、あたらしい医療のモデルをつくる」こと。人と企業をつなぎ、次の世代が生きる社会から逆算して動く。
+                「失明をなくしたい」と眼科医になり、厚生労働省で制度づくりに携わり、アイリスを共同創業して日本初のAI新医療機器を世に出した。いまは、自ら事業をつくり、企業の新規事業を支え、起業家を育て、出資し、新しい制度をつくる。問いはいつも<span className="nowrap">「どんな未来を、つくるのか」。</span>
               </p>
               <Link className="omoi" href="/profile/">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
