@@ -912,3 +912,18 @@ img { max-width: 100%; display: block; }
   .bc-paths li { grid-template-columns: 1fr; gap: 2px; }
 }
 .nowrap { white-space: nowrap; }
+
+/* トップ：事業創造の5つの道（2026-12-14。前の「4つの顔」から） */
+.paths5 { margin-top: 14px; }
+.p5-box { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 18px; padding: 14px 20px; background: #fff; border: 1px solid var(--line); border-radius: 16px; color: inherit; text-decoration: none; }
+.p5-box:hover { border-color: #9fd3cc; }
+.p5-h { font-size: 13px; font-weight: 900; color: var(--ink); white-space: nowrap; }
+.p5-box ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.p5-box li { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.p5-box li b { font-size: 15px; font-weight: 900; color: var(--rc); white-space: nowrap; }
+.p5-box li small { font-size: 12px; color: var(--sub); line-height: 1.5; }
+.p5-box i { font-style: normal; font-size: 13px; font-weight: 800; color: var(--blue); white-space: nowrap; }
+@media (max-width: 960px) {
+  .p5-box { grid-template-columns: 1fr; gap: 10px; }
+  .p5-box ol { grid-template-columns: 1fr 1fr; }
+}

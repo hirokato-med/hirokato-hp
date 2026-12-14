@@ -28,12 +28,13 @@ const HIGHLIGHTS = [
 
 const CHANNELS = [{"k": "newsletter", "name": "メルマガ", "sub": "加藤浩晃のヘルスケアイノベーション通信", "d": "毎朝、海外と国内の医療DXをひとつ読み解く。", "logo": null}, {"k": "note", "name": "note", "sub": "医療とヘルスケアビジネス", "d": "しくみを毎日ひとつ解説。", "logo": "/img/ch/note.png"}, {"k": "youtube", "name": "YouTube", "sub": "医療ビジネスチャンネル", "d": "#月刊ヘルステック、対談、日々の考え。", "logo": "/img/ch/yt.png"}, {"k": "voicy", "name": "Voicy", "sub": "ヘルスケアスタートアップトーク", "d": "音声配信", "logo": "/img/ch/voicy.png"}, {"k": "x", "name": "X", "sub": "@HiroakiKato", "d": "最新のお知らせと活動。", "logo": "/img/ch/x.png"}, {"k": "hatena", "name": "はてなブログ", "sub": "ヘルスケアビジネスの新戦略", "d": "ブログ", "logo": "/img/ch/hatena.png"}, {"k": "facebook", "name": "Facebook", "sub": "加藤浩晃", "d": "活動のお知らせ", "logo": "/img/ch/fb.png"}] as const;
 
-/** 医療・起業・政策・大学の4つの顔 */
-const ROLES = [
-  { k: '医療', t: '眼科専門医。抗加齢医学会専門医・テストステロン治療認定医・健康経営専門医', c: '#1f9ad9' },
-  { k: '起業', t: 'アイリス株式会社 共同創業者・取締役副社長CSO', c: '#00a89c' },
-  { k: '政策', t: '元厚生労働省 医系技官。経産省・厚労省のアドバイザー', c: '#2fa85a' },
-  { k: '研究・教育', t: '東京科学大学医学部 臨床教授／デジタルハリウッド大学大学院 特任教授', c: '#f29100' },
+/** 事業創造の5つの道（プロフィールの「事業創造」の欄と同じ言葉。本人と相談して決定 2026-12-14） */
+const PATHS = [
+  { k: 'つくる', t: '自ら事業をつくる', c: '#1f9ad9' },
+  { k: '支える', t: '企業の新規事業を支援する', c: '#00a89c' },
+  { k: '育てる', t: '起業家を育てる', c: '#2fa85a' },
+  { k: '投資する', t: '有望な事業に出資する', c: '#f29100' },
+  { k: 'ルールをつくる', t: '新しい産業が生まれる制度をつくる', c: '#e8413c' },
 ];
 
 function Cards({ items, n, sm }: { items: Item[]; n: number; sm?: boolean }) {
@@ -199,7 +200,7 @@ export default function Home() {
                 <i>読む →</i>
               </Link>
               <p className="hero-cta">
-                <Link href="/contact/?type=講演">講演・取材のご依頼 →</Link>
+                <Link href="/contact/">お仕事のご相談 →</Link>
                 <a href="#salon">ヘルスケアビジネス研究会 →</a>
               </p>
             </div>
@@ -219,51 +220,20 @@ export default function Home() {
           ))}
         </section>
 
-        {/* 4つの顔 */}
-        <section className="wrap hero-roles" aria-label="4つの顔">
-          {ROLES.map((r) => (
-            <span key={r.k} style={{ '--rc': r.c } as React.CSSProperties}>
-              <b>{r.k}</b>
-              {r.t}
-            </span>
-          ))}
-        </section>
-
-        {/* 主宰メディア 医療4.0 */}
-        <section className="sec" id="iryo4">
-          <div className="wrap">
-            <div className="iryo4">
-              <div className="i4-l">
-                <span className="i4-k">提唱者として主宰するメディア</span>
-                <a className="i4-logo" href={LINKS.iryo4}>
-                  <Mark size={58} />
-                  <span>
-                    医療<em>4.0</em>
-                  </span>
-                </a>
-                <p className="i4-tag">医療の未来を読み解き、実装する。</p>
-                <p>医療DXとヘルスケアビジネスの専門メディア。2017年から提唱してきた「医療4.0」を、多角化・個別化・主体化の3つの変化と、2040年の「0次予防」で読み解きます。</p>
-                <div className="i4-links">
-                  <a href={LINKS.iryo4}>医療4.0 を開く →</a>
-                  <a href={LINKS.iryo4why}>なぜ医療4.0を提唱したのか →</a>
-                </div>
-              </div>
-              <div className="i4-r">
-                <p className="i4-h">医療DXの最前線　毎朝更新</p>
-                <ul>
-                  {f.dx.map((d) => (
-                    <li key={d.slug}>
-                      <a href={`${LINKS.iryo4dx}${d.slug}/`}>
-                        <time>{d.date.replace(/-/g, '.')}</time>
-                        <span className={`rg ${d.region === '海外' ? 'abroad' : 'domestic'}`}>{d.region}</span>
-                        <b>{d.title}</b>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </div>
+        {/* 事業創造の5つの道（くわしくはプロフィールへ） */}
+        <section className="wrap paths5" aria-label="事業創造の5つの道">
+          <Link href="/profile/#bc-h" className="p5-box">
+            <span className="p5-h">事業創造の5つの道</span>
+            <ol>
+              {PATHS.map((r) => (
+                <li key={r.k} style={{ '--rc': r.c } as React.CSSProperties}>
+                  <b>{r.k}</b>
+                  <small>{r.t}</small>
+                </li>
+              ))}
+            </ol>
+            <i>くわしく →</i>
+          </Link>
         </section>
 
         {/* 実績 */}
@@ -307,6 +277,42 @@ export default function Home() {
             <a className="pdf-link" href={img(s.profile.pdf)!}>
               執筆・講演 実績一覧（PDF）→
             </a>
+          </div>
+        </section>
+
+        {/* ヘルスケアビジネス研究会とメルマガ（くわしい説明は入会ページにまかせ、ここは短く） */}
+        <section className="sec salon" id="salon">
+          <div className="wrap">
+            <div className="sl-box">
+              <a className="sl-img" href={LINKS.salon}>
+                <img src={`${base}/img/salon/salon.webp`} alt="ヘルスケアビジネス研究会（Since 2017）" width={960} height={541} loading="lazy" decoding="async" />
+              </a>
+              <div className="sl-main">
+              <div>
+                <p className="sl-kicker">主宰する会員制の研究会 ── {salon.since}</p>
+                <h2>{salon.name}</h2>
+                <p className="sl-lead">{salon.short}</p>
+              </div>
+              <div className="sl-side">
+                {salon.facts.map(([n, t]) => (
+                  <p key={n} className="sl-fact">
+                    <b>{n}</b>
+                    <span>{t}</span>
+                  </p>
+                ))}
+                <a className="sl-btn" href={LINKS.salon}>
+                  入会のご案内を見る →
+                </a>
+              </div>
+              </div>
+            </div>
+            <div className="nl-box">
+              <p>
+                <b>メルマガ「加藤浩晃のヘルスケアイノベーション通信」</b>
+                <span>毎朝、海外と国内の医療DXをひとつ読み解いてお届けします。無料で登録できます。</span>
+              </p>
+              <a href={LINKS.newsletter}>メルマガに登録する →</a>
+            </div>
           </div>
         </section>
 
@@ -520,38 +526,39 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ヘルスケアビジネス研究会とメルマガ（くわしい説明は入会ページにまかせ、ここは短く） */}
-        <section className="sec salon" id="salon">
+        {/* 主宰メディア 医療4.0 */}
+        <section className="sec" id="iryo4">
           <div className="wrap">
-            <div className="sl-box">
-              <a className="sl-img" href={LINKS.salon}>
-                <img src={`${base}/img/salon/salon.webp`} alt="ヘルスケアビジネス研究会（Since 2017）" width={960} height={541} loading="lazy" decoding="async" />
-              </a>
-              <div className="sl-main">
-              <div>
-                <p className="sl-kicker">主宰する会員制の研究会 ── {salon.since}</p>
-                <h2>{salon.name}</h2>
-                <p className="sl-lead">{salon.short}</p>
-              </div>
-              <div className="sl-side">
-                {salon.facts.map(([n, t]) => (
-                  <p key={n} className="sl-fact">
-                    <b>{n}</b>
-                    <span>{t}</span>
-                  </p>
-                ))}
-                <a className="sl-btn" href={LINKS.salon}>
-                  入会のご案内を見る →
+            <div className="iryo4">
+              <div className="i4-l">
+                <span className="i4-k">提唱者として主宰するメディア</span>
+                <a className="i4-logo" href={LINKS.iryo4}>
+                  <Mark size={58} />
+                  <span>
+                    医療<em>4.0</em>
+                  </span>
                 </a>
+                <p className="i4-tag">医療の未来を読み解き、実装する。</p>
+                <p>医療DXとヘルスケアビジネスの専門メディア。2017年から提唱してきた「医療4.0」を、多角化・個別化・主体化の3つの変化と、2040年の「0次予防」で読み解きます。</p>
+                <div className="i4-links">
+                  <a href={LINKS.iryo4}>医療4.0 を開く →</a>
+                  <a href={LINKS.iryo4why}>なぜ医療4.0を提唱したのか →</a>
+                </div>
               </div>
+              <div className="i4-r">
+                <p className="i4-h">医療DXの最前線　毎朝更新</p>
+                <ul>
+                  {f.dx.map((d) => (
+                    <li key={d.slug}>
+                      <a href={`${LINKS.iryo4dx}${d.slug}/`}>
+                        <time>{d.date.replace(/-/g, '.')}</time>
+                        <span className={`rg ${d.region === '海外' ? 'abroad' : 'domestic'}`}>{d.region}</span>
+                        <b>{d.title}</b>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
               </div>
-            </div>
-            <div className="nl-box">
-              <p>
-                <b>メルマガ「加藤浩晃のヘルスケアイノベーション通信」</b>
-                <span>毎朝、海外と国内の医療DXをひとつ読み解いてお届けします。無料で登録できます。</span>
-              </p>
-              <a href={LINKS.newsletter}>メルマガに登録する →</a>
             </div>
           </div>
         </section>
@@ -711,10 +718,10 @@ export default function Home() {
               <div>
                 <span className="chap-en">CONTACT</span>
                 <h2>お問い合わせ</h2>
-                <p>講演・取材・執筆・顧問など、お仕事のご相談をお受けしています。</p>
+                <p>新規事業・講演・取材・執筆・顧問など、お仕事のご相談をお受けしています。</p>
               </div>
               <div className="ct-kinds">
-                {['講演', '取材', '執筆', '顧問', 'その他'].map((k) => (
+                {['新規事業', '講演', '取材', '執筆', '顧問', 'その他'].map((k) => (
                   <a key={k} href={`${base}/contact/?type=${encodeURIComponent(k)}`}>
                     {k}
                   </a>

@@ -8,12 +8,12 @@ import { FORMSUBMIT_ID } from '@/content/contact';
  * サイトに書くのは英数字の別名だけで、メールアドレスは出ない。
  */
 const KEY = FORMSUBMIT_ID;
-export const KINDS = ['講演', '取材', '執筆', '顧問', 'その他'] as const;
+export const KINDS = ['新規事業', '講演', '取材', '執筆', '顧問', 'その他'] as const;
 
 type State = 'input' | 'confirm' | 'sending' | 'done' | 'error';
 
 export function ContactForm() {
-  const [kind, setKind] = useState<string>('講演');
+  const [kind, setKind] = useState<string>('新規事業');
   const [v, setV] = useState({ org: '', name: '', email: '', tel: '', body: '' });
   const [state, setState] = useState<State>('input');
 

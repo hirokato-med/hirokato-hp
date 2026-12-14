@@ -58,11 +58,11 @@ export const LINKS = {
 
 /** 目次（ヘッダーとフッター） */
 export const NAV = [
-  { href: '/#iryo4', label: '医療4.0' },
   { href: '/#works', label: '実績' },
+  { href: '/#salon', label: '研究会' },
   { href: '/#books', label: '著書' },
   { href: '/#media', label: '講演' },
   { href: '/#press', label: 'メディア' },
-  { href: '/#salon', label: '研究会' },
+  { href: '/#iryo4', label: '医療4.0' },
   { href: '/profile/', label: 'プロフィール' },
 ];
