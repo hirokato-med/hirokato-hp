@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: { default: '加藤浩晃 オフィシャルサイト｜医師・事業家', template: '%s｜加藤浩晃 オフィシャルサイト' },
-  description: '医師・事業家 加藤浩晃のオフィシャルサイト。医療4.0の提唱者。実績・著書・講演・メディア出演・プロフィール。',
+  title: { default: '加藤浩晃 オフィシャルサイト｜医師事業家・MBA', template: '%s｜加藤浩晃 オフィシャルサイト' },
+  description: '医師事業家・MBA 加藤浩晃のオフィシャルサイト。医療4.0の提唱者。実績・著書・講演・メディア出演・プロフィール。',
   // 試作のあいだは検索エンジンに載せない
   robots: { index: false, follow: false },
 };
