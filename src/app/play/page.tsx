@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { ModeSwitchFixed, RightGhost } from '@/components/Chrome';
 import { Gallery, type Work } from '@/components/Gallery';
-import { Gacha, PlayFx } from '@/components/PlayFx';
+import { PlayFx } from '@/components/PlayFx';
+import { Cosmos, type CosmosGroup, type CosmosItem } from '@/components/Cosmos';
 import { base } from '@/lib';
 
 export const metadata: Metadata = { title: 'CREATIVE' };
@@ -118,6 +119,30 @@ const GAMES: Work[] = [
   },
 ];
 
+/** 作家ステートメント（本人の文。手を入れない） */
+const STATEMENT = [
+  '自分は、受け継いできた世界のイメージを、これから生きたい風景へと組み替えています。',
+  '名画や都市の風景をドットへと置き換え、明るい空と桜のもとに描き直す。異なる時代や場所の記憶を、同じ画面の中で出会わせるためです。',
+  '桜は、限りある時間の美しさと、再び咲くことへの期待を重ねる、自分の作品に共通するモチーフです。青空は、その下にいる人々に開かれた場所として描いています。',
+  '医師として、医療の未来を考える立場として、自分は、人がどのような環境で生きていくのかを問い続けてきました。絵の中でも、その問いを続けています。',
+];
+
+/** 宇宙の星座（色は5色。ドット絵＝ピンク、音楽＝水色、グッズ＝黄、ゲーム＝黄緑、ことば＝オレンジ） */
+const GROUPS: CosmosGroup[] = [
+  { cat: 'dotart', name: 'ドット絵座', color: '#f06ba8', at: [1560, 620], offsets: [[0, 0], [-160, -50], [120, -90], [-70, 110], [150, 90]] },
+  { cat: 'music', name: '音楽座', color: '#00a8e8', at: [700, 830], offsets: [[0, 0]] },
+  { cat: 'goods', name: 'グッズ座', color: '#ffc400', at: [800, 970], offsets: [[0, 0], [150, -60], [-150, -40], [60, 90]] },
+  { cat: 'game', name: 'ゲーム座', color: '#9bd94a', at: [1720, 1010], offsets: [[0, 0], [-170, 40], [-70, -100]] },
+  { cat: 'words', name: 'ことばの星', color: '#f5a000', at: [1180, 1020], offsets: [[0, 0]] },
+];
+const ITEMS: CosmosItem[] = [
+  ...DOT_ART.map((w, i) => ({ id: `dot${i}`, cat: 'dotart', t: w.t, src: `${base}${w.src}`, w: w.w, h: w.h, d: w.d })),
+  ...MUSIC.map((m, i) => ({ id: `music${i}`, cat: 'music', t: m.t, src: `${base}${m.src}`, w: 600, h: 600, meta: m.meta, href: m.href, hrefLabel: '▶ Apple Music で聴く' })),
+  ...GOODS.map((w, i) => ({ id: `goods${i}`, cat: 'goods', t: w.t, src: `${base}${w.src}`, w: w.w, h: w.h, d: w.d, contain: w.contain })),
+  ...GAMES.map((w, i) => ({ id: `game${i}`, cat: 'game', t: w.t, src: `${base}${w.src}`, w: w.w, h: w.h, d: w.d, meta: w.meta, href: w.href, hrefLabel: w.hrefLabel, contain: true })),
+  { id: 'statement', cat: 'words', t: 'STATEMENT', d: STATEMENT, meta: '加藤浩晃（かとう・ひろあき）' },
+];
+
 const NAV = [
   { id: 'dotart', jp: 'ドット絵' },
   { id: 'music', jp: '音楽' },
@@ -186,7 +211,7 @@ function Bar() {
 
 export default function PlayPage() {
   return (
-    <div className="cv">
+    <div className="cv cv-space">
       {/* ドットのフォントは CREATIVE だけで読み込む */}
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" precedence="default" />
       <PlayFx />
@@ -211,22 +236,14 @@ export default function PlayPage() {
       </header>
 
       <main id="top">
-        <section className="wrap cv-hero">
-          <div className="cv-hero-l">
-            <h1 aria-label="クリエイティブ">
-              <PixelWord word="CREATIVE" />
-              <span className="cv-h1">クリエイティブ</span>
-            </h1>
-          </div>
-          <div className="cv-hero-r">
-            <p className="cv-catch">つくるのが好きです。</p>
-            <p className="cv-lead">医師事業家の加藤浩晃が描くドット絵と、曲と、グッズとゲーム。仕事のページでは見えない、もうひとつの顔です。</p>
-            <Gacha />
-          </div>
-        </section>
-        <div className="wrap">
-          <Bar />
-        </div>
+        <Cosmos items={ITEMS} groups={GROUPS} center={<DotMark size={150} />}>
+          <h1 aria-label="クリエイティブ">
+            <PixelWord word="CREATIVE" />
+            <span className="cv-h1">クリエイティブ</span>
+          </h1>
+          <p className="cv-catch">つくるのが好きです。</p>
+          <p className="cv-lead">医師事業家の加藤浩晃が描くドット絵と、曲と、グッズとゲーム。仕事のページでは見えない、もうひとつの顔です。</p>
+        </Cosmos>
 
         <section className="wrap cv-sec" id="dotart">
           <SecHead n="01" en="DOT ART" jp="ドット絵" c="#f06ba8" />
@@ -268,10 +285,9 @@ export default function PlayPage() {
         <section className="wrap cv-sec statement" id="statement" aria-label="STATEMENT">
           <SecHead n="05" en="STATEMENT" jp="ステートメント" c="#f5a000" />
           <div className="st-card">
-            <p>自分は、受け継いできた世界のイメージを、これから生きたい風景へと組み替えています。</p>
-            <p>名画や都市の風景をドットへと置き換え、明るい空と桜のもとに描き直す。異なる時代や場所の記憶を、同じ画面の中で出会わせるためです。</p>
-            <p>桜は、限りある時間の美しさと、再び咲くことへの期待を重ねる、自分の作品に共通するモチーフです。青空は、その下にいる人々に開かれた場所として描いています。</p>
-            <p>医師として、医療の未来を考える立場として、自分は、人がどのような環境で生きていくのかを問い続けてきました。絵の中でも、その問いを続けています。</p>
+            {STATEMENT.map((t) => (
+              <p key={t}>{t}</p>
+            ))}
             <p className="st-sign">加藤浩晃（かとう・ひろあき）</p>
           </div>
         </section>
