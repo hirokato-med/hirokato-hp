@@ -65,7 +65,7 @@ function Cards({ items, n, sm }: { items: Item[]; n: number; sm?: boolean }) {
             <b>{x.title}</b>
           </>
         );
-        return <li key={x.title}>{x.url ? <a href={x.url}>{inner}</a> : <div>{inner}</div>}</li>;
+        return <li key={x.title}>{x.url ? <a href={x.url.startsWith('/') ? img(x.url)! : x.url}>{inner}</a> : <div>{inner}</div>}</li>;
       })}
     </ul>
   );
@@ -649,7 +649,7 @@ export default function Home() {
                     </span>
                   </>
                 );
-                return <li key={x.title}>{x.url ? <a href={x.url}>{inner}</a> : <div>{inner}</div>}</li>;
+                return <li key={x.title}>{x.url ? <a href={x.url.startsWith('/') ? img(x.url)! : x.url}>{inner}</a> : <div>{inner}</div>}</li>;
               })}
             </ul>
             <ul className="policy-reports">
