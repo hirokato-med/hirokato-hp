@@ -33,7 +33,7 @@ export default function ProfilePage() {
   const roles = site().gyosei_list;
   return (
     <>
-      <Header />
+      <Header alt="/en/#profile" />
       <main className="wrap page">
         <div className="prof-head">
           {/* eslint-disable-next-line @next/next/no-img-element */}

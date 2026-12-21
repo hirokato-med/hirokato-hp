@@ -927,3 +927,58 @@ img { max-width: 100%; display: block; }
   .p5-box { grid-template-columns: 1fr; gap: 10px; }
   .p5-box ol { grid-template-columns: 1fr 1fr; }
 }
+
+/* ===== 日本語｜English の切り替えと、英語版（/en/）（2026-12） ===== */
+.lang-switch { position: relative; flex: none; display: inline-grid; grid-template-columns: 1fr 1fr; width: 112px; height: 34px; border-radius: 999px; background: #eef1f5; border: 1px solid var(--line); font-size: 12px; font-weight: 800; isolation: isolate; text-decoration: none; }
+.lang-switch span { display: grid; place-items: center; z-index: 1; color: var(--sub); transition: color 0.2s; }
+.lang-switch::before { content: ''; position: absolute; top: 3px; bottom: 3px; width: 52px; border-radius: 999px; background: var(--ink); z-index: 0; transition: transform 0.25s; }
+.lang-switch.is-ja::before { left: 3px; }
+.lang-switch.is-ja .ls-ja, .lang-switch.is-en .ls-en { color: #fff; }
+.lang-switch.is-en::before { right: 3px; }
+.lang-switch.is-ja:hover::before { transform: translateX(6px); }
+.lang-switch.is-en:hover::before { transform: translateX(-6px); }
+.lang-switch .ls-en { font-family: var(--num); letter-spacing: 0.08em; }
+.logo-en .lname { font-family: var(--num); letter-spacing: 0.02em; }
+.en .en-h1 { font-family: var(--num), var(--font); font-size: 50px; line-height: 1.12; letter-spacing: -0.01em; }
+.en .hero-lead { font-size: 15px; line-height: 1.85; }
+.en-numbers b { font-size: 34px; line-height: 1.1; }
+.en-hl b { font-size: 13.5px; line-height: 1.45; }
+.en-paths { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.en-paths li { display: flex; flex-direction: column; gap: 8px; padding: 18px; border-radius: 16px; background: #fff; border: 2px solid var(--rc); }
+.en-paths b { font-family: var(--num); font-size: 20px; font-weight: 700; color: var(--rc); }
+.en-paths span { font-size: 14px; font-weight: 700; line-height: 1.5; }
+.en-topics { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.en-topics li { display: flex; flex-direction: column; gap: 8px; padding: 18px 20px; border-radius: 16px; background: #fff; border: 1px solid var(--line); }
+.en-topics em { font-style: normal; font-family: var(--num); font-weight: 700; color: var(--green); }
+.en-topics b { font-size: 17px; font-weight: 900; }
+.en-topics p { margin: 0; font-size: 14px; line-height: 1.75; color: var(--sub); }
+.en-topics span { display: flex; flex-wrap: wrap; gap: 6px; }
+.en-topics i { font-style: normal; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: #eef6ee; }
+.en-books { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.en-books li { display: flex; flex-direction: column; gap: 6px; }
+.en-books img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: #f5f6f8; border-radius: 8px; }
+.en-books b { font-size: 15px; font-weight: 900; line-height: 1.4; }
+.en-books small { font-size: 12px; color: var(--sub); }
+.en-prof { display: grid; grid-template-columns: 150px 1fr; gap: 28px; align-items: start; }
+.en-prof img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; }
+.en-prof p { margin: 0 0 1em; font-size: 15.5px; line-height: 1.85; }
+.en-h3 { margin: 32px 0 12px; font-size: 20px; font-weight: 900; }
+.en-cta { margin: 56px auto 70px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding: 34px 20px; border-radius: 22px; background: linear-gradient(90deg, #f3fbff, #fffbee); }
+.en-cta b { font-size: 24px; font-weight: 900; }
+.en-cta p { margin: 0; color: var(--sub); }
+.en-cta a { margin-top: 8px; padding: 12px 26px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 800; }
+@media (max-width: 960px) {
+  .en-paths { grid-template-columns: 1fr 1fr; }
+  .en-books { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
+  .lang-switch { width: 96px; height: 32px; font-size: 11px; }
+  .lang-switch::before { width: 44px; }
+  .en .en-h1 { font-size: 34px; }
+  .en-numbers b { font-size: 26px; }
+  .en-prof { grid-template-columns: 1fr; gap: 14px; }
+  .en-prof img { width: 110px; height: 110px; }
+  .sp-cta-en { grid-template-columns: 1fr 1fr; }
+  .logo-en .lname { font-size: 17px; }
+  .logo-en .lsub { font-size: 9px; letter-spacing: 0; white-space: normal; max-width: 120px; line-height: 1.25; }
+}
