@@ -9,19 +9,41 @@ import { FORMSUBMIT_ID } from '@/content/contact';
  */
 const KEY = FORMSUBMIT_ID;
 export const KINDS = ['新規事業', '講演', '取材', '執筆', '顧問', 'その他'] as const;
+/** 英語版の用件（日本語の用件と同じ並び） */
+const KINDS_EN = ['Business development', 'Speaking', 'Media interview', 'Writing', 'Advisory', 'Other'] as const;
+
+/** 画面の言葉（日本語・英語） */
+const T = {
+  ja: {
+    done: '送信しました。', doneP: 'お問い合わせありがとうございます。内容を確認のうえ、ご連絡いたします。',
+    kind: 'ご用件', org: '会社名・団体名', name: 'お名前', email: 'メールアドレス', tel: '電話番号', body: 'お問い合わせ内容',
+    confirmLead: 'この内容で送信します。よろしければ「送信する」を押してください。', err: '送信できませんでした。時間をおいて、もう一度お試しください。',
+    back: '← 入力に戻る', send: '送信する', sending: '送信中…', req: '必須', opt: '任意', check: '入力内容を確認する →', notReady: 'ただいま送信の準備中です。',
+    ph: 'ご依頼の内容、日程、場所・形式（会場／オンライン）などをお書きください。',
+  },
+  en: {
+    done: 'Thank you.', doneP: 'Your message has been sent. We will review it and get back to you.',
+    kind: 'Inquiry type', org: 'Organization', name: 'Name', email: 'Email', tel: 'Phone', body: 'Message',
+    confirmLead: 'Please check your message, then press “Send”.', err: 'Your message could not be sent. Please try again later.',
+    back: '← Edit', send: 'Send', sending: 'Sending…', req: 'Required', opt: 'Optional', check: 'Review message →', notReady: 'The form is not available yet.',
+    ph: 'Please describe your request, preferred dates, and the format (in person / online).',
+  },
+};
 
 type State = 'input' | 'confirm' | 'sending' | 'done' | 'error';
 
-export function ContactForm() {
-  const [kind, setKind] = useState<string>('新規事業');
+export function ContactForm({ lang = 'ja' }: { lang?: 'ja' | 'en' }) {
+  const t = T[lang];
+  const kinds: readonly string[] = lang === 'en' ? KINDS_EN : KINDS;
+  const [kind, setKind] = useState<string>(kinds[0]);
   const [v, setV] = useState({ org: '', name: '', email: '', tel: '', body: '' });
   const [state, setState] = useState<State>('input');
 
   // トップの「講演」「取材」などから来たときは、その種類を選んでおく
   useEffect(() => {
     const k = new URLSearchParams(window.location.search).get('type');
-    if (k && (KINDS as readonly string[]).includes(k)) setKind(k);
-  }, []);
+    if (k && kinds.includes(k)) setKind(k);
+  }, [kinds]);
 
   const set = (k: keyof typeof v) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => setV({ ...v, [k]: e.target.value });
 
@@ -31,18 +53,34 @@ export function ContactForm() {
       const r = await fetch(`https://formsubmit.co/ajax/${KEY}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({
-          _subject: `【加藤浩晃サイト】${kind}のお問い合わせ（${v.name}様）`,
-          _template: 'table',
-          _captcha: 'false',
-          _replyto: v.email,
-          種類: kind,
-          会社名_団体名: v.org,
-          お名前: v.name,
-          メールアドレス: v.email,
-          電話番号: v.tel,
-          お問い合わせ内容: v.body,
-        }),
+        body: JSON.stringify(
+          lang === 'en'
+            ? {
+                _subject: `【加藤浩晃サイト・英語】${kind} inquiry (${v.name})`,
+                _template: 'table',
+                _captcha: 'false',
+                _replyto: v.email,
+                言語: '英語のページから',
+                種類: kind,
+                会社名_団体名: v.org,
+                お名前: v.name,
+                メールアドレス: v.email,
+                電話番号: v.tel,
+                お問い合わせ内容: v.body,
+              }
+            : {
+                _subject: `【加藤浩晃サイト】${kind}のお問い合わせ（${v.name}様）`,
+                _template: 'table',
+                _captcha: 'false',
+                _replyto: v.email,
+                種類: kind,
+                会社名_団体名: v.org,
+                お名前: v.name,
+                メールアドレス: v.email,
+                電話番号: v.tel,
+                お問い合わせ内容: v.body,
+              },
+        ),
       });
       const j = await r.json();
       setState(j.success === true || j.success === 'true' ? 'done' : 'error');
@@ -54,24 +92,24 @@ export function ContactForm() {
   if (state === 'done')
     return (
       <div className="cf-done">
-        <b>送信しました。</b>
-        <p>お問い合わせありがとうございます。内容を確認のうえ、ご連絡いたします。</p>
+        <b>{t.done}</b>
+        <p>{t.doneP}</p>
       </div>
     );
 
   const rows: [string, string][] = [
-    ['ご用件', kind],
-    ['会社名・団体名', v.org || '—'],
-    ['お名前', v.name],
-    ['メールアドレス', v.email],
-    ['電話番号', v.tel || '—'],
-    ['お問い合わせ内容', v.body],
+    [t.kind, kind],
+    [t.org, v.org || '—'],
+    [t.name, v.name],
+    [t.email, v.email],
+    [t.tel, v.tel || '—'],
+    [t.body, v.body],
   ];
 
   if (state === 'confirm' || state === 'sending' || state === 'error')
     return (
       <div className="cf">
-        <p className="cf-lead">この内容で送信します。よろしければ「送信する」を押してください。</p>
+        <p className="cf-lead">{t.confirmLead}</p>
         <dl className="cf-confirm">
           {rows.map(([k, x]) => (
             <div key={k}>
@@ -80,13 +118,13 @@ export function ContactForm() {
             </div>
           ))}
         </dl>
-        {state === 'error' && <p className="cf-err">送信できませんでした。時間をおいて、もう一度お試しください。</p>}
+        {state === 'error' && <p className="cf-err">{t.err}</p>}
         <div className="cf-btns">
           <button type="button" className="cf-back" onClick={() => setState('input')}>
-            ← 入力に戻る
+            {t.back}
           </button>
           <button type="button" className="cf-send" onClick={send} disabled={state === 'sending'}>
-            {state === 'sending' ? '送信中…' : '送信する'}
+            {state === 'sending' ? t.sending : t.send}
           </button>
         </div>
       </div>
@@ -102,8 +140,8 @@ export function ContactForm() {
       }}
     >
       <fieldset className="cf-kinds">
-        <legend>ご用件</legend>
-        {KINDS.map((k) => (
+        <legend>{t.kind}</legend>
+        {kinds.map((k) => (
           <label key={k} className={kind === k ? 'on' : ''}>
             <input type="radio" name="kind" value={k} checked={kind === k} onChange={() => setKind(k)} />
             {k}
@@ -112,40 +150,40 @@ export function ContactForm() {
       </fieldset>
       <label className="cf-f">
         <span>
-          会社名・団体名<em className="opt">任意</em>
+          {t.org}<em className="opt">{t.opt}</em>
         </span>
         <input value={v.org} onChange={set('org')} autoComplete="organization" />
       </label>
       <label className="cf-f">
         <span>
-          お名前<em>必須</em>
+          {t.name}<em>{t.req}</em>
         </span>
         <input value={v.name} onChange={set('name')} required autoComplete="name" />
       </label>
       <label className="cf-f">
         <span>
-          メールアドレス<em>必須</em>
+          {t.email}<em>{t.req}</em>
         </span>
         <input type="email" value={v.email} onChange={set('email')} required autoComplete="email" />
       </label>
       <label className="cf-f">
         <span>
-          電話番号<em className="opt">任意</em>
+          {t.tel}<em className="opt">{t.opt}</em>
         </span>
         <input type="tel" value={v.tel} onChange={set('tel')} autoComplete="tel" />
       </label>
       <label className="cf-f">
         <span>
-          お問い合わせ内容<em>必須</em>
+          {t.body}<em>{t.req}</em>
         </span>
-        <textarea value={v.body} onChange={set('body')} required rows={8} placeholder="ご依頼の内容、日程、場所・形式（会場／オンライン）などをお書きください。" />
+        <textarea value={v.body} onChange={set('body')} required rows={8} placeholder={t.ph} />
       </label>
       {KEY ? (
         <button type="submit" className="cf-send">
-          入力内容を確認する →
+          {t.check}
         </button>
       ) : (
-        <p className="cf-err">ただいま送信の準備中です。</p>
+        <p className="cf-err">{t.notReady}</p>
       )}
     </form>
   );

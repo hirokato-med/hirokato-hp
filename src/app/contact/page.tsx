@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: 'お問い合わせ' };
 export default function ContactPage() {
   return (
     <>
-      <Header />
+      <Header alt="/en/contact/" />
       <main className="wrap page contact-page">
         <span className="chap-en">CONTACT</span>
         <h1 className="cp-h">お問い合わせ</h1>
