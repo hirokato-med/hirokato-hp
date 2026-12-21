@@ -58,30 +58,5 @@ export function PlayFx() {
     return () => removeEventListener('pointerdown', on);
   }, []);
 
-  // 宇宙の下の作品は、スクロールで次々に現れる
-  useEffect(() => {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
-    const els = Array.from(document.querySelectorAll<HTMLElement>('.cv-space .cv-sec :is(.cv-head, .gl-card, .songs li, .st-card, .c-note)'));
-    const io = new IntersectionObserver(
-      (es) =>
-        es.forEach((e) => {
-          if (!e.isIntersecting) return;
-          const t = e.target as HTMLElement;
-          t.classList.add('rv-in');
-          io.unobserve(t);
-          // 出おわったら外して、もとのホバーの動きにもどす
-          setTimeout(() => t.classList.remove('rv', 'rv-in'), 1500);
-        }),
-      { rootMargin: '0px 0px -8% 0px' },
-    );
-    els.forEach((el) => {
-      const sib = el.parentElement ? Array.from(el.parentElement.children).indexOf(el) : 0;
-      el.style.setProperty('--rd', `${Math.min(sib % 6, 5) * 0.08}s`);
-      el.classList.add('rv');
-      io.observe(el);
-    });
-    return () => io.disconnect();
-  }, []);
-
   return <div className="fx-layer" ref={layer} aria-hidden />;
 }

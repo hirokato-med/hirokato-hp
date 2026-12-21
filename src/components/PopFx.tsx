@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 const C5 = ['#f06ba8', '#ffc400', '#00a8e8', '#9bd94a', '#f5a000'];
 
 /**
- * CREATIVE 試作（/play2/）の動き：
+ * CREATIVE（/play/）の動き：
  * 左下のゲーム画面風の表示（いま見ている欄の名前と、ページのどこまで来たかの5色ゲージ）と、
  * スクロールではねるように現れる作品。
  */

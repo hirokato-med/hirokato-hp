@@ -1,4 +1,4 @@
-/* ===== CREATIVE 試作（/play2/）：好きなものが渋滞しているポップなページ ===== */
+/* ===== CREATIVE（/play/）：好きなものが渋滞しているポップなページ ===== */
 .pp { --ink: #1b1d3a; --cream: #fff8ea; background: var(--cream); color: var(--ink); overflow-x: clip; }
 .pp .cv-header { background: rgba(255, 248, 234, 0.92); border-bottom: 3px solid var(--ink); }
 
