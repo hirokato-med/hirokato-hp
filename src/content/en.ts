@@ -1,7 +1,9 @@
 /**
  * 英語版（/en/）の文。Claude の下書き（2026-12）。本人の確認を受けてから公開する。
  * もとは日本語の確定版（src/content/profile.ts・トップの数字と実績・data/themes.json）。日本語を直したら、ここもそろえる。
- * 団体・役職の英語名のうち、公式の英語名を確かめていないものは「要確認」と書いておく。
+ * 団体・受賞の英語名は公式の表記にそろえた（2026-12 調べ）：アイリスの英語サイト（受賞名・役職）、学会の定款（Japan Healthcare Innovation Society）、
+ * UTCMR の英語サイト、MEDISO の英語サイト、日本抗加齢医学会の英語ページ、日本メンズヘルス医学会の学術集会の英語表記。
+ * 日本健康経営専門医機構は公式の英語名が見つからないため、意味を訳した表記にしている。
  */
 
 export const EN_TITLE = 'Physician Entrepreneur, MD, MBA';
@@ -33,10 +35,10 @@ export const EN_HIGHLIGHTS = [
   { y: '2017', t: 'Proposed insurance reimbursement for online medical care', s: 'Reported the regulatory issues of telemedicine to a national council' },
   { y: '2018', t: 'Published “Healthcare 4.0” (Iryo 4.0)', s: 'Nikkei BP' },
   { y: '2022', t: 'nodoca, Japan’s first AI-based new medical device', s: 'Regulatory approval and insurance coverage, achieved at Aillis' },
-  { y: '2023', t: 'Startup World Cup 2023, world champion', s: 'Aillis, Inc.' },
-  { y: '2025', t: 'Startup Encouragement Award, 7th Japan Medical Research and Development Awards', s: 'Aillis, Inc.' },
-  { y: '2025', t: 'Founded the Japan Society for Healthcare Innovation', s: 'Serves as chair' },
-  { y: '2026', t: 'Special Jury Award, Japan Startup Awards 2026', s: 'Aillis, Inc.' },
+  { y: '2023', t: 'World Champion, Startup World Cup 2023', s: 'Aillis, Inc. (as the Japan representative)' },
+  { y: '2025', t: 'Startup Encouragement Award, 7th Japan Medical Research and Development Grand Prize', s: 'Aillis, Inc.' },
+  { y: '2025', t: 'Founded the Japan Healthcare Innovation Society (JHIS)', s: 'Serves as president' },
+  { y: '2026', t: 'Special Jury Award, Nippon Startup Awards 2026', s: 'Aillis, Inc.' },
 ];
 
 /** 講演テーマ（data/themes.json の5つ） */
@@ -60,9 +62,9 @@ export const EN_BOOKS = [
 
 /** プロフィール（PROFILE_600 の英訳） */
 export const EN_PROFILE = [
-  'After serving as a medical officer at Japan’s Ministry of Health, Labour and Welfare, Hiroaki Kato co-founded Aillis, Inc. in 2017. As Vice President and CSO, he led nodoca — Japan’s first AI-powered new medical device — to regulatory approval and national health insurance coverage. He is an advisor to the Healthcare Innovation Hub of the Ministry of Economy, Trade and Industry and to MEDISO of the Ministry of Health, Labour and Welfare.',
+  'After serving as a medical officer at Japan’s Ministry of Health, Labour and Welfare, Hiroaki Kato co-founded Aillis, Inc. in 2017. As Director, Vice President and CSO, he led nodoca — Japan’s first AI-powered new medical device — to regulatory approval and national health insurance coverage. He is an advisor to the Healthcare Innovation Hub of the Ministry of Economy, Trade and Industry and to MEDISO (Medical Innovation Support Office) of the Ministry of Health, Labour and Welfare.',
   'In 20 years as a physician, moving between clinical practice, policy and business, he has supported more than 200 new business initiatives at over 100 organizations, including large corporations, local governments and startups. He has also built businesses himself: ophthalmic surgical instruments, tele-ophthalmology, online medical care, digital therapeutics and AI medical devices. His specialty is “future design”: starting from the question “What future do we want to build?” and turning the answer into action today, from corporate mid-term plans to the careers of healthcare professionals. Since 2017 he has led the Healthcare Business Study Group.',
-  'MBA, Hitotsubashi University, where he is now a doctoral student. Clinical Professor, School of Medicine, Institute of Science Tokyo; Specially Appointed Professor, Digital Hollywood University Graduate School; Fellow, Applied Capital Markets Research Center, The University of Tokyo; Medical DX Promotion Advisor, National Hospital Organization Mito Medical Center. Chair, Japan Society for Healthcare Innovation.',
+  'MBA, Hitotsubashi University, where he is now a doctoral student. Clinical Professor, School of Medicine, Institute of Science Tokyo; Specially Appointed Professor, Digital Hollywood University Graduate School; Fellow, UTokyo Center for Applied Capital Markets Research (UTCMR); Medical DX Promotion Advisor, National Hospital Organization Mito Medical Center. President, Japan Healthcare Innovation Society (JHIS).',
   'Board-certified specialist and councilor, Japanese Society of Anti-Aging Medicine; director and certified testosterone therapy physician, Japanese Society of Men’s Health; advisor and certified specialist, Japan Health and Productivity Management Specialist Organization; board-certified ophthalmologist. Author of more than 50 books including co-authored works, among them “A National Health Strategy Starting from Zero-Stage Prevention,” “Healthcare 4.0” and “Medicine and the Abacus” (in Japanese).',
 ];
 
@@ -76,11 +78,11 @@ export const EN_TIMELINE: [string, string][] = [
   ['2017', 'Visiting Professor, Digital Hollywood University Graduate School (Specially Appointed Professor from 2020). Launched the Healthcare Business Study Group. Proposed insurance reimbursement for online medical care at the Regulatory Reform Promotion Council'],
   ['2017', 'Chief Medical Officer, CureApp, Inc. Involved in launching the clinical trial of a nicotine-dependence treatment app'],
   ['2017', 'Co-founded Aillis, Inc. (Director and Vice President from 2019)'],
-  ['2018', 'Advisor, MEDISO (medical venture support), Ministry of Health, Labour and Welfare'],
+  ['2018', 'Advisor, MEDISO (Medical Innovation Support Office), Ministry of Health, Labour and Welfare'],
   ['2019', 'Advisor, Healthcare Innovation Hub, Ministry of Economy, Trade and Industry. Clinical Associate Professor, School of Medicine, Tokyo Medical and Dental University'],
   ['2021', 'MBA in Finance, Hitotsubashi University Graduate School'],
   ['2022', 'Aillis’s AI medical device nodoca received regulatory approval and insurance coverage as Japan’s first AI-based new medical device. Clinical Professor, School of Medicine, Institute of Science Tokyo (formerly Tokyo Medical and Dental University). Co-owner and physician, THIRD CLINIC GINZA'],
-  ['2023', 'Aillis, which he co-founded, won the world final of Startup World Cup 2023'],
-  ['2025', 'Fellow, Applied Capital Markets Research Center, The University of Tokyo. Founded the Japan Society for Healthcare Innovation and became its chair'],
+  ['2023', 'Aillis, which he co-founded, became World Champion at Startup World Cup 2023 as the Japan representative'],
+  ['2025', 'Fellow, UTokyo Center for Applied Capital Markets Research (UTCMR). Founded the Japan Healthcare Innovation Society (JHIS) and became its president'],
   ['2026', 'Doctoral program in innovation and management, Hitotsubashi University Graduate School. Medical DX Promotion Advisor, National Hospital Organization Mito Medical Center'],
 ];
