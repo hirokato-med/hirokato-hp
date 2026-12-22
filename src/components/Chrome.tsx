@@ -130,7 +130,6 @@ export function Header({ lang = "ja", alt }: { lang?: Lang; alt?: string }) {
               <>
                 <Link href="/contact/">お問い合わせ</Link>
                 <a href={LINKS.newsletter}>メルマガ</a>
-                <Link href={other}>English</Link>
               </>
             )}
           </nav>
@@ -266,8 +265,8 @@ function RightGroup({ side, ghost = false, lang = "ja", alt }: { side: "official
     <div className={`ms-group${ghost ? " ms-ghost" : ""}`} aria-hidden={ghost || undefined} inert={ghost || undefined}>
       {/* OFFICIAL 側の切り替えは、本人の指示でいったん外している（2026年12月） */}
       {side === "play" && <ModeSwitch side={side} />}
-      {/* OFFICIAL 側は「日本語｜EN」の切り替え（本人の希望 2026-12） */}
-      {side === "official" && <LangSwitch lang={lang} alt={alt ?? (lang === "en" ? "/" : "/en/")} />}
+      {/* 「日本語｜EN」の切り替えは、本人の指示で日本語のページからはいったん外している（2026-12-22）。英語のページ（/en/）には、日本語へ戻るために残す */}
+      {side === "official" && lang === "en" && <LangSwitch lang={lang} alt={alt ?? "/"} />}
       {lang === "en" ? (
         <Link className="hd-contact" href="/en/contact/">
           Contact

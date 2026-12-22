@@ -23,11 +23,11 @@ export const EN_NUMBERS = [
 ];
 
 export const EN_PATHS = [
-  { k: 'Build', t: 'Building businesses himself', c: '#1f9ad9' },
-  { k: 'Support', t: 'Supporting corporate new business development', c: '#00a89c' },
-  { k: 'Nurture', t: 'Nurturing entrepreneurs', c: '#2fa85a' },
+  { k: 'Business creation', t: 'Building businesses himself', c: '#1f9ad9' },
+  { k: 'Co-creation', t: 'Co-creating new businesses with companies', c: '#00a89c' },
+  { k: 'Entrepreneur development', t: 'Nurturing entrepreneurs', c: '#2fa85a' },
   { k: 'Invest', t: 'Investing in promising ventures', c: '#f29100' },
-  { k: 'Shape the rules', t: 'Designing rules that let new industries emerge', c: '#e8413c' },
+  { k: 'Policy design', t: 'Helping shape policies that let new industries emerge', c: '#e8413c' },
 ];
 
 export const EN_HIGHLIGHTS = [
