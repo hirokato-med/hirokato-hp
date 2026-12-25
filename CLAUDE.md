@@ -61,3 +61,4 @@
 - 執筆・講演実績一覧PDF：npm run jisseki（scripts/jisseki.mjs）でサイトのデータから public/pdf/jisseki-日付.pdf をつくる。新しくしたら data/site.json の profile.pdf を差し替える。hiroakikato.jp への載せ替えは本人がする。
 - トップの見出し「医療の未来を、事業でつくる。」は、その字だけ（前の見出しの字もふくむ）の Noto Sans JP 900 を globals.css に埋め込んでいる（'Hero JP'。最初から本来の形で出すため。本人がちらつきを嫌った）。見出しの文を変えたら、Google Fonts の text= で作り直す。
 - data/feed.json：ビルドの前に scripts/sync.mjs が取り込む（医療4.0 の「医療DXの最前線」と note の新着）
+- data/researchmap.json：researchmap（https://researchmap.jp/Kato_Hiroaki）の写し（2026-12-25）。本人が「自分の情報としてリッチなので参考に」と言った。経歴・委員歴・受賞・論文・担当授業・修了証などを確かめるときはまずここを見る。サイトに新しく載せるときは本人に確かめる。researchmap は本人が更新するので、古くなったら取り直す。
